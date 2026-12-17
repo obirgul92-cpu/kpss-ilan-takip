@@ -13,7 +13,8 @@ Uygulama: https://obirgul92-cpu.github.io/kpss-ilan-takip/
 | kpss.digital'deki açık / yakında açılacak ilanlar (Kamu İlan Portalı kaynaklı özetler) | `scraper/kpssdigital.py` |
 | ÖSYM ana sayfasında yeni KPSS tercih / kılavuz duyurusu | `scraper/main.py` |
 | Şartları profille karşılaştırma (Tam / Kısmen / Uygun değil) | `scraper/evaluate.py` |
-| Telegram özeti: yeni uygun ilanlar, son 3 günü kalanlar, ÖSYM duyuruları | `scraper/telegram.py` |
+| Telegram raporu: yeni uygun ilanlar, son 3 günü kalanlar, ÖSYM duyuruları, başvurduklarının ve takip ettiklerinin tarihleri | `scraper/telegram.py` |
+| Telefon ↔ bilgisayar eşitlemesi (profil, durumlar, notlar, belgeler) | gizli Gist, `site/index.html` |
 | Uygulamanın verisi | `site/data.json` |
 | Elle eklenen ilanlar ve tarihler | `data/manual.json`, `data/events.json` |
 | Zamanlama: her gün 08:30 (Türkiye) | `.github/workflows/daily.yml` |
@@ -29,15 +30,20 @@ karşılıyor** sayılır. Bilgisayar/bilişim alanı isteyen ama bölümünü a
    - `KPSS_PROFILE`: profil metni (uygulamada Profil → "Telegram için profil metnini kopyala")
    - `TELEGRAM_CHAT_ID` (isteğe bağlı): boşsa bota en son yazan sohbet kullanılır
 2. **Pages:** Settings → Pages → Build and deployment → Source: **GitHub Actions**
-3. **İlk çalıştırma:** Actions → "KPSS ilan taraması" → **Run workflow**
+3. **Eşitleme (telefon + bilgisayar):** Uygulamada Profil → "Telefon ve bilgisayar eşitlemesi" →
+   [gist izinli anahtar oluştur](https://github.com/settings/tokens/new?scopes=gist&description=KPSS%20Ilan%20Takip)
+   → yapıştır → "Eşitlemeyi aç". Çıkan kimliği **`GIST_ID`** adıyla secret olarak ekle; sabah raporu
+   profilini, "Başvurdum / Takipte / İlgilenmiyorum" işaretlerini buradan okur. Telefonu kurmak için
+   "Telefon kurulum bağlantısını kopyala" → bağlantıyı telefonda aç.
+4. **İlk çalıştırma:** Actions → "KPSS ilan taraması" → **Run workflow**
 
 ## Sınırlar
 
 - Ayrıştırma kural tabanlıdır (yapay zekâ yok). Şartlar kpss.digital özetinden okunur; başvurmadan
   önce her ilanın "Resmî ilan" bağlantısındaki metni kontrol et.
 - ÖSYM tercih kılavuzundaki kadro tablosu (PDF) okunmaz; kılavuz duyurusu Telegram'a bağlantı olarak gelir.
-- Profilin ve işaretlerin (Başvurdum, notlar, belgeler) tarayıcıda saklanır. Başka cihaza taşımak
-  için Profil → "Yedek kodunu kopyala" / "Kurulum bağlantısını kopyala".
+- Eşitleme için GitHub'da yalnızca "gist" izinli bir anahtar kullanılır; anahtar her cihazın kendi
+  tarayıcısında durur, repoya yazılmaz.
 - Site yapısı değişirse tarama boş dönebilir; uygulamada Kaynaklar ekranında ve `data/last_run.json`'da hata yazar.
 
 ## Yerelde deneme

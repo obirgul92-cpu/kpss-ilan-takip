@@ -39,6 +39,30 @@ def jsave(p: Path, obj) -> None:
     p.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def load_gist(errors: list) -> dict:
+    """Uygulamanın eşitleme kaydı (gizli Gist): profil ve ilan durumları/notları."""
+    gid = os.environ.get("GIST_ID", "").strip()
+    if not gid:
+        return {}
+    import urllib.request
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "kpss-ilan-takip"}
+    if os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
+    try:
+        req = urllib.request.Request(f"https://api.github.com/gists/{gid}", headers=headers)
+        with urllib.request.urlopen(req, timeout=20) as r:
+            g = json.loads(r.read())
+        f = (g.get("files") or {}).get("kpss-veri.json") or {}
+        txt = f.get("content") or ""
+        if f.get("truncated") and f.get("raw_url"):
+            with urllib.request.urlopen(f["raw_url"], timeout=20) as r:
+                txt = r.read().decode()
+        return json.loads(txt or "{}")
+    except Exception as e:
+        errors.append(f"Eşitleme kaydı (Gist) okunamadı: {e}")
+        return {}
+
+
 def load_profile() -> dict:
     raw = os.environ.get("KPSS_PROFILE", "").strip()
     if raw:
@@ -79,8 +103,11 @@ def run(dry: bool) -> dict:
     today = now.date()
     status = {"time": now.isoformat(timespec="seconds"), "token_set": bool(os.environ.get("TELEGRAM_BOT_TOKEN"))}
     errors: list[str] = []
-    profile = load_profile()
-    status["profile_from_secret"] = bool(os.environ.get("KPSS_PROFILE"))
+    synced = load_gist(errors)
+    profile = synced.get("profile") or load_profile()
+    ustate = synced.get("state") or {}
+    status["profile_source"] = "gist" if synced.get("profile") else ("secret" if os.environ.get("KPSS_PROFILE") else "default")
+    status["gist_state_items"] = len(ustate)
     level = profile.get("level") or "Lisans"
 
     prev = jload(SITE / "data.json", {})
@@ -156,7 +183,10 @@ def run(dry: bool) -> dict:
     ev = {}
     for jid, j in jobs.items():
         ev[jid] = evaluate(j, profile, today)
-    active = [j for j in jobs.values() if not j["archived"]]
+    ust = lambda j: (ustate.get(j["id"]) or {}).get("status") or ""
+    active = [j for j in jobs.values() if not j["archived"] and ust(j) != "İlgilenmiyorum"]
+    applied = [j for j in jobs.values() if ust(j) == "Başvurdum"]
+    tracked = [j for j in active if ust(j) == "Takipte"]
     full = [j for j in active if ev[j["id"]][0] == "full"]
     part = [j for j in active if ev[j["id"]][0] == "part"]
     new_good = [j for j in active if j["addedAt"] == today.isoformat() and ev[j["id"]][0] != "no"
@@ -192,6 +222,17 @@ def run(dry: bool) -> dict:
     if soon:
         msg.append("\n🔴 <b>Son günü yaklaşanlar</b>")
         msg += [line(j) for j in sorted(soon, key=lambda j: days(j) or 0)]
+    up = []
+    for j in applied:
+        for d in [{"label": "Son başvuru", "date": j.get("endDate")}] + (j.get("dates") or []):
+            if d.get("date") and 0 <= (dt.date.fromisoformat(d["date"]) - today).days <= 30:
+                up.append((d["date"], j, d["label"]))
+    if up:
+        msg.append("\n📝 <b>Başvurduklarında yaklaşan tarihler</b>")
+        msg += [f"• {dt.date.fromisoformat(dd).strftime('%d.%m')} ({(dt.date.fromisoformat(dd) - today).days} gün) – {html.escape(lb)}: {html.escape(j['institution'])}" for dd, j, lb in sorted(up, key=lambda x: x[0])]
+    if tracked:
+        msg.append("\n⭐ <b>Takip ettiklerin</b>")
+        msg += [f"• {html.escape(j['institution'])} – {html.escape(j['position'])} · " + (f"{days(j)} gün kaldı" if days(j) is not None else "tarih yok") for j in sorted(tracked, key=lambda j: days(j) or 999)]
     if not (new_good or soon or new_osym):
         msg.append("\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.")
     if new_no:
@@ -225,7 +266,7 @@ def run(dry: bool) -> dict:
         "sources": sources,
         "scan": {"lastRun": now.isoformat(timespec="seconds"), "lastRunLabel": now.strftime("%d.%m.%Y %H:%M"),
                  "nextRunLabel": next_run.strftime("%d.%m %H:%M") + " civarı", "summary": summary,
-                 "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz): kpss.digital'deki açık ilanlar ve ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
+                 "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital'deki açık ilanlar ve ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
                  "notify": "Telegram"},
     }
 
@@ -249,7 +290,7 @@ def run(dry: bool) -> dict:
     jsave(DATA / "notified.json", {k: v for k, v in notified.items() if k in jobs})
     jsave(DATA / "osym_seen.json", sorted(osym_seen))
     status.update({"jobs": len(jobs), "active": len(active), "full": len(full), "part": len(part),
-                   "new_good": len(new_good), "soon": len(soon), "sent": sent, "errors": errors[:20]})
+                   "new_good": len(new_good), "soon": len(soon), "applied": len(applied), "tracked": len(tracked), "sent": sent, "errors": errors[:20]})
     return status
 
 

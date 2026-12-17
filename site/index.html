@@ -30,6 +30,8 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 </head>
 <body>
 <style>
+.sync{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);text-decoration:none;min-height:40px;padding:0 6px}.sync i{width:9px;height:9px;border-radius:50%;background:var(--sky)}.sync[data-s=busy] i{background:var(--amb)}.sync[data-s=err] i{background:var(--pink)}
+@media(max-width:820px){.sync span{display:none}}
 header{position:sticky;top:0;z-index:5;background:rgba(10,37,64,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
 .top{display:flex;gap:16px;align-items:center;justify-content:space-between;min-height:64px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
@@ -67,7 +69,7 @@ nav.tabs a[aria-current] svg{color:var(--sky)}
    <a href="#profil"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Profil</a>
    <a href="#kaynaklar"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Kaynaklar</a>
   </nav>
-  <div class="hact"><button class="btn sm ghost" id="installBtn" hidden>Uygulamayı yükle</button></div>
+  <div class="hact"><a id="syncDot" href="#profil" class="sync" hidden><i></i><span>Eşitleme</span></a><button class="btn sm ghost" id="installBtn" hidden>Uygulamayı yükle</button></div>
  </div>
 </header>
 
@@ -322,10 +324,30 @@ const active=()=>all().filter(j=>!j.archived&&!(j.days!=null&&j.days<0));
 
 /* ---------- db ---------- */
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){toast('Bu tarayıcı kayıt yapmaya izin vermiyor');return false}}};
-function save(path,data){if(path==='meta/profile')LS.set('kpss.profile',data);else if(path.startsWith('state/')){const all=LS.get('kpss.state',{});all[path.slice(6)]=data;LS.set('kpss.state',all)}return Promise.resolve()}
+function save(path,data){if(path==='meta/profile')LS.set('kpss.profile',data);else if(path.startsWith('state/')){const all=LS.get('kpss.state',{});all[path.slice(6)]=data;LS.set('kpss.state',all)}queueSync();return Promise.resolve()}
 const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o))));const dec=t=>JSON.parse(decodeURIComponent(escape(atob(String(t).trim().replace(/^#?p=/,'').replace(/^.*#p=/,'')))));
-function importCode(t){let o;try{o=JSON.parse(String(t).trim());if(o&&o.level&&!o.profile)o={profile:o}}catch(e){o=dec(t)}if(o.profile&&typeof o.profile==='object'){S.profile=o.profile;LS.set('kpss.profile',o.profile)}if(o.state&&typeof o.state==='object'){S.state={...S.state,...o.state};LS.set('kpss.state',S.state)}return o}
-function setState(id,patch){const cur={...(S.state[id]||{}),...patch};S.state[id]=cur;save('state/'+id,cur)}
+function importCode(t){let o;try{o=JSON.parse(String(t).trim());if(o&&o.level&&!o.profile)o={profile:o}}catch(e){o=dec(t)}if(o.profile&&typeof o.profile==='object'){S.profile=o.profile;LS.set('kpss.profile',o.profile)}if(o.state&&typeof o.state==='object'){S.state={...S.state,...o.state};LS.set('kpss.state',S.state)}if(o.gh&&typeof o.gh==='string'){SY.token=o.gh;LS.set('kpss.gh',o.gh)}queueSync();return o}
+/* ---------- cihazlar arası eşitleme (GitHub Gist) ---------- */
+const GH='https://api.github.com',GDESC='KPSS İlan Takip verisi',GFILE='kpss-veri.json';
+const SY={token:LS.get('kpss.gh',''),gist:LS.get('kpss.gist',''),busy:false,again:false,last:LS.get('kpss.synced',''),err:''};
+async function ghf(path,opt={}){const r=await fetch(GH+path,{...opt,cache:'no-store',headers:{'Accept':'application/vnd.github+json','Authorization':'Bearer '+SY.token,...(opt.body?{'Content-Type':'application/json'}:{})}});if(!r.ok)throw new Error(r.status===401?'token geçersiz ya da süresi dolmuş':r.status===403||r.status===404?'token Gist iznine sahip değil':'GitHub '+r.status);return r.json()}
+const newer=(x,y)=>!x?y:!y?x:((y.updatedAt||'')>(x.updatedAt||'')?y:x);
+function mergeDoc(a,b){const st={},ids=new Set([...Object.keys(a.state||{}),...Object.keys(b.state||{})]);for(const id of ids)st[id]=newer((a.state||{})[id],(b.state||{})[id]);return{profile:newer(a.profile||null,b.profile||null)||null,state:st}}
+async function findGist(){if(SY.gist)return SY.gist;for(let page=1;page<=5;page++){const list=await ghf('/gists?per_page=100&page='+page);const g=list.find(g=>g.description===GDESC&&g.files&&g.files[GFILE]);if(g){SY.gist=g.id;break}if(list.length<100)break}
+ if(!SY.gist){const c=await ghf('/gists',{method:'POST',body:JSON.stringify({description:GDESC,public:false,files:{[GFILE]:{content:JSON.stringify({profile:S.profile,state:S.state,updatedAt:new Date().toISOString()},null,1)}}})});SY.gist=c.id}
+ LS.set('kpss.gist',SY.gist);return SY.gist}
+async function pullRemote(){const g=await ghf('/gists/'+SY.gist);const f=(g.files||{})[GFILE];if(!f)return{};let t=f.content;if(f.truncated)t=await fetch(f.raw_url).then(r=>r.text());try{return JSON.parse(t||'{}')}catch(e){return{}}}
+async function sync(){if(!SY.token)return;if(SY.busy){SY.again=true;return}SY.busy=true;SY.err='';setSy();
+ try{await findGist();const remote=await pullRemote();const local={profile:S.profile||null,state:S.state||{}};const m=mergeDoc(local,remote);
+  const js=JSON.stringify;if(js(m)!==js(local)){S.profile=m.profile;S.state=m.state;LS.set('kpss.profile',S.profile);LS.set('kpss.state',S.state);render()}
+  if(js(m)!==js({profile:remote.profile||null,state:remote.state||{}}))await ghf('/gists/'+SY.gist,{method:'PATCH',body:JSON.stringify({files:{[GFILE]:{content:JSON.stringify({...m,updatedAt:new Date().toISOString()},null,1)}}})});
+  SY.last=new Date().toISOString();LS.set('kpss.synced',SY.last)}
+ catch(e){SY.err=e.message||'ağ hatası'}
+ finally{SY.busy=false;setSy();if(SY.again){SY.again=false;setTimeout(sync,300)}}}
+let syT;function queueSync(){if(!SY.token)return;clearTimeout(syT);syT=setTimeout(sync,1200)}
+function syText(){if(!SY.token)return'Kapalı';if(SY.busy)return'Eşitleniyor…';if(SY.err)return'Eşitlenemedi: '+SY.err;return SY.last?'Eşitlendi · '+new Date(SY.last).toLocaleString('tr-TR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'Bekliyor'}
+function setSy(){const d=$('#syncDot');if(d){d.hidden=!SY.token;d.dataset.s=SY.err?'err':SY.busy?'busy':'ok';d.title=syText();d.querySelector('span').textContent=SY.err?'Eşitlenemedi':SY.busy?'Eşitleniyor':'Eşitlendi'}const t=$('#syncSt');if(t)t.textContent=syText()}
+function setState(id,patch){const cur={...(S.state[id]||{}),...patch,updatedAt:new Date().toISOString()};S.state[id]=cur;save('state/'+id,cur)}
 let toastT;function toast(t){let el=$('#toast');if(!el){el=document.createElement('div');el.id='toast';document.body.appendChild(el)}el.textContent=t;el.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>el.hidden=true,2600)}
 
 /* ---------- görünüm parçaları ---------- */
@@ -543,11 +565,20 @@ function vProfile(){
   <div class="chips" id="kts">${KTYPES.map(c=>`<label><input type="checkbox" value="${esc(c)}"${ktypes.includes(c)?' checked':''}>${esc(c)}</label>`).join('')}</div>
   <label class="fl" style="margin-top:14px">İstenmeyen ilan türleri (virgülle)<input type="text" id="p-ex" value="${esc((p.exclude||[]).join(', '))}" placeholder="ör. gece vardiyalı, güvenlik"></label>
  </fieldset>
- <fieldset><legend>Başka cihaza taşı / yedekle</legend>
-  <p class="mut" style="margin-bottom:10px;font-size:14px">Profilin ve işaretlerin bu cihazda saklanır. Telefon ile bilgisayar arasında taşımak için kodu kopyalayıp diğer cihazda yapıştır.</p>
-  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><button type="button" class="btn sm" id="cpCode">Yedek kodunu kopyala</button><button type="button" class="btn sm" id="cpLink">Kurulum bağlantısını kopyala</button><button type="button" class="btn sm" id="cpProf">Telegram için profil metnini kopyala</button></div>
-  <label class="fl">Kodu yapıştır<textarea id="inCode" style="min-height:70px" placeholder="Diğer cihazdan kopyaladığın kod"></textarea></label>
-  <button type="button" class="btn sm" id="doImport" style="margin-top:8px">Kodu içe aktar</button>
+ <fieldset><legend>Telefon ve bilgisayar eşitlemesi</legend>
+  ${SY.token?`<p style="margin-bottom:10px">Durum: <b id="syncSt">${esc(syText())}</b></p>
+  <p class="mut" style="font-size:14px;margin-bottom:10px">Profilin, durumların, notların ve belge işaretlerin GitHub hesabındaki gizli bir kayıtta (Gist) tutuluyor. Her cihaz açıldığında oradan güncelleniyor; sabah Telegram raporu da bu kayıtları kullanıyor.</p>
+  ${SY.gist?`<p class="mut" style="font-size:14px;margin-bottom:10px">GitHub ayarı için kayıt kimliği: <b>${esc(SY.gist)}</b></p>`:''}
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn sm" id="syNow">Şimdi eşitle</button>${SY.gist?'<button type="button" class="btn sm" id="cpGist">GIST_ID kopyala</button>':''}<button type="button" class="btn sm" id="cpLinkTok">Telefon kurulum bağlantısını kopyala</button><button type="button" class="btn sm ghost" id="syOff">Bu cihazda kapat</button></div>
+  <p class="mut" style="font-size:13px;margin-top:8px">Kurulum bağlantısı GitHub anahtarını içerir; yalnızca kendi cihazına gönder (ör. Telegram'da "Kayıtlı Mesajlar").</p>`
+  :`<p class="mut" style="font-size:14px;margin-bottom:10px">Değişikliklerin telefonda ve bilgisayarda aynı kalsın diye bir kez GitHub anahtarı gir. Anahtar yalnızca "gist" iznine sahip olmalı; repolarına erişemez.</p>
+  <p style="margin-bottom:10px;font-size:14px"><a href="https://github.com/settings/tokens/new?scopes=gist&description=KPSS%20Ilan%20Takip" target="_blank" rel="noopener">Anahtar oluştur (GitHub)</a> → Expiration: No expiration → Generate token → kopyala</p>
+  <label class="fl">GitHub anahtarı<input type="password" id="ghTok" autocomplete="off" placeholder="ghp_…"></label>
+  <button type="button" class="btn pri sm" id="syOn" style="margin-top:8px">Eşitlemeyi aç</button>`}
+  <details class="mini" id="bkp" style="margin-top:12px"><summary>Elle yedek / profil metni</summary>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0"><button type="button" class="btn sm" id="cpCode">Yedek kodunu kopyala</button><button type="button" class="btn sm" id="cpProf">Profil metnini kopyala</button></div>
+  <label class="fl">Kod ya da profil metni yapıştır<textarea id="inCode" style="min-height:70px"></textarea></label>
+  <button type="button" class="btn sm" id="doImport" style="margin-top:8px">İçe aktar</button></details>
  </fieldset>
  <div class="savebar"><button type="submit" class="btn pri">Profili kaydet</button><span class="saved" id="pfSaved"></span></div>
  </form>`}
@@ -615,10 +646,15 @@ function bindProfile(){
  $('#krows').addEventListener('click',e=>{if(e.target.closest('.k-del')){const rows=document.querySelectorAll('.krow');if(rows.length>1)e.target.closest('.krow').remove()}});
  $('#addCert').onclick=()=>{const v=$('#newCert').value.trim();if(!v)return;$('#certs').insertAdjacentHTML('beforeend',`<label><input type="checkbox" value="${esc(v)}" checked>${esc(v)}</label>`);$('#newCert').value=''};
  const backup=()=>({profile:S.profile,state:S.state});
- const cp=async t=>{try{await navigator.clipboard.writeText(t);toast('Kopyalandı')}catch(e){$('#inCode').value=t;toast('Kopyalanamadı; kod aşağıdaki kutuya yazıldı')}};
+ const cp=async t=>{try{await navigator.clipboard.writeText(t);toast('Kopyalandı')}catch(e){const d=$('#bkp');if(d)d.open=true;$('#inCode').value=t;toast('Kopyalanamadı; metin kutuya yazıldı')}};
  $('#cpCode').onclick=()=>cp(enc(backup()));
  $('#cpProf').onclick=()=>cp(JSON.stringify(S.profile||{}));
- $('#cpLink').onclick=()=>cp(location.href.split('#')[0]+'#p='+enc(backup()));
+ const rr=()=>{const v=$('#view');v.dataset.r='';render(true)};
+ if($('#syOn'))$('#syOn').onclick=async()=>{const t=$('#ghTok').value.trim();if(!t){toast('Anahtarı yapıştır');return}SY.token=t;SY.gist='';LS.set('kpss.gh',t);await sync();if(SY.err){toast('Bağlanamadı: '+SY.err);SY.token='';LS.set('kpss.gh','')}else toast('Eşitleme açıldı');rr()};
+ if($('#syNow'))$('#syNow').onclick=()=>sync();
+ if($('#syOff'))$('#syOff').onclick=()=>{SY.token='';SY.gist='';LS.set('kpss.gh','');LS.set('kpss.gist','');setSy();rr()};
+ if($('#cpGist'))$('#cpGist').onclick=()=>cp(SY.gist);
+ if($('#cpLinkTok'))$('#cpLinkTok').onclick=()=>cp(location.href.split('#')[0]+'#p='+enc({gh:SY.token}));
  $('#doImport').onclick=()=>{try{importCode($('#inCode').value);toast('Aktarıldı');const v=$('#view');v.dataset.r='';render(true)}catch(e){toast('Kod okunamadı')}};
  $('#pf').addEventListener('submit',async e=>{e.preventDefault();const p=readProfile();if(!p.dept){toast('Bölüm boş olamaz');return}
   S.profile=p;$('#pfSaved').textContent='Kaydediliyor…';await save('meta/profile',p);const v=$('#view');v.dataset.r='';render(true);toast('Profil kaydedildi, ilanlar yeniden değerlendirildi')})}
@@ -627,15 +663,15 @@ window.addEventListener('hashchange',()=>{$('#view').dataset.r='';render(true);w
 
 /* ---------- başlat ---------- */
 S.profile=LS.get('kpss.profile',null);S.state=LS.get('kpss.state',{});
-if(location.hash.startsWith('#p=')){try{importCode(location.hash);toast('Profil bu cihaza yüklendi')}catch(e){toast('Kurulum bağlantısı okunamadı')}history.replaceState(null,'',location.pathname+'#panel')}
+if(location.hash.startsWith('#p=')){try{importCode(location.hash);toast('Bu cihaz kuruldu')}catch(e){toast('Kurulum bağlantısı okunamadı')}history.replaceState(null,'',location.pathname+'#panel')}
 render(true);
 async function load(){
  try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(r.status);const d=await r.json();
   S.jobs=(d.jobs||[]).filter(j=>j&&j.id);S.events=d.events||[];S.sources=d.sources||[];S.scan=d.scan||null;S.ready=true;S.err=''}
  catch(e){if(!S.ready){S.err='Veriler yüklenemedi ('+(e.message||'ağ hatası')+'). İnternet bağlantını kontrol edip sayfayı yenile.'}}
  render()}
-load();
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')load()});
+load();setSy();sync();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){load();sync()}});
 let deferred=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;const b=$('#installBtn');b.hidden=false;b.onclick=async()=>{b.hidden=true;deferred.prompt();deferred=null}});
 }
 </script>
