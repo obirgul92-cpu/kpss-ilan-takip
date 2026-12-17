@@ -120,7 +120,12 @@ def run(dry: bool) -> dict:
     list_url = kpssdigital.LIST_URLS.get(level, kpssdigital.LIST_URLS["Lisans"])
     links = []
     try:
-        links = kpssdigital.list_links(fetch.get(list_url))
+        list_html = fetch.get(list_url)
+        status["list_bytes"] = len(list_html)
+        links = kpssdigital.list_links(list_html)
+        if os.environ.get("DEBUG_HTML"):
+            (DATA / "debug").mkdir(parents=True, exist_ok=True)
+            (DATA / "debug" / "list.html").write_text(list_html, encoding="utf-8")
     except Exception as e:
         errors.append(f"liste {list_url}: {e}")
     status["listed"] = len(links)
@@ -131,7 +136,10 @@ def run(dry: bool) -> dict:
         if i:
             fetch.polite_pause(0.6, 1.4)
         try:
-            j = kpssdigital.parse_detail(u, fetch.get(u), profile.get("dept", ""), level, today)
+            page = fetch.get(u)
+            if os.environ.get("DEBUG_HTML") and i < 2:
+                (DATA / "debug" / f"detail{i}.html").write_text(page, encoding="utf-8")
+            j = kpssdigital.parse_detail(u, page, profile.get("dept", ""), level, today)
         except Exception as e:
             errors.append(f"detay {u}: {type(e).__name__}: {e}")
             j = None

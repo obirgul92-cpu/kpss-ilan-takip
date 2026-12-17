@@ -36,6 +36,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           KPSS_PROFILE: ${{ secrets.KPSS_PROFILE }}
           GIST_ID: ${{ secrets.GIST_ID }}
+          DEBUG_HTML: ${{ github.event_name == 'push' && '1' || '' }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
