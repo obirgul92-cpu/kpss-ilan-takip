@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:04:03+03:00",
+ "generatedAt": "2026-12-17T12:10:25+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -25,6 +25,7 @@
      "type": "P43/P48",
      "min": 80,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P43, KPSS P48 · en az 80 puan · 2025 ve 2026 KPSS"
@@ -105,9 +106,13 @@
     },
     "dept": {
      "list": [
-      "Fakültelerin ilgili bölümünden mezun olmak"
+      "P3 (lisans), P93 (ön lisans), P94 (lise); bilgisayar/adalet bölümü mezunu veya lise mezunu olup daktilo/bilgisayar sertifikası sahibi"
      ],
-     "note": "Pozisyon: İstatistikçi"
+     "note": "Pozisyon: Veri Hazırlama ve Kontrol İşletmeni · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
+     "unclear": [
+      "bilgisayar",
+      "bilişim"
+     ]
     },
     "military": {
      "accept": [
@@ -139,7 +144,7 @@
    ],
    "historyNote": "Geçmiş atama puanları kpss.digital'den; bu ilanın şartı değildir, fikir verir.",
    "otherConditions": [
-    "Kadrolar: İstatistikçi (1)",
+    "Kadrolar: İstatistikçi (1); Veri Hazırlama ve Kontrol İşletmeni (7)",
     "Yaş: 1 Ocak 1991 ve sonrası doğumlu olmak (36 yaşından gün almamış)",
     "Veri hazırlama ve kontrol işletmeni: bilgisayar/adalet bölümü mezunu ya da en az lise mezunu olup daktilo veya bilgisayar sertifikasına sahip olmak",
     "İstatistikçi: fakültelerin ilgili bölümünden mezun olmak",
@@ -196,13 +201,9 @@
     },
     "dept": {
      "list": [
-      "İstatistik, Matematik, Şehir ve Bölge Planlama; Bilgisayar, Çevre, Endüstri, Elektrik, Elektrik Elektronik, İnşaat, İşletme, Makine, Matematik, Yazılım Mühendisliği (P1, P2, P3); sözlü sınava 10 aday çağrılır"
+      "İktisat (P14, P15, P16), İşletme (P24, P25, P26) veya Maliye (P19, P20, P21) lisans mezunu; sözlü sınava 5 aday çağrılır"
      ],
-     "note": "Pozisyon: Uzman Personel (İstatistik, Matematik, Şehir ve Bölge Planlama, Mühendislik) · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Uzman Personel (İktisat, İşletme, Maliye)"
     },
     "military": {
      "accept": [
@@ -268,6 +269,7 @@
      "type": "P2/P48",
      "min": 80,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P2, KPSS P48 · en az 80 puan · 2025 ve 2026 KPSS"
@@ -422,13 +424,9 @@
     },
     "dept": {
      "list": [
-      "Bilgisayar Mühendisliği lisans; 1 kadroda 3 yıl deneyim"
+      "Petrol veya Petrol ve Doğal Gaz Mühendisliği; Ankara, Batman, Adıyaman, Şırnak, Trakya"
      ],
-     "note": "Pozisyon: Bilgisayar Mühendisi Ankara · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Petrol ve Doğal Gaz Mühendisi"
     },
     "age": {
      "max": 35,
@@ -507,19 +505,16 @@
      "type": "P1/P2/P4/P5/P6/P7/P12/P13/P14/P15/P16/P19/P24/P26/P27/P28/P33/P38/P41",
      "min": 80,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P1, KPSS P2, KPSS P4, KPSS P5, KPSS P6, KPSS P7, KPSS P12, KPSS P13, KPSS P14, KPSS P15, KPSS P16, KPSS P19, KPSS P24, KPSS P26, KPSS P27, KPSS P28, KPSS P33, KPSS P38, KPSS P41 · en az 80 puan · 2025 ve 2026 KPSS"
     },
     "dept": {
      "list": [
-      "KPSS P1, P12, P13, P14, P15 veya P16; iktisat, işletme, ekonometri, istatistik, matematik ve bilgisayar, matematik mühendisliği bölümleri mezunu"
+      "KPSS P19, P24, P26, P27, P28, P33, P38 veya P41; iktisat, siyasal bilgiler, işletme, İİBF fakülteleri veya işletme/endüstri mühendisliği mezunu"
      ],
-     "note": "Pozisyon: Rekabet Uzman Yardımcısı (İktisat) Ankara · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Rekabet Uzman Yardımcısı (Genel) Ankara"
     },
     "age": {
      "max": 35,
@@ -913,6 +908,7 @@
      "type": "P3/P28/P29/P34",
      "min": 80,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P3, KPSS P28, KPSS P29, KPSS P34 · en az 80 puan · 2025 ve 2026 KPSS"
@@ -1071,8 +1067,10 @@
      "note": "KPSS P3 · en az 65 puan · 2026 KPSS"
     },
     "dept": {
-     "any": true,
-     "note": "İtfaiye Eri Niğde: Egzersiz ve Spor Bilimleri, Spor Yöneticiliği, Antrenörlük Eğitimi lisans programlarının birinden mezun olmak; en az (C) sınıfı sürücü belgesi; kadın/erkek"
+     "list": [
+      "Egzersiz ve Spor Bilimleri, Spor Yöneticiliği, Antrenörlük Eğitimi lisans programlarının birinden mezun olmak; en az (C) sınıfı sürücü belgesi; kadın/erkek"
+     ],
+     "note": "Pozisyon: İtfaiye Eri Niğde"
     },
     "age": {
      "max": 30,
@@ -1198,71 +1196,6 @@
    "dedupeKey": "ösym – kpss-2026/2 merkezi yerleştirme|kılavuz yayımlanınca belli olacak|2026-12-24",
    "archived": false,
    "id": "osym-kpss-2026-2"
-  },
-  {
-   "id": "aile-ve-sosyal-hizmetler-bakanligi-2828-sayili-kanun-kapsaminda-2026-aralik-donemi-kura-il",
-   "institution": "Aile ve Sosyal Hizmetler Bakanlığı",
-   "position": "2828 sayılı Kanun kapsamında 2026 Aralık dönemi kura ile yerleştirme (3.708 kadro ve pozisyon)",
-   "kadro": "4/D sürekli işçi",
-   "code": "İlanda belirtilmemiş",
-   "count": 3708,
-   "cities": [
-    "Türkiye geneli"
-   ],
-   "startDate": "2026-12-10",
-   "endDate": "2026-12-25",
-   "endTime": "23:59",
-   "method": "e-Devlet",
-   "selection": "Kura",
-   "url": "https://kpss.digital/kadro-bulucu/ilan/aile-ve-sosyal-hizmetler-bakanligi-2828-sayili-kanun-kapsaminda-2026-aralik-donemi-kura-ile-20261210/",
-   "reqs": {
-    "education": [
-     "Lisans",
-     "Önlisans",
-     "Lise"
-    ],
-    "kpss": {
-     "type": "KPSS",
-     "min": null,
-     "years": [],
-     "note": "KPSS puanı aranmıyor"
-    },
-    "dept": {
-     "list": [
-      "–"
-     ],
-     "note": "Pozisyon: Memur (genel idare hizmetleri)"
-    },
-    "military": {
-     "accept": [
-      "Yapıldı",
-      "Muaf",
-      "Tecilli"
-     ]
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [
-    "Kadrolar: Memur (genel idare hizmetleri) (690); Sosyal Çalışmacı (48); Avukat (29); Mütercim (13)",
-    "Yalnızca Çocuk Hizmetleri Genel Müdürlüğünce Aralık dönemi için belirlenen 2828 sayılı Kanun hak sahibi listesindeki kişiler katılabilir",
-    "İstihdam hakkından yalnızca bir kez yararlanılabilir",
-    "Hak sahibi olunan öğrenim düzeyi dışındaki düzeye ait kadrolar tercih edilemez",
-    "Tercih son günü (25 Aralık 2026) itibarıyla ilgili öğrenimden mezun olunmuş olmalı",
-    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
-    "Sınav: Yerleştirme kura yöntemiyle yapılır; kura tarihi kılavuzda yazmıyor"
-   ],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
-   "sources": [
-    {
-     "name": "kpss.digital özeti",
-     "url": "https://kpss.digital/kadro-bulucu/ilan/aile-ve-sosyal-hizmetler-bakanligi-2828-sayili-kanun-kapsaminda-2026-aralik-donemi-kura-ile-20261210/"
-    }
-   ],
-   "addedAt": "2026-12-17",
-   "archived": false
   },
   {
    "id": "cumhurbaskanligi-siber-guvenlik-baskanligi-255-sozlesmeli-personel-alimi-4-b-20261214",
@@ -1619,11 +1552,7 @@
      "list": [
       "Bilgisayar Mühendisliği lisans mezunu; YDS en az 60"
      ],
-     "note": "Pozisyon: Mühendis (Bilgisayar Mühendisi) İstanbul · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Mühendis (Bilgisayar Mühendisi) İstanbul"
     },
     "military": {
      "accept": [
@@ -1713,8 +1642,10 @@
      "note": "KPSS P3 · en az 75 puan · 2026 KPSS"
     },
     "dept": {
-     "any": true,
-     "note": "Mühendis Antalya: Harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği lisans programlarının birinden mezun olmak; en az (B) sınıfı sürücü belgesi; kadın/erkek"
+     "list": [
+      "Harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği lisans programlarının birinden mezun olmak; en az (B) sınıfı sürücü belgesi; kadın/erkek"
+     ],
+     "note": "Pozisyon: Mühendis Antalya"
     },
     "license": {
      "cls": "B"
@@ -1773,6 +1704,71 @@
    "archived": false
   },
   {
+   "id": "aile-ve-sosyal-hizmetler-bakanligi-2828-sayili-kanun-kapsaminda-2026-aralik-donemi-kura-il",
+   "institution": "Aile ve Sosyal Hizmetler Bakanlığı",
+   "position": "2828 sayılı Kanun kapsamında 2026 Aralık dönemi kura ile yerleştirme (3.708 kadro ve pozisyon)",
+   "kadro": "4/D sürekli işçi",
+   "code": "İlanda belirtilmemiş",
+   "count": 3708,
+   "cities": [
+    "Türkiye geneli"
+   ],
+   "startDate": "2026-12-10",
+   "endDate": "2026-12-25",
+   "endTime": "23:59",
+   "method": "e-Devlet",
+   "selection": "Kura",
+   "url": "https://kpss.digital/kadro-bulucu/ilan/aile-ve-sosyal-hizmetler-bakanligi-2828-sayili-kanun-kapsaminda-2026-aralik-donemi-kura-ile-20261210/",
+   "reqs": {
+    "education": [
+     "Lisans",
+     "Önlisans",
+     "Lise"
+    ],
+    "kpss": {
+     "type": "KPSS",
+     "min": null,
+     "years": [],
+     "note": "KPSS puanı aranmıyor"
+    },
+    "dept": {
+     "list": [
+      "–"
+     ],
+     "note": "Pozisyon: Memur (genel idare hizmetleri)"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
+    }
+   },
+   "history": [],
+   "historyNote": "",
+   "otherConditions": [
+    "Kadrolar: Memur (genel idare hizmetleri) (690); Sosyal Çalışmacı (48); Avukat (29); Mütercim (13)",
+    "Yalnızca Çocuk Hizmetleri Genel Müdürlüğünce Aralık dönemi için belirlenen 2828 sayılı Kanun hak sahibi listesindeki kişiler katılabilir",
+    "İstihdam hakkından yalnızca bir kez yararlanılabilir",
+    "Hak sahibi olunan öğrenim düzeyi dışındaki düzeye ait kadrolar tercih edilemez",
+    "Tercih son günü (25 Aralık 2026) itibarıyla ilgili öğrenimden mezun olunmuş olmalı",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "Sınav: Yerleştirme kura yöntemiyle yapılır; kura tarihi kılavuzda yazmıyor"
+   ],
+   "documents": [],
+   "dates": [],
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
+   "sources": [
+    {
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/aile-ve-sosyal-hizmetler-bakanligi-2828-sayili-kanun-kapsaminda-2026-aralik-donemi-kura-ile-20261210/"
+    }
+   ],
+   "addedAt": "2026-12-17",
+   "archived": false
+  },
+  {
    "id": "doga-koruma-ve-milli-parklar-genel-mudurlugu-8-sozlesmeli-bilisim-personeli-alimi-20261217",
    "institution": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
    "position": "8 sözleşmeli bilişim personeli alımı",
@@ -1796,6 +1792,7 @@
      "type": "P3",
      "min": null,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P3 · 2025 ve 2026 KPSS"
@@ -1804,11 +1801,7 @@
      "list": [
       "Bilgisayar, yazılım, elektrik, elektronik veya endüstri mühendisliği ya da ilandaki diğer ilgili bölümler; 3 yıl tecrübe"
      ],
-     "note": "Pozisyon: Kıdemli DevOps Uzmanı ve Sistem Mimarı · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Kıdemli DevOps Uzmanı ve Sistem Mimarı"
     },
     "experience": {
      "years": 3
@@ -2043,6 +2036,7 @@
      "type": "P3",
      "min": 70,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P3 · en az 70 puan · 2025 ve 2026 KPSS"
@@ -2186,6 +2180,7 @@
      "type": "P3",
      "min": 70,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P3 · en az 70 puan · 2025 ve 2026 KPSS"
@@ -2260,6 +2255,7 @@
      "type": "P48",
      "min": 70,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P48 · en az 70 puan · 2025 ve 2026 KPSS"
@@ -2335,6 +2331,7 @@
      "type": "P3",
      "min": null,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P3 · 2025 ve 2026 KPSS"
@@ -2439,13 +2436,9 @@
     },
     "dept": {
      "list": [
-      "Bilgisayar, yazılım, bilişim sistemleri ve yapay zekâ mühendisliği lisans programlarından birinden mezun olmak"
+      "Perfüzyon lisans programından mezun olmak"
      ],
-     "note": "Pozisyon: Mühendis (Bilgisayar) · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Diğer Sağlık Personeli (Perfüzyonist)"
     },
     "military": {
      "accept": [
@@ -2514,13 +2507,9 @@
     },
     "dept": {
      "list": [
-      "Bilgisayar, elektronik vb. mühendislik mezunu; ağ/sistem alanlarından birinde en az 2 yıl tecrübe"
+      "Mühendislik bölümü mezunu; yazılım test uzmanlığında en az 3 yıl tecrübe"
      ],
-     "note": "Pozisyon: Ağ ve Sistem Mühendisi (Grup D) · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Yazılım Test Uzmanı (Grup A)"
     },
     "experience": {
      "years": 3
@@ -2682,11 +2671,7 @@
      "list": [
       "Bilgisayar, yazılım, elektrik, elektronik, elektrik-elektronik veya endüstri mühendisliği mezunu; en az 5 yıl Spring Framework ve Spring Boot deneyimi"
      ],
-     "note": "Pozisyon: Kıdemli Yazılım Geliştirme Uzmanı (Java) Ankara · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Kıdemli Yazılım Geliştirme Uzmanı (Java) Ankara"
     },
     "military": {
      "accept": [
@@ -2752,19 +2737,16 @@
      "type": "P1/P3/P12/P14/P19/P24/P29/P39",
      "min": 70,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P1, KPSS P3, KPSS P12, KPSS P14, KPSS P19, KPSS P24, KPSS P29, KPSS P39 · en az 70 puan · 2025 ve 2026 KPSS"
     },
     "dept": {
      "list": [
-      "Bilgisayar Mühendisliği lisans programından mezun olmak"
+      "Ziraat Mühendisliği lisans programından mezun olmak"
      ],
-     "note": "Pozisyon: Tarım ve Orman Uzman Yardımcısı (Bilgisayar Mühendisliği) · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Tarım ve Orman Uzman Yardımcısı (Ziraat Mühendisliği)"
     },
     "age": {
      "max": 35,
@@ -3868,11 +3850,7 @@
      "list": [
       "Bilgisayar, yazılım, elektrik, elektronik veya endüstri mühendisliği mezunu; .NET Core ve ilgili yazılım tecrübesi"
      ],
-     "note": "Pozisyon: Kıdemli Yazılım Uzmanı Ankara · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Kıdemli Yazılım Uzmanı Ankara"
     },
     "experience": {
      "years": 3
@@ -3946,8 +3924,10 @@
      "note": "KPSS P3 · en az 60 puan · 2026 KPSS"
     },
     "dept": {
-     "any": true,
-     "note": "Muhasebeci Antalya: Maliye, işletme, muhasebe ve finansal yönetim, ekonomi ve finans, muhasebe ve finans yönetimi lisans programlarının birinden mezun olmak; en az (B) sınıfı sürücü belgesi; kadın/erkek"
+     "list": [
+      "İnşaat mühendisliği lisans programından mezun olmak; en az (B) sınıfı sürücü belgesi; kadın/erkek"
+     ],
+     "note": "Pozisyon: Mühendis Antalya"
     },
     "license": {
      "cls": "B"
@@ -4030,6 +4010,7 @@
      "type": "P48",
      "min": 70,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P48 · en az 70 puan · 2025 ve 2026 KPSS"
@@ -4105,6 +4086,7 @@
      "type": "P48",
      "min": 80,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P48 · en az 80 puan · 2025 ve 2026 KPSS"
@@ -4442,19 +4424,16 @@
      "type": "P1/P2/P3/P12/P14/P19/P24/P29/P34/P39",
      "min": 80,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P1, KPSS P2, KPSS P3, KPSS P12, KPSS P14, KPSS P19, KPSS P24, KPSS P29, KPSS P34, KPSS P39 · en az 80 puan · 2025 ve 2026 KPSS"
     },
     "dept": {
      "list": [
-      "P1, P2, P3. Endüstri, Bilgisayar, Yazılım, Makine, Çevre, İnşaat, Ziraat, Orman, Jeoloji vb. mühendislik bölümleri"
+      "P12, P14, P19, P24, P29, P34, P39. İşletme, İktisat, Maliye, Kamu Yönetimi, Uluslararası Ticaret, İstatistik, Ekonometri, Siyaset Bilimi, Çalışma Ekonomisi vb. bölümler"
      ],
-     "note": "Pozisyon: Uzman Personel · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Uzman Personel"
     },
     "military": {
      "accept": [
@@ -4521,6 +4500,7 @@
      "type": "P1/P2/P3/P12/P13/P14/P15/P16/P19/P20/P21/P24/P25/P26/P29/P30/P31/P34/P39",
      "min": 70,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P1, KPSS P2, KPSS P3, KPSS P12, KPSS P13, KPSS P14, KPSS P15, KPSS P16, KPSS P19, KPSS P20, KPSS P21, KPSS P24, KPSS P25, KPSS P26, KPSS P29, KPSS P30, KPSS P31, KPSS P34, KPSS P39 · en az 70 puan · 2025 ve 2026 KPSS"
@@ -4614,6 +4594,7 @@
      "type": "P17/P18/P22/P23/P47/P48",
      "min": 70,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P17, KPSS P18, KPSS P22, KPSS P23, KPSS P47, KPSS P48 · en az 70 puan · 2025 ve 2026 KPSS"
@@ -5092,11 +5073,7 @@
      "list": [
       "Bilgisayar, yazılım, yapay zeka veya yapay zeka ve veri mühendisliği lisans programlarından biri; B sınıfı sürücü belgesi"
      ],
-     "note": "Pozisyon: Mühendis (bilgisayar, yazılım, yapay zeka) Konya · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Mühendis (bilgisayar, yazılım, yapay zeka) Konya"
     },
     "license": {
      "cls": "B"
@@ -5184,19 +5161,16 @@
      "type": "P17/P18/P22/P23/P27/P28/P47/P48/P1/P2/P3",
      "min": 80,
      "years": [
+      "2025",
       "2026"
      ],
      "note": "KPSS P17, KPSS P18, KPSS P22, KPSS P23, KPSS P27, KPSS P28, KPSS P47, KPSS P48, KPSS P1, KPSS P2, KPSS P3 · en az 80 puan · 2025 ve 2026 KPSS"
     },
     "dept": {
      "list": [
-      "KPSSP1, P2 veya P3'ten en az 80; endüstri, elektrik, elektrik-elektronik, inşaat, makine, bilgisayar, yazılım, bilişim sistemleri, fizik, kimya, işletme, matematik mühendisliği"
+      "KPSSP17, P18, P22, P23, P27, P28, P47 veya P48 puan türlerinden herhangi birinden en az 80"
      ],
-     "note": "Pozisyon: Vergi Müfettiş Yardımcısı (mühendislik fakülteleri mezunları) · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
+     "note": "Pozisyon: Vergi Müfettiş Yardımcısı (hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunları)"
     },
     "age": {
      "max": 35,
@@ -5403,8 +5377,8 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 73,
-   "lastScanLabel": "17.12 12:04",
-   "note": "66 ilanın ayrıntısı okundu, 7 okunamadı"
+   "lastScanLabel": "17.12 12:10",
+   "note": "65 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
    "id": "osym",
@@ -5413,7 +5387,7 @@
    "url": "https://www.osym.gov.tr/",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "17.12 12:04",
+   "lastScanLabel": "17.12 12:10",
    "note": "KPSS tercih/kılavuz duyuruları izleniyor; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -5428,10 +5402,10 @@
   }
  ],
  "scan": {
-  "lastRun": "2026-12-17T12:04:03+03:00",
-  "lastRunLabel": "17.12.2026 12:04",
+  "lastRun": "2026-12-17T12:10:25+03:00",
+  "lastRunLabel": "17.12.2026 12:10",
   "nextRunLabel": "18.12 08:30 civarı",
-  "summary": "68 ilan takipte · tam uygun 0 · kısmen 1\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n66 yeni ilan şartlarına uymadığı için elendi.",
+  "summary": "67 ilan takipte · tam uygun 0 · kısmen 1\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n66 yeni ilan şartlarına uymadığı için elendi.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital'deki açık ilanlar ve ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Deneme çalıştırması"
  }
