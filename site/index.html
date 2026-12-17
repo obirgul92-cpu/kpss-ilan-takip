@@ -324,7 +324,7 @@ const active=()=>all().filter(j=>!j.archived&&!(j.days!=null&&j.days<0));
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){toast('Bu tarayıcı kayıt yapmaya izin vermiyor');return false}}};
 function save(path,data){if(path==='meta/profile')LS.set('kpss.profile',data);else if(path.startsWith('state/')){const all=LS.get('kpss.state',{});all[path.slice(6)]=data;LS.set('kpss.state',all)}return Promise.resolve()}
 const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o))));const dec=t=>JSON.parse(decodeURIComponent(escape(atob(String(t).trim().replace(/^#?p=/,'').replace(/^.*#p=/,'')))));
-function importCode(t){const o=dec(t);if(o.profile&&typeof o.profile==='object'){S.profile=o.profile;LS.set('kpss.profile',o.profile)}if(o.state&&typeof o.state==='object'){S.state={...S.state,...o.state};LS.set('kpss.state',S.state)}return o}
+function importCode(t){let o;try{o=JSON.parse(String(t).trim());if(o&&o.level&&!o.profile)o={profile:o}}catch(e){o=dec(t)}if(o.profile&&typeof o.profile==='object'){S.profile=o.profile;LS.set('kpss.profile',o.profile)}if(o.state&&typeof o.state==='object'){S.state={...S.state,...o.state};LS.set('kpss.state',S.state)}return o}
 function setState(id,patch){const cur={...(S.state[id]||{}),...patch};S.state[id]=cur;save('state/'+id,cur)}
 let toastT;function toast(t){let el=$('#toast');if(!el){el=document.createElement('div');el.id='toast';document.body.appendChild(el)}el.textContent=t;el.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>el.hidden=true,2600)}
 
