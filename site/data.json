@@ -1,0 +1,245 @@
+{
+ "generatedAt": "2026-12-17T11:32:33+03:00",
+ "jobs": [
+  {
+   "institution": "Hakimler ve Savcılar Kurulu",
+   "position": "Veri Hazırlama ve Kontrol İşletmeni (kadrolu, 9. derece)",
+   "kadro": "Memur (kurum sınavı)",
+   "code": "VHKİ",
+   "count": 7,
+   "cities": [
+    "Ankara"
+   ],
+   "startDate": "2026-12-14",
+   "endDate": "2026-12-18",
+   "method": "Kariyer Kapısı (e-Devlet şifresiyle), yalnızca elektronik",
+   "selection": "KPSS %40 + klavye uygulama sınavı %40 + sözlü %20; sözlüde en az 70",
+   "url": "https://kariyerkapisi.gov.tr/isealim",
+   "reqs": {
+    "education": [
+     "Lisans",
+     "Önlisans",
+     "Lise"
+    ],
+    "dept": {
+     "list": [
+      "Fakülte/yüksekokulların bilgisayar bölümü",
+      "Adalet yüksekokulu",
+      "MYO adalet bölümü / adalet önlisans",
+      "Lisenin ticaret veya bilgisayar bölümü"
+     ],
+     "unclear": [
+      "bilgisayar",
+      "bilişim"
+     ],
+     "note": "YBS'nin 'bilgisayar bölümü' sayılıp sayılmayacağı ilanda açık değil. Alternatif: en az lise + MEB onaylı ya da kamu kurumunca verilmiş daktilo/bilgisayar sertifikası (profilinde yok)."
+    },
+    "kpss": {
+     "type": "P3",
+     "min": 70,
+     "years": [
+      "2026"
+     ]
+    },
+    "age": {
+     "bornOnOrAfter": "1991-01-01",
+     "note": "Sınav yılının 1 Ocak'ında 36 yaşını doldurmamış olmak"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
+    }
+   },
+   "dates": [
+    {
+     "label": "Klavye uygulama sınavı",
+     "date": "2027-01-09"
+    },
+    {
+     "label": "Sözlü sınav",
+     "date": "2027-01-28"
+    }
+   ],
+   "chanceNote": "7 kadro var; klavye sınavı %40 ağırlıklı olduğundan hızlı yazıyorsan KPSS farkını kapatabilirsin.",
+   "claudeNote": "Son gün 18 Aralık. Bölüm şartı belirsiz: başvurmadan önce HSK İnsan Kaynakları'na YBS'nin kabul edilip edilmediğini sor. Sertifika yolu için belgenin son başvuru gününe kadar elinde olması gerekiyor.",
+   "otherConditions": [
+    "657 sayılı Kanun 48. madde genel şartları",
+    "Güvenlik soruşturması ve arşiv araştırması olumlu olmak",
+    "Yalnızca bir pozisyona başvuru; birden fazlası tüm başvuruları geçersiz kılar",
+    "Uygulama sınavı: 3 dakikada en az 90 kelime, doğru imla ve noktalama"
+   ],
+   "documents": [
+    "Barkodlu SGK hizmet dökümü",
+    "Barkodlu nüfus kayıt örneği",
+    "Gerekiyorsa sertifika / kurs bitirme belgesi",
+    "Mezuniyet bilgisi e-Devlet'ten gelmezse onaylı diploma (PDF)"
+   ],
+   "verifiedFrom": "HSK resmî ilan metni (PDF kopyası) ve memurlar.net'teki Kamu İlan metni",
+   "sources": [
+    {
+     "name": "İlan metni (PDF)",
+     "url": "https://www.isinolsa.com/wp-content/uploads/2026/11/Hakimler-ve-Savcilar-Kurulu.pdf"
+    },
+    {
+     "name": "memurlar.net",
+     "url": "https://ilan.memurlar.net/ilan/87120/hakimler-ve-savcilar-kurulu-8-memur-alacak.html"
+    }
+   ],
+   "addedAt": "2026-12-16",
+   "dedupeKey": "hakimler ve savcılar kurulu|vhki̇|2026-12-18",
+   "archived": false,
+   "id": "hsk-vhki-2026"
+  },
+  {
+   "institution": "ÖSYM – KPSS-2026/2 merkezi yerleştirme",
+   "position": "Memur kadroları (lisans, P3) – tercih dönemi",
+   "kadro": "Memur (ÖSYM merkezi yerleştirme)",
+   "code": "Kılavuz yayımlanınca belli olacak",
+   "count": "Kılavuzda belirtilecek",
+   "cities": [
+    "Türkiye geneli"
+   ],
+   "startDate": "2026-12-17",
+   "endDate": "2026-12-24",
+   "method": "ÖSYM AİS (ais.osym.gov.tr) veya mobil uygulama, en fazla 30 tercih",
+   "selection": "KPSS puanı ve tercih sırasına göre ÖSYM merkezi yerleştirme",
+   "url": "https://osym.gov.tr/Duyurular/Index",
+   "reqs": {
+    "education": [
+     "Lisans"
+    ],
+    "dept": {
+     "unknown": true,
+     "note": "Tercih kılavuzu 16 Aralık itibarıyla yayımlanmadı. YBS için bölüme özel nitelik kodları ve 'herhangi bir lisans programı' kodları çıkabilir; kılavuz gelince kadrolar tek tek eklenecek."
+    },
+    "kpss": {
+     "type": "P3",
+     "min": null,
+     "years": [
+      "2026"
+     ],
+     "unknown": true,
+     "note": "Geçerli puan yılı kılavuzla kesinleşecek; lisans için 2026 KPSS P3 bekleniyor."
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
+    }
+   },
+   "history": [
+    {
+     "label": "KPSS-2025/2 · Bilgisayar İşletmeni (lisans)",
+     "min": 70.27,
+     "median": 80.33,
+     "max": 82.92
+    },
+    {
+     "label": "KPSS-2026/1 · Bilgisayar İşletmeni (lisans)",
+     "min": 70.98,
+     "median": 79.48,
+     "max": 90.8
+    }
+   ],
+   "historyNote": "Örnek olarak YBS mezunlarının sık tercih ettiği Bilgisayar İşletmeni kadroları gösterildi (kpss.digital'in ÖSYM yerleştirme sonuçlarından derlemesi). Her kadronun tabanı ayrıdır.",
+   "chanceNote": "Kılavuz çıkınca YBS ile girilebilen her kod ayrı değerlendirilecek.",
+   "claudeNote": "Bölüm şartı aramayan 4001 kodlu ('herhangi bir lisans programından mezun olmak') kadrolar ve YBS'ye açık kadrolar için ÖSYM tercih kılavuzundaki lisans tablosuna bak. Kılavuz duyurusu çıkınca Telegram'a bildirilir.",
+   "otherConditions": [
+    "657 sayılı Kanun 48. madde genel şartları",
+    "Tercihler yalnızca elektronik ortamda yapılır",
+    "Sonuç açıklanma tarihi: ilanda belirtilmemiş"
+   ],
+   "documents": [
+    "ÖSYM AİS şifresi ve T.C. kimlik numarası",
+    "Yerleşirsen: diploma / mezuniyet belgesi",
+    "Kılavuzdaki özel şartlara göre ek belgeler"
+   ],
+   "verifiedFrom": "ÖSYM 2026 yerleştirme takvimi (Milliyet, Cumhuriyet, CNN Türk haberleri, 16 Aralık 2026). Resmî kılavuz henüz yok.",
+   "sources": [
+    {
+     "name": "Milliyet haberi",
+     "url": "https://www.milliyet.com.tr/galeri/osym-merkezi-atama-takvimi-kpss-2026-2-tercihleri-ne-zaman-baslayacak-kpss-2026-2-tercih-kilavuzu-yayimlandi-mi-7722804"
+    },
+    {
+     "name": "Geçmiş tabanlar",
+     "url": "https://kpss.digital/kadro-bulucu/unvan/bilgisayar-isletmeni/"
+    }
+   ],
+   "addedAt": "2026-12-16",
+   "dedupeKey": "ösym – kpss-2026/2 merkezi yerleştirme|kılavuz yayımlanınca belli olacak|2026-12-24",
+   "archived": false,
+   "id": "osym-kpss-2026-2"
+  }
+ ],
+ "events": [
+  {
+   "id": "kpss-2026-2-tercih-bas",
+   "date": "2026-12-17",
+   "title": "KPSS-2026/2 tercihleri başlıyor",
+   "url": "https://osym.gov.tr/Duyurular/Index",
+   "note": "Kılavuzun bu tarihte ya da hemen öncesinde yayımlanması bekleniyor"
+  },
+  {
+   "id": "kpss-2026-2-tercih-son",
+   "date": "2026-12-24",
+   "title": "KPSS-2026/2 son tercih günü",
+   "url": "https://osym.gov.tr/Duyurular/Index",
+   "note": "Sonuç tarihi: ilanda belirtilmemiş"
+  }
+ ],
+ "sources": [
+  {
+   "id": "kpss-digital",
+   "order": 1,
+   "name": "kpss.digital (lisans ilanları)",
+   "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
+   "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
+   "found": 0,
+   "lastScanLabel": "17.12 11:32",
+   "note": "0 ilanın ayrıntısı okundu"
+  },
+  {
+   "id": "osym",
+   "order": 2,
+   "name": "ÖSYM duyuruları",
+   "url": "https://www.osym.gov.tr/",
+   "kind": "Resmî",
+   "found": 0,
+   "lastScanLabel": "17.12 11:32",
+   "note": "KPSS tercih/kılavuz duyuruları izleniyor; yenisi çıkınca Telegram'a yazılır."
+  },
+  {
+   "id": "kamu-ilan",
+   "order": 3,
+   "name": "Kamu İlan Portalı",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "kind": "Resmî",
+   "found": "—",
+   "lastScanLabel": "—",
+   "note": "Her ilandaki 'Resmî ilan' bağlantısı buraya ya da kurumun sayfasına gider."
+  },
+  {
+   "id": "errors",
+   "order": 9,
+   "name": "Tarama hataları",
+   "url": "",
+   "kind": "Bilgi",
+   "found": 3,
+   "lastScanLabel": "17.12 11:32",
+   "note": "liste https://kpss.digital/kadro-bulucu/lisans-mezunu/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)> | ÖSYM https://www.osym.gov.tr/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)> | ÖSYM https://osym.gov.tr/Duyurular/Index: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  }
+ ],
+ "scan": {
+  "lastRun": "2026-12-17T11:32:33+03:00",
+  "lastRunLabel": "17.12.2026 11:32",
+  "nextRunLabel": "18.12 08:30 civarı",
+  "summary": "2 ilan takipte · tam uygun 0 · kısmen 1\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n⚠️ Taramada 3 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz): kpss.digital'deki açık ilanlar ve ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
+  "notify": "Deneme çalıştırması"
+ }
+}

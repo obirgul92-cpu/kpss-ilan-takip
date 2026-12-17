@@ -1,0 +1,69 @@
+name: KPSS ilan taraması
+
+on:
+  schedule:
+    - cron: "30 5 * * *"     # her gün 08:30 (Türkiye); GitHub birkaç dakika geciktirebilir
+  workflow_dispatch:          # Actions sekmesinden "Run workflow" ile elle çalıştırma
+  push:
+    branches: [main]
+    paths: ["scraper/**", "site/**", "data/manual.json", "data/events.json", ".github/workflows/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: kpss-takip
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Testler
+        run: python -m unittest discover -s tests
+
+      - name: Tarama ve Telegram özeti
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          KPSS_PROFILE: ${{ secrets.KPSS_PROFILE }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            python -m scraper.main --dry-run   # kod değişikliğinde Telegram'a yazmadan siteyi günceller
+          else
+            python -m scraper.main
+          fi
+
+      - name: Veriyi kaydet
+        if: always()
+        run: |
+          git config user.name "kpss-takip-bot"
+          git config user.email "kpss-takip-bot@users.noreply.github.com"
+          git add data/ site/data.json
+          git diff --cached --quiet || git commit -m "Tarama $(TZ=Europe/Istanbul date +'%F %H:%M')"
+          git pull --rebase --autostash || true
+          git push || true
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: scan
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

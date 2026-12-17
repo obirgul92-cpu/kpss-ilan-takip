@@ -1,0 +1,21 @@
+{
+ "time": "2026-12-17T11:32:33+03:00",
+ "token_set": false,
+ "profile_from_secret": false,
+ "listed": 0,
+ "parsed": 0,
+ "parse_failed": 0,
+ "jobs": 2,
+ "active": 2,
+ "full": 0,
+ "part": 1,
+ "new_good": 0,
+ "soon": 0,
+ "sent": false,
+ "errors": [
+  "liste https://kpss.digital/kadro-bulucu/lisans-mezunu/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ÖSYM https://www.osym.gov.tr/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ÖSYM https://osym.gov.tr/Duyurular/Index: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+ ],
+ "ok": true
+}
