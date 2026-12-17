@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:32:33+03:00",
+ "generatedAt": "2026-12-17T11:55:50+03:00",
  "jobs": [
   {
    "institution": "Hakimler ve Savcılar Kurulu",
@@ -190,6 +190,146 @@
    "title": "KPSS-2026/2 son tercih günü",
    "url": "https://osym.gov.tr/Duyurular/Index",
    "note": "Sonuç tarihi: ilanda belirtilmemiş"
+  },
+  {
+   "id": "osym-22-eylul-2026-2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-kil",
+   "date": "2026-12-17",
+   "title": "22 Eylül 2026 2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT): Kılavuzlar ve Başvuru Bilgileri",
+   "url": "https://www.osym.gov.tr/2026-kpss-din-hizmetleri-alan-bilgisi-dhbt-kilavuzlar-ve-basvuru-bilgileri",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-27-agustos-2026-2026-kpss-ortaogretim-kilavuz-ve-basvuru-bil",
+   "date": "2026-12-17",
+   "title": "27 Ağustos 2026 2026-KPSS Ortaöğretim: Kılavuz ve Başvuru Bilgileri",
+   "url": "https://www.osym.gov.tr/2026-kpss-ortaogretim-kilavuz-ve-basvuru-bilgileri",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-29-temmuz-2026-2026-kpss-on-lisans-kilavuz-ve-basvuru-bilgil",
+   "date": "2026-12-17",
+   "title": "29 Temmuz 2026 2026-KPSS Ön Lisans: Kılavuz ve Başvuru Bilgileri",
+   "url": "https://www.osym.gov.tr/2026-kpss-on-lisans-kilavuz-ve-basvuru-bilgileri",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-24-temmuz-2026-kpss-2026-1-bazi-kamu-kurum-ve-kuruluslarinin",
+   "date": "2026-12-17",
+   "title": "24 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı",
+   "url": "https://www.osym.gov.tr/kpss-20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-24-temmuz-2026-kpss-2026-1-bazi-kamu-kurum-ve-kuruluslarin-k",
+   "date": "2026-12-17",
+   "title": "24 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
+   "url": "https://www.osym.gov.tr/kpss-20261-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-3-temmuz-2026-kpss-2026-1-bazi-kamu-kurum-ve-kuruluslarinin-",
+   "date": "2026-12-17",
+   "title": "3 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+   "url": "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-2-temmuz-2026-kpss-2026-1-bazi-kamu-kurum-ve-kuruluslarinin-",
+   "date": "2026-12-17",
+   "title": "2 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+   "url": "https://www.osym.gov.tr/kpss20261-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-30-haziran-2026-2026-kpss-lisans-kilavuz-ve-basvuru-bilgiler",
+   "date": "2026-12-17",
+   "title": "30 Haziran 2026 2026-KPSS Lisans: Kılavuz ve Başvuru Bilgileri",
+   "url": "https://www.osym.gov.tr/2026kpss-lisans-kilavuz-ve-basvuru-bilgileri",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-28-nisan-2026-2026-engelli-kamu-personeli-secme-sinavi-ekpss",
+   "date": "2026-12-17",
+   "title": "28 Nisan 2026 2026-Engelli Kamu Personeli Seçme Sınavı (EKPSS) Kura Başvuru Kılavuzu ve Başvuru Bilgileri",
+   "url": "https://www.osym.gov.tr/2026engelli-kamu-personeli-secme-sinavi-ekpss-kura-basvuru-kilavuzu-ve-basvuru-bilgileri",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-14-nisan-2026-isitme-engelli-adaylar-icin-hazirlanmis-2026-e",
+   "date": "2026-12-17",
+   "title": "14 Nisan 2026 İşitme Engelli Adaylar İçin Hazırlanmış 2026 EKPSS ve Kura Kılavuzu",
+   "url": "https://www.osym.gov.tr/isitme-engelli-adaylar-icin-hazirlanmis-2026-ekpss-ve-kura-kilavuzu",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-14-nisan-2026-gorme-engelli-adaylar-icin-hazirlanmis-2026-ek",
+   "date": "2026-12-17",
+   "title": "14 Nisan 2026 Görme Engelli Adaylar İçin Hazırlanmış 2026 EKPSS ve Kura Kılavuzu",
+   "url": "https://www.osym.gov.tr/gorme-engelli-adaylar-icin-hazirlanmis-2026-ekpss-ve-kura-kilavuzu",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-3-subat-2026-2026-ekpss-kilavuz-tablolar-ve-basvuru-bilgiler",
+   "date": "2026-12-17",
+   "title": "3 Şubat 2026 2026-EKPSS: Kılavuz, Tablolar ve Başvuru Bilgileri",
+   "url": "https://www.osym.gov.tr/2026ekpss-kilavuz-tablolar-ve-basvuru-bilgileri",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-2-subat-2026-2026-ekpss-sinav-sonucu-ile-yapilan-yerlestirme",
+   "date": "2026-12-17",
+   "title": "2 Şubat 2026 2026-EKPSS: Sınav Sonucu ile Yapılan Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
+   "url": "https://www.osym.gov.tr/2026ekpss-sinav-sonucu-ile-yapilan-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-2-subat-2026-2026-ekpss-kura-ile-engelli-kamu-personeli-yerl",
+   "date": "2026-12-17",
+   "title": "2 Şubat 2026 2026-EKPSS/Kura İle Engelli Kamu Personeli Yerleştirme: Kura Usulü İle Yapılan Yerleştirme Sonuçları Açıklandı",
+   "url": "https://www.osym.gov.tr/2026ekpsskura-ile-engelli-kamu-personeli-yerlestirme-kura-usulu-ile-yapilan-yerlestirme-sonuclari-aciklandi",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-2-subat-2026-2026-ekpss-kura-ile-engelli-kamu-personeli-yerl",
+   "date": "2026-12-17",
+   "title": "2 Şubat 2026 2026-EKPSS/Kura İle Engelli Kamu Personeli Yerleştirme: Sınav Sonucu İle Yapılan Yerleştirme Sonuçları Açıklandı",
+   "url": "https://www.osym.gov.tr/2026ekpsskura-ile-engelli-kamu-personeli-yerlestirme-sinav-sonucu-ile-yapilan-yerlestirme-sonuclari-aciklandi",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-9-ocak-2026-2026-ekpss-kura-tercih-kilavuzundan-yerlestirme-",
+   "date": "2026-12-17",
+   "title": "9 Ocak 2026 2026-EKPSS/Kura Tercih Kılavuzundan Yerleştirme İçin Tercih Yapan/Tercih Yapacak Adayların Dikkatine",
+   "url": "https://www.osym.gov.tr/2026ekpsskura-tercih-kilavuzundan-yerlestirme-icin-tercih-yapantercih-yapacak-adaylarin-dikkatine",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-7-ocak-2026-2026-ekpss-kura-ile-engelli-kamu-personeli-yerle",
+   "date": "2026-12-17",
+   "title": "7 Ocak 2026 2026-EKPSS/Kura İle Engelli Kamu Personeli Yerleştirme Tercih Kılavuzu ve Tablolar",
+   "url": "https://www.osym.gov.tr/2026ekpsskura-ile-engelli-kamu-personeli-yerlestirme-tercih-kilavuzu-ve-tablolar",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-7-ocak-2026-2026-ekpss-kura-ile-engelli-kamu-personeli-yerle",
+   "date": "2026-12-17",
+   "title": "7 Ocak 2026 2026-EKPSS/Kura ile Engelli Kamu Personeli Yerleştirme: Bazı Kamu Kurum ve Kuruluşlarının Kadrolarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+   "url": "https://www.osym.gov.tr/2026ekpsskura-ile-engelli-kamu-personeli-yerlestirme-bazi-kamu-kurum-ve-kuruluslarinin-kadrolarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-7-ocak-2026-kpss-2025-2-bazi-kamu-kurum-ve-kuruluslarin-kadr",
+   "date": "2026-12-17",
+   "title": "7 Ocak 2026 KPSS-2025/2: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
+   "url": "https://www.osym.gov.tr/kpss20252-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-7-ocak-2026-kpss-2025-2-bazi-kamu-kurum-ve-kuruluslarinin-ka",
+   "date": "2026-12-17",
+   "title": "7 Ocak 2026 KPSS-2025/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı",
+   "url": "https://www.osym.gov.tr/kpss20252-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-sonuclari-aciklandi",
+   "note": "ÖSYM duyurusu"
   }
  ],
  "sources": [
@@ -200,7 +340,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 0,
-   "lastScanLabel": "17.12 11:32",
+   "lastScanLabel": "17.12 11:55",
    "note": "0 ilanın ayrıntısı okundu"
   },
   {
@@ -209,8 +349,8 @@
    "name": "ÖSYM duyuruları",
    "url": "https://www.osym.gov.tr/",
    "kind": "Resmî",
-   "found": 0,
-   "lastScanLabel": "17.12 11:32",
+   "found": 20,
+   "lastScanLabel": "17.12 11:55",
    "note": "KPSS tercih/kılavuz duyuruları izleniyor; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -222,24 +362,14 @@
    "found": "—",
    "lastScanLabel": "—",
    "note": "Her ilandaki 'Resmî ilan' bağlantısı buraya ya da kurumun sayfasına gider."
-  },
-  {
-   "id": "errors",
-   "order": 9,
-   "name": "Tarama hataları",
-   "url": "",
-   "kind": "Bilgi",
-   "found": 3,
-   "lastScanLabel": "17.12 11:32",
-   "note": "liste https://kpss.digital/kadro-bulucu/lisans-mezunu/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)> | ÖSYM https://www.osym.gov.tr/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)> | ÖSYM https://osym.gov.tr/Duyurular/Index: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-17T11:32:33+03:00",
-  "lastRunLabel": "17.12.2026 11:32",
+  "lastRun": "2026-12-17T11:55:50+03:00",
+  "lastRunLabel": "17.12.2026 11:55",
   "nextRunLabel": "18.12 08:30 civarı",
-  "summary": "2 ilan takipte · tam uygun 0 · kısmen 1\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n⚠️ Taramada 3 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
-  "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz): kpss.digital'deki açık ilanlar ve ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
+  "summary": "2 ilan takipte · tam uygun 0 · kısmen 1\n\n🏛 ÖSYM duyurusu\n• 22 Eylül 2026 2026-KPSS Din Hizmetleri Alan Bilgisi (DHBT): Kılavuzlar ve Başvuru Bilgileri\n• 27 Ağustos 2026 2026-KPSS Ortaöğretim: Kılavuz ve Başvuru Bilgileri\n• 29 Temmuz 2026 2026-KPSS Ön Lisans: Kılavuz ve Başvuru Bilgileri\n• 24 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı\n• 24 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler\n• 3 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar\n• 2 Temmuz 2026 KPSS-2026/1: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması\n• 30 Haziran 2026 2026-KPSS Lisans: Kılavuz ve Başvuru Bilgileri\n• 28 Nisan 2026 2026-Engelli Kamu Personeli Seçme Sınavı (EKPSS) Kura Başvuru Kılavuzu ve Başvuru Bilgileri\n• 14 Nisan 2026 İşitme Engelli Adaylar İçin Hazırlanmış 2026 EKPSS ve Kura Kılavuzu\n• 14 Nisan 2026 Görme Engelli Adaylar İçin Hazırlanmış 2026 EKPSS ve Kura Kılavuzu\n• 3 Şubat 2026 2026-EKPSS: Kılavuz, Tablolar ve Başvuru Bilgileri\n• 2 Şubat 2026 2026-EKPSS: Sınav Sonucu ile Yapılan Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler\n• 2 Şubat 2026 2026-EKPSS/Kura İle Engelli Kamu Personeli Yerleştirme: Kura Usulü İle Yapılan Yerleştirme Sonuçları Açıklandı\n• 2 Şubat 2026 2026-EKPSS/Kura İle Engelli Kamu Personeli Yerleştirme: Sınav Sonucu İle Yapılan Yerleştirme Sonuçları Açıklandı\n• 9 Ocak 2026 2026-EKPSS/Kura Tercih Kılavuzundan Yerleştirme İçin Tercih Yapan/Tercih Yapacak Adayların Dikkatine\n• 7 Ocak 2026 2026-EKPSS/Kura İle Engelli Kamu Personeli Yerleştirme Tercih Kılavuzu ve Tablolar\n• 7 Ocak 2026 2026-EKPSS/Kura ile Engelli Kamu Personeli Yerleştirme: Bazı Kamu Kurum ve Kuruluşlarının Kadrolarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması\n• 7 Ocak 2026 KPSS-2025/2: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler\n• 7 Ocak 2026 KPSS-2025/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı",
+  "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital'deki açık ilanlar ve ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Deneme çalıştırması"
  }
 }
