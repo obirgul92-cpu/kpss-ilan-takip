@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T19:14:30+03:00",
+ "generatedAt": "2026-12-17T19:25:02+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -5154,72 +5154,6 @@
    "archived": false
   },
   {
-   "id": "isper-a-s-ibb-istiraki-ziraat-alaninda-egitmen-alimi-20260522",
-   "institution": "İSPER A.Ş. (İBB iştiraki)",
-   "position": "Ziraat Alanında Eğitmen alımı",
-   "kadro": "Diğer",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "İstanbul"
-   ],
-   "startDate": "2026-05-22",
-   "endDate": "2026-12-31",
-   "endTime": null,
-   "method": "Kurumun çevrim içi başvuru sayfası",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://kpss.digital/kadro-bulucu/ilan/isper-a-s-ibb-istiraki-ziraat-alaninda-egitmen-alimi-20260522/",
-   "reqs": {
-    "education": [
-     "Yüksek Lisans",
-     "Lisans",
-     "Önlisans"
-    ],
-    "kpss": {
-     "type": "KPSS",
-     "min": null,
-     "years": [],
-     "note": "KPSS puanı aranmıyor"
-    },
-    "dept": {
-     "list": [
-      "ARI YETİŞTİRİCİLİĞİ PROGRAMINDA EĞİTMEN Ön Lisans Arıcılık bölümünden veya Lisans Zootekni, Hayvansal Üretim bölümlerinden mezun, Pedagojik Formasyon belgesi olan veya Halk Eğitim Merkezlerinden…"
-     ],
-     "note": "Pozisyon: Ziraat Alanında Eğitmen İstanbul"
-    },
-    "military": {
-     "accept": [
-      "Yapıldı",
-      "Muaf",
-      "Tecilli"
-     ]
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [
-    "Kadrolar: Ziraat Alanında Eğitmen İstanbul (–)",
-    "ARI YETİŞTİRİCİLİĞİ PROGRAMINDA EĞİTMEN",
-    "Ön Lisans Arıcılık bölümünden veya Lisans Zootekni, Hayvansal Üretim bölümlerinden mezun,",
-    "Pedagojik Formasyon belgesi olan veya Halk Eğitim Merkezlerinden alınan Usta Öğretici Oryantasyon belgesi olan adaylar…",
-    "BAHÇE BAKIMI PROGRAMINDA EĞİTMEN",
-    "Lisans Bitkisel Üretim, Bahçe Bitkileri, Tarla Bitkileri, Tarımsal Yapılar ve Sulama, Bitki Koruma, Toprak Bilimi ve Bitki Besleme, Tarım…",
-    "Pedagojik Formasyon belgesi olan veya Halk Eğitim Merkezlerinden alınan Usta Öğretici Oryantasyon belgesi olan adaylar…",
-    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır."
-   ],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
-   "sources": [
-    {
-     "name": "kpss.digital özeti",
-     "url": "https://kpss.digital/kadro-bulucu/ilan/isper-a-s-ibb-istiraki-ziraat-alaninda-egitmen-alimi-20260522/"
-    }
-   ],
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
    "id": "istanbul-sehir-hatlari-a-s-ibb-istiraki-kaptan-alimi-20260323",
    "institution": "İstanbul Şehir Hatları A.Ş. (İBB iştiraki)",
    "position": "Kaptan alımı",
@@ -5724,6 +5658,72 @@
     }
    ],
    "id": "iskur-saglik-bakanligi-saglik-bakanligi-mufettis-yardimciligi-sina-20261231",
+   "addedAt": "2026-12-17",
+   "archived": false
+  },
+  {
+   "id": "isper-a-s-ibb-istiraki-ziraat-alaninda-egitmen-alimi-20260522",
+   "institution": "İSPER A.Ş. (İBB iştiraki)",
+   "position": "Ziraat Alanında Eğitmen alımı",
+   "kadro": "Diğer",
+   "code": "İlanda belirtilmemiş",
+   "count": null,
+   "cities": [
+    "İstanbul"
+   ],
+   "startDate": "2026-05-22",
+   "endDate": "2026-12-31",
+   "endTime": null,
+   "method": "Kurumun çevrim içi başvuru sayfası",
+   "selection": "İlanda belirtilmemiş",
+   "url": "https://kpss.digital/kadro-bulucu/ilan/isper-a-s-ibb-istiraki-ziraat-alaninda-egitmen-alimi-20260522/",
+   "reqs": {
+    "education": [
+     "Yüksek Lisans",
+     "Lisans",
+     "Önlisans"
+    ],
+    "kpss": {
+     "type": "KPSS",
+     "min": null,
+     "years": [],
+     "note": "KPSS puanı aranmıyor"
+    },
+    "dept": {
+     "list": [
+      "ARI YETİŞTİRİCİLİĞİ PROGRAMINDA EĞİTMEN Ön Lisans Arıcılık bölümünden veya Lisans Zootekni, Hayvansal Üretim bölümlerinden mezun, Pedagojik Formasyon belgesi olan veya Halk Eğitim Merkezlerinden…"
+     ],
+     "note": "Pozisyon: Ziraat Alanında Eğitmen İstanbul"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
+    }
+   },
+   "history": [],
+   "historyNote": "",
+   "otherConditions": [
+    "Kadrolar: Ziraat Alanında Eğitmen İstanbul (–)",
+    "ARI YETİŞTİRİCİLİĞİ PROGRAMINDA EĞİTMEN",
+    "Ön Lisans Arıcılık bölümünden veya Lisans Zootekni, Hayvansal Üretim bölümlerinden mezun,",
+    "Pedagojik Formasyon belgesi olan veya Halk Eğitim Merkezlerinden alınan Usta Öğretici Oryantasyon belgesi olan adaylar…",
+    "BAHÇE BAKIMI PROGRAMINDA EĞİTMEN",
+    "Lisans Bitkisel Üretim, Bahçe Bitkileri, Tarla Bitkileri, Tarımsal Yapılar ve Sulama, Bitki Koruma, Toprak Bilimi ve Bitki Besleme, Tarım…",
+    "Pedagojik Formasyon belgesi olan veya Halk Eğitim Merkezlerinden alınan Usta Öğretici Oryantasyon belgesi olan adaylar…",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır."
+   ],
+   "documents": [],
+   "dates": [],
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
+   "sources": [
+    {
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/isper-a-s-ibb-istiraki-ziraat-alaninda-egitmen-alimi-20260522/"
+    }
+   ],
    "addedAt": "2026-12-17",
    "archived": false
   },
@@ -8440,8 +8440,8 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 73,
-   "lastScanLabel": "17.12 19:14",
-   "note": "65 ilanın ayrıntısı okundu, 8 okunamadı"
+   "lastScanLabel": "17.12 19:25",
+   "note": "64 ilanın ayrıntısı okundu, 9 okunamadı"
   },
   {
    "id": "memurlar",
@@ -8450,7 +8450,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 15,
-   "lastScanLabel": "17.12 19:14",
+   "lastScanLabel": "17.12 19:25",
    "note": "8 yeni ilan eklendi, 5 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -8460,7 +8460,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "17.12 19:14",
+   "lastScanLabel": "17.12 19:25",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -8470,7 +8470,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 12,
-   "lastScanLabel": "17.12 19:14",
+   "lastScanLabel": "17.12 19:25",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -8480,7 +8480,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 6,
-   "lastScanLabel": "17.12 19:14",
+   "lastScanLabel": "17.12 19:25",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -8490,7 +8490,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "17.12 19:14",
+   "lastScanLabel": "17.12 19:25",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -8542,13 +8542,23 @@
    "found": 12,
    "lastScanLabel": "17.12 18:18",
    "note": "0 ilan eklendi, 0 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
+  },
+  {
+   "id": "errors",
+   "order": 20,
+   "name": "Tarama hataları",
+   "url": "",
+   "kind": "Bilgi",
+   "found": 2,
+   "lastScanLabel": "17.12 19:25",
+   "note": "detay https://kpss.digital/kadro-bulucu/ilan/isper-a-s-ibb-istiraki-ziraat-alaninda-egitmen-alimi-20260522/: TimeoutError: The read operation timed out | ÖSYM: <urlopen error [Errno 104] Connection reset by peer>"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-17T19:14:30+03:00",
-  "lastRunLabel": "17.12.2026 19:14",
+  "lastRun": "2026-12-17T19:25:02+03:00",
+  "lastRunLabel": "17.12.2026 19:25",
   "nextRunLabel": "18.12 08:30 civarı",
-  "summary": "118 ilan takipte · tam uygun 0 · kısmen 17\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 7 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n🗂 Resmî portallarda 14 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Konya Karatay Belediyesi – Konya Karatay Belediyesi Zabıta Memuru Alım İlanı · 1 gün · aç\n• Tokat Tanoba Belediyesi – Tokat Tanoba Belediyesi Memur Alım İlanı · 1 gün · aç\n• Muğla Ula Belediyesi – Muğla Ula Belediyesi Zabıta Memuru Alım İlanı · 6 gün · aç\n• Marmara Üniversitesi – 3 sözleşmeli personel alacak · 8 gün · aç\n• Türkiye Su Enstitüsü Başkanlığı – Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı · 8 gün · aç\n• Cumhurbaşkanlığı Siber Güvenlik Başkanlığı – Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı · 8 gün · aç\n• Doğa ve Milli Parklar Genel Müdürlüğü – Doğa ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı · 10 gün · aç\n• Orman Genel Müdürlüğü – 76 sözleşmeli personel alacak · 11 gün · aç\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 14 gün · aç\n• Bolu Gerede Belediyesi – Bolu Gerede Belediyesi Zabıta Memuru Alım İlanı · 22 gün · aç\n… ve 4 ilan daha uygulamada.\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · 1 gün kaldı · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 3 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n101 yeni ilan şartlarına uymadığı için elendi.",
+  "summary": "117 ilan takipte · tam uygun 0 · kısmen 16\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 7 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n🗂 Resmî portallarda 13 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Konya Karatay Belediyesi – Konya Karatay Belediyesi Zabıta Memuru Alım İlanı · 1 gün · aç\n• Tokat Tanoba Belediyesi – Tokat Tanoba Belediyesi Memur Alım İlanı · 1 gün · aç\n• Muğla Ula Belediyesi – Muğla Ula Belediyesi Zabıta Memuru Alım İlanı · 6 gün · aç\n• Türkiye Su Enstitüsü Başkanlığı – Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı · 8 gün · aç\n• Cumhurbaşkanlığı Siber Güvenlik Başkanlığı – Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı · 8 gün · aç\n• Doğa ve Milli Parklar Genel Müdürlüğü – Doğa ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı · 10 gün · aç\n• Orman Genel Müdürlüğü – 76 sözleşmeli personel alacak · 11 gün · aç\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 14 gün · aç\n• Bolu Gerede Belediyesi – Bolu Gerede Belediyesi Zabıta Memuru Alım İlanı · 22 gün · aç\n• Karaman Başyayla Belediyesi – Karaman Başyayla Belediyesi Sözleşmeli Personel Alım İlanı · 22 gün · aç\n… ve 3 ilan daha uygulamada.\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · 1 gün kaldı · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 3 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n101 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 2 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Deneme çalıştırması"
  }
