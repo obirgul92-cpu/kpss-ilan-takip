@@ -1,5 +1,5 @@
 {
- "time": "2026-12-17T18:18:22+03:00",
+ "time": "2026-12-17T18:51:46+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 0,
@@ -17,46 +17,46 @@
   "stats": {
    "kamuilan": {
     "items": 190,
-    "new": 23,
-    "duplicate": 103,
-    "skipped": 64,
-    "thin": 23
+    "new": 16,
+    "duplicate": 94,
+    "skipped": 80,
+    "thin": 7
    },
    "iskur": {
     "items": 42,
-    "new": 5,
-    "duplicate": 37,
+    "new": 12,
+    "duplicate": 30,
     "skipped": 0,
-    "thin": 5
+    "thin": 12
    },
    "ilangov": {
     "items": 74,
-    "new": 13,
-    "duplicate": 28,
-    "skipped": 33,
+    "new": 9,
+    "duplicate": 30,
+    "skipped": 35,
     "thin": 0
    },
    "kariyerkapisi": {
-    "items": 0,
-    "new": 0,
-    "duplicate": 0,
-    "skipped": 0,
-    "thin": 0
+    "items": 49,
+    "new": 10,
+    "duplicate": 33,
+    "skipped": 6,
+    "thin": 6
    },
    "yerel": {
-    "items": 0,
+    "items": 12,
     "new": 0,
     "duplicate": 0,
-    "skipped": 0,
+    "skipped": 12,
     "thin": 0
    }
   },
-  "remote": "2026-12-17T17:15:44"
+  "remote": "2026-12-17T18:18:33"
  },
- "jobs": 112,
- "active": 112,
+ "jobs": 135,
+ "active": 135,
  "full": 1,
- "part": 28,
+ "part": 39,
  "new_good": 2,
  "soon": 2,
  "applied": 0,
