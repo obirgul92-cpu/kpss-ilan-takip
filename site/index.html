@@ -580,7 +580,8 @@ function vProfile(){
   <p class="mut" style="font-size:13px;margin-top:8px">Kurulum bağlantısı GitHub anahtarını içerir; yalnızca kendi cihazına gönder (ör. Telegram'da "Kayıtlı Mesajlar").</p>`
   :`<p class="mut" style="font-size:14px;margin-bottom:10px">Değişikliklerin telefonda ve bilgisayarda aynı kalsın diye bir kez GitHub anahtarı gir. Anahtar yalnızca "gist" iznine sahip olmalı; repolarına erişemez.</p>
   <p style="margin-bottom:10px;font-size:14px"><a href="https://github.com/settings/tokens/new?scopes=gist&description=KPSS%20Ilan%20Takip" target="_blank" rel="noopener">Anahtar oluştur (GitHub)</a> → Expiration: No expiration → Generate token → kopyala</p>
-  <label class="fl">GitHub anahtarı<input type="password" id="ghTok" autocomplete="off" placeholder="ghp_…"></label>
+  <p class="mut" style="font-size:14px;margin-bottom:10px">Diğer cihazda eşitleme açıksa: orada Profil → <b>"Telefon kurulum bağlantısını kopyala"</b> ile aldığın bağlantıyı aşağıdaki kutuya yapıştırman yeterli.</p>
+  <label class="fl">GitHub anahtarı ya da kurulum bağlantısı<input type="text" id="ghTok" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ghp_… ya da https://…#p=…"></label>
   <button type="button" class="btn pri sm" id="syOn" style="margin-top:8px">Eşitlemeyi aç</button>`}
   <details class="mini" id="bkp" style="margin-top:12px"><summary>Elle yedek / profil metni</summary>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0"><button type="button" class="btn sm" id="cpCode">Yedek kodunu kopyala</button><button type="button" class="btn sm" id="cpProf">Profil metnini kopyala</button></div>
@@ -658,7 +659,8 @@ function bindProfile(){
  $('#cpCode').onclick=()=>cp(enc(backup()));
  $('#cpProf').onclick=()=>cp(JSON.stringify(S.profile||{}));
  const rr=()=>{const v=$('#view');v.dataset.r='';render(true)};
- if($('#syOn'))$('#syOn').onclick=async()=>{const t=$('#ghTok').value.trim();if(!t){toast('Anahtarı yapıştır');return}SY.token=t;SY.gist='';LS.set('kpss.gh',t);await sync();if(SY.err){toast('Bağlanamadı: '+SY.err);SY.token='';LS.set('kpss.gh','')}else toast('Eşitleme açıldı');rr()};
+ if($('#syOn'))$('#syOn').onclick=async()=>{let t=$('#ghTok').value.trim();if(!t){toast('Anahtarı ya da bağlantıyı yapıştır');return}
+  if(t.includes('#p=')){try{const o=dec(t);if(!o.gh)throw 0;t=o.gh}catch(e){toast('Bağlantı okunamadı');return}}SY.token=t;SY.gist='';LS.set('kpss.gh',t);await sync();if(SY.err){toast('Bağlanamadı: '+SY.err);SY.token='';LS.set('kpss.gh','')}else toast('Eşitleme açıldı');rr()};
  if($('#syNow'))$('#syNow').onclick=()=>sync();
  if($('#syOff'))$('#syOff').onclick=()=>{SY.token='';SY.gist='';LS.set('kpss.gh','');LS.set('kpss.gist','');setSy();rr()};
  if($('#cpGist'))$('#cpGist').onclick=()=>cp(SY.gist);
