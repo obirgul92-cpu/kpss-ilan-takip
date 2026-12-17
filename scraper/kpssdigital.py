@@ -20,7 +20,7 @@ LINK_RE = re.compile(r'href="((?:https://kpss\.digital)?/kadro-bulucu/ilan/[a-z0
 LABELS = ["Kontenjan", "Başvuru tarihleri", "Başvuru yolu", "Statü", "Öğrenim", "KPSS şartı",
           "Seçme yöntemi", "Sınav", "Görev yeri", "Yaş sınırı", "Yaş şartı", "Dil şartı", "Deneyim"]
 ANY_PATTERNS = ["herhangi bir lisans", "lisans programlarinin herhangi", "herhangi bir lisans programi",
-                "tum lisans", "lisans programlarinin birinden", "herhangi bir fakulte", "bolum sarti yok",
+                "tum lisans", "herhangi bir fakulte", "bolum sarti yok",
                 "bolum sarti aranmaz", "bolum ayrimi", "4001"]
 
 
@@ -139,7 +139,7 @@ def _dept(rows: list[dict], my_dept: str) -> dict:
             rank = 3
         elif mine and mine in f:
             rank = 3
-        elif "bilgisayar" in f or "bilisim" in f:
+        elif re.search(r"(?:bilgisayar|bilisim)(?: \w+)? bolum|(?:bilgisayar|bilisim) ile ilgili|(?:bilgisayar|bilisim) alan", f) or (("bilgisayar" in f or "bilisim" in f) and "muhendis" not in f):
             rank = 1
         else:
             rank = 0
@@ -178,7 +178,7 @@ def _positions(tabs, level_pref: str) -> list[dict]:
             if level_pref == "Lise":
                 return "lise" in f or "ortaogretim" in f
             return fold(level_pref) in f
-        pref = [r for r in rows if lvl_of(r["ogrenim"])]
+        pref = [r for r in rows if lvl_of(r["ogrenim"]) or (level_pref == "Lisans" and lvl_of(r["kpss"] + " " + r["nitelik"]))]
         return pref or rows
     return []
 
@@ -209,7 +209,7 @@ def parse_detail(url: str, page_html: str, my_dept: str = "", level: str = "Lisa
     h = strip_noise(page_html)
     m = re.search(r"<h1\b[^>]*>(.*?)</h1>", h, flags=re.S | re.I)
     title = clean(m.group(1)) if m else ""
-    if not title:
+    if not title or "2828" in title:   # 2828 sayılı Kanun kurası yalnızca hak sahiplerine açık
         return None
     if ":" in title:
         inst, pos = [x.strip() for x in title.split(":", 1)]
@@ -231,7 +231,7 @@ def parse_detail(url: str, page_html: str, my_dept: str = "", level: str = "Lisa
     if kp and "yok" not in kpf:
         types = re.findall(r"\bP\s?(\d{1,3})\b", kp, flags=re.I)
         mn = re.search(r"en az\s*(\d{2,3}(?:[.,]\d+)?)", kpf)
-        yrs = re.findall(r"(20\d\d)\s*kpss", kpf) or re.findall(r"kpss\s*(20\d\d)", kpf)
+        yrs = re.findall(r"20\d\d", kpf)
         reqs["kpss"] = {"type": "/".join("P" + t for t in dict.fromkeys(types)) or "KPSS",
                         "min": float(mn.group(1).replace(",", ".")) if mn else None,
                         "years": sorted(set(yrs)), "note": kp}
