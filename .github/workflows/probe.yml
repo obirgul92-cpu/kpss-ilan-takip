@@ -1,0 +1,37 @@
+name: Kaynak tanı (geliştirme)
+on:
+  push:
+    branches: [main]
+    paths: ["tools/**", ".github/workflows/probe.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kpss-takip
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Ağ tanısı (DNS / HTTP)
+        run: |
+          mkdir -p data/debug2
+          for h in www.ilan.gov.tr www.iskur.gov.tr kamuilan.sbb.gov.tr isealimkariyerkapisi.cbiko.gov.tr kariyerkapisi.cbiko.gov.tr www.kariyerkapisi.gov.tr yerelyonetimler.csb.gov.tr; do
+            echo "== $h" >> data/debug2/net.txt
+            (getent hosts $h || echo "DNS YOK") >> data/debug2/net.txt
+            curl -s -o /dev/null -m 25 -A "Mozilla/5.0 Chrome/131" -w "http=%{http_code} t=%{time_total}\n" https://$h/ >> data/debug2/net.txt 2>&1 || echo "curl hata $?" >> data/debug2/net.txt
+          done
+          curl -s -m 10 https://ipinfo.io/json >> data/debug2/net.txt || true
+      - run: pip install playwright==1.49.1 && python -m playwright install --with-deps chromium
+      - run: python tools/probe_browser.py
+      - run: |
+          git config user.name "kpss-takip-bot"
+          git config user.email "kpss-takip-bot@users.noreply.github.com"
+          git add -f data/debug2
+          git diff --cached --quiet || git commit -m "Kaynak tanı 2"
+          git pull --rebase --autostash || true
+          git push || true
