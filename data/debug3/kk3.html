@@ -1,0 +1,185 @@
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Kariyer Kapısı">
+    <meta name="author">
+    <title>Kariyer Kapısı</title>
+    <link href="/lib/fontawesome/css/all.min.cmhhdwqdyz.css" rel="stylesheet" type="text/css">
+    <link href="/css/fonts/montserrat.je45zfbkar.css" rel="stylesheet">
+    <link href="/css/sb-admin-2.min.144i151rki.css" rel="stylesheet">
+    <link href="/lib/toastr/toastr.7znil99lx5.css" rel="stylesheet">
+    <link href="/lib/colorbox/example1/colorbox.t1wv51xbek.css" rel="stylesheet">
+    <script src="/lib/jquery/dist/jquery.min.o1o13a6vjx.js"></script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.493y06b0oq.js"></script>
+    <script src="/lib/jquery-easing/jquery.easing.min.5n6xhusdby.js"></script>
+    <script src="/lib/colorbox/jquery.colorbox-min.fwjkep9pfy.js"></script>
+    <script src="/js/sb-admin-2.min.yi7fovv7uo.js"></script>
+    <style>
+        #colorbox #cboxClose { top: 0; right: 0; }
+        #cboxLoadedContent { margin-top: 28px; margin-bottom: 0; }
+        .card-body { padding: 0.7rem; }
+        label { color: black; font-weight: bold; }
+        body { font-family: Montserrat; -webkit-background-size: cover; -moz-background-size: cover; background-size: cover; -o-background-size: cover; }
+        .footer { position: absolute; bottom: 0; width: 100%; height: 100px; line-height: 60px; background: 0% 0% no-repeat padding-box; opacity: 1; text-align: left; font: Bold 13px/16px Montserrat; letter-spacing: 0; color: #FFFFFF; }
+        .center { margin: auto; width: 100%; padding: 5px; }
+        label { font-size: small; }
+        th, td { font-size: small; }
+        .table-responsive { min-height: 50px !important; }
+        .kurum_logolari_icin { width: 80%; position: inherit; top: 50%; left: 50%; transform: translate(-50%, -50%); max-width: 100px; }
+    </style>
+    <link href="/lib/select2/css/select2.min.17p9pdjmb1.css" rel="stylesheet">
+    <script src="/lib/select2/js/select2.min.z1f3u68ax1.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(".select2").select2();
+        });
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-756JYX7QPN"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-756JYX7QPN');
+    </script>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row justify-content-center mt-4">
+            <a href="/isealim">
+                <img style="display: inline-block; max-width: 100%; height: 70px" src="/img/logokariyerkapisi.so47xbtens.png">
+            </a>
+        </div>
+        <div class="row">
+            <div class="col-xl-1 col-lg-1 col-md-1"></div>
+            <div class="col-xl-10 col-lg-10 col-md-10">
+                <div class="row justify-content-center">
+                    <div class="col-xl-1 col-lg-1 col-md-1"></div>
+                    <div class="col-xl-10 col-lg-10 col-md-10">
+                        <div class="row">
+                            <div class="col-md-1 col-xl-1 col-lg-1" style="padding: 0px;">
+                                <img id="imgKurumLogo" class="kurum_logolari_icin" src="" style="margin-top: 15px;">
+                            </div>
+                            <div class="col-md-8 col-xl-8 col-lg-8 mt-4" style="text-align: left">
+                                <br>
+                                <h6>
+                                    <b style="color: black">
+                                        <span id="lbl_KurumAdi"></span>
+                                    </b>
+                                </h6>
+                                <h6>
+                                    <b>
+                                        <span id="lbl_BirimAdi"></span>
+                                    </b>
+                                </h6>
+                            </div>
+                        </div>
+                        <hr style="background-color: #f5f4f4;">
+                        <div style="color: #033980;">
+                            <div class="row">
+                                <div class="col-md-9 col-xl-9 col-lg-9 " style="text-align: center">
+                                    <h5 class="m-0 font-weight-bold" style="color: #000;padding-bottom: 25px;">
+                                        <span id="lbl_IlanBaslik"></span>
+                                    </h5>
+                                </div>
+                                <div class="col-md-9 col-xl-9 col-lg-9 ex3">
+                                    <div class="row">
+                                        <div class="col-md-12 col-xl-12 col-lg -12 ">
+                                            <span id="lbl_anailanmetni" style="color: black; word-wrap: break-word; font-size: 14pt; text-align: justify; display: block;"></span>
+                                            <div id="div_AltIlan"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 col-xl-3 col-lg-3 mt-2">
+                                    <div class="card-header" style="background-color:transparent; border:1px solid #f5f4f4; padding: 10px;">
+                                        <label style="display: block; line-height:2px; margin-top: 17px;"><b style="color: #000!important; font-size: 14px;">İlan Numarası</b></label>
+
+                                        <span id="lbl_ILN_NO" style="color: black; font-size: 14px;"></span>
+                                        <br>
+                                        <br>
+                                        <label style="color: #000!important; font-size: 14px; display: block; line-height:2px;"><b style="color: #000!important; font-size: 14px;">İlan Türü</b></label>
+                                        <span id="lbl_IlanTuru" style="color: black; font-size: 14px;"></span><br>
+                                        <br>
+                                        <label style="color: #000!important;display: block; line-height:2px;"><b style="color: #000!important; font-size: 14px;">Başvuru Başlangıç</b></label>
+                                        <span id="lbl_BasDate" style="color: black; font-size: 14px;"></span><br>
+                                        <br>
+                                        <label style="color: #000!important;display: block; line-height:2px;"><b style="color: #000!important; font-size: 14px;">Başvuru Bitiş</b></label>
+                                        <span id="lbl_BitDate" style="color: black; font-size: 14px;"></span><br>
+                                        <br>
+                                        <label style="color: #000!important;display: block; line-height:2px;"><b style="color: #000!important; font-size: 14px;">Kalan Zaman</b></label>
+
+                                        <span id="lbl_Kalan" style="color: black; font-size: 14px;"></span><br>
+                                        <br>
+                                        <div>
+                                            <a id="href_BasvuruLinki" class="btn btn-block btn-sm mt-3" style="width: 100%; background-color: #033980; color: white; border-radius: 10px/10px;" target="_blank" href="">BAŞVUR</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-1 col-lg-1 col-md-1"></div>
+                    </div>
+                </div>
+                <div class="col-xl-1 col-lg-1 col-md-1"></div>
+            </div>
+        </div>
+    </div>
+    <div id="iletisim" style="width: 100%; height: auto; background: #033980  0% 0% no-repeat padding-box; opacity: 1;">
+        <div class="container yazilar">
+            <div class="row">
+                <div class="col-4"></div>
+                <div class="col-4">
+                    <div class="row ">
+                        <br>
+                        <div class="col-md-12 mt-3">
+                            <div style="display: block; margin-left: auto; margin-right: auto; width: 70%;">
+                                <a class="navbar-brand mt-3" href="#">
+                                    <br>
+                                    <img src="img/beyazlogo.png">
+                                </a>
+                            </div>
+                            <div class="col-md-12 mt-3 text-center">
+                                <a class="navbar-brand beyazrenk" href="https://www.facebook.com/kariyerkapisi/" target="_blank">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a class="navbar-brand beyazrenk" href="https://www.linkedin.com/showcase/kariyerkapisi" target="_blank">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a class="navbar-brand beyazrenk" href="https://twitter.com/kariyerkapisi" target="_blank">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a class="navbar-brand beyazrenk" href="https://instagram.com/kariyerkapisi?igshid=sj6wm9vis9se" target="_blank">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                            <br>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4"></div>
+                <div class="col-3"></div>
+                <div class="col-6" style="text-align: center;
+    font-size: 12px;
+    color: white;">
+                    <span class="beyazrenk">© 2026 - Kariyer Kapısı - <b>T.C. Cumhurbaşkanlığı</b>   </span>
+                </div>
+                <div class="col-3"></div>
+                <br>
+                <br>
+            </div>
+        </div>
+    </div>
+    <style>
+        .select2-container--default .select2-selection--single { background-color: #fff; border: 1px solid #aaa; border-radius: 4px; height: 38px; padding: 5px; }
+        .select2-container--default .select2-selection--single .select2-selection__arrow b { border-color: #888 transparent transparent transparent; border-style: solid; border-width: 5px 4px 0 4px; height: 0; left: 50%; margin-left: -4px; margin-top: 2px; position: absolute; top: 50%; }
+    </style>
+    <div id="cboxOverlay" style="display: none;"></div>
+    <div id="colorbox" class="" role="dialog" tabindex="-1" style="display: none;"><div id="cboxWrapper"><div><div id="cboxTopLeft" style="float: left;"></div><div id="cboxTopCenter" style="float: left;"></div><div id="cboxTopRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxMiddleLeft" style="float: left;"></div><div id="cboxContent" style="float: left;"><div id="cboxTitle" style="float: left;"></div><div id="cboxCurrent" style="float: left;"></div><button type="button" id="cboxPrevious"></button><button type="button" id="cboxNext"></button><button type="button" id="cboxSlideshow"></button><div id="cboxLoadingOverlay" style="float: left;"></div><div id="cboxLoadingGraphic" style="float: left;"></div></div><div id="cboxMiddleRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxBottomLeft" style="float: left;"></div><div id="cboxBottomCenter" style="float: left;"></div><div id="cboxBottomRight" style="float: left;"></div></div></div><div style="position: absolute; width: 9999px; visibility: hidden; display: none; max-width: none;"></div></div>
+    <script charset="UTF-8" src="/lib/toastr/toastr.min.oosw0sin1v.js"></script>
+    <script charset="utf-8" src="/lib/moment/moment.min.z27ubpdown.js"></script>
+    <script src="/js/Infrastructure.ncmia0gyd4.js"></script>
+    <script charset="UTF-8" src="/js/Ilan/IlanTemplate.bssvvieua3.js"></script>
+    <script charset="UTF-8" src="/js/IlanDetay/IlanDetayV1.0tu8nwlqr5.js"></script>
+
+<div id="cboxOverlay" style="display: none;"></div><div id="colorbox" class="" role="dialog" tabindex="-1" style="display: none;"><div id="cboxWrapper"><div><div id="cboxTopLeft" style="float: left;"></div><div id="cboxTopCenter" style="float: left;"></div><div id="cboxTopRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxMiddleLeft" style="float: left;"></div><div id="cboxContent" style="float: left;"><div id="cboxTitle" style="float: left;"></div><div id="cboxCurrent" style="float: left;"></div><button type="button" id="cboxPrevious"></button><button type="button" id="cboxNext"></button><button type="button" id="cboxSlideshow"></button><div id="cboxLoadingOverlay" style="float: left;"></div><div id="cboxLoadingGraphic" style="float: left;"></div></div><div id="cboxMiddleRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxBottomLeft" style="float: left;"></div><div id="cboxBottomCenter" style="float: left;"></div><div id="cboxBottomRight" style="float: left;"></div></div></div><div style="position: absolute; width: 9999px; visibility: hidden; display: none; max-width: none;"></div></div></body></html>

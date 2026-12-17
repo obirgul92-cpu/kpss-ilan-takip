@@ -1,0 +1,333 @@
+<!DOCTYPE html><html xmlns="https://www.w3.org/1999/xhtml"><head runat="server">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Kariyer Kapısı">
+    <meta name="author" content="T.C. Cumhurbaşkanlığı">
+    <title>Kariyer Kapısı</title> <!-- Test -->
+    <!-- Custom fonts for this template-->
+    <link href="/lib/fontawesome/css/all.min.cmhhdwqdyz.css" rel="stylesheet" type="text/css">
+
+    <link href="https://fonts.googleapis.com/css?family=Montserrat&amp;display=swap" rel="stylesheet">
+
+
+    <!-- Custom styles for this template-->
+    <link href="/css/sb-admin-2.min.144i151rki.css" rel="stylesheet">
+
+    <!-- Bootstrap core JavaScript-->
+    <script src="/lib/jquery/dist/jquery.min.o1o13a6vjx.js"></script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.493y06b0oq.js"></script>
+    <!-- Core plugin JavaScript-->
+    <script src="/lib/jquery-easing/jquery.easing.min.5n6xhusdby.js"></script>
+
+
+
+    <!-- Custom scripts for all pages-->
+    <script src="/js/sb-admin-2.min.yi7fovv7uo.js"></script>
+
+    <link href="/lib/colorbox/example1/colorbox.t1wv51xbek.css" rel="stylesheet">
+    <script src="/lib/colorbox/jquery.colorbox-min.fwjkep9pfy.js"></script>
+    <link href="/lib/toastr/toastr.min.fuwkiubrsj.css" rel="stylesheet">
+    <script src="/lib/toastr/toastr.min.oosw0sin1v.js"></script>
+    <script src="/js/Infrastructure.ncmia0gyd4.js"></script>
+    <link href="/lib/select2/css/select2.min.17p9pdjmb1.css" rel="stylesheet">
+    <script src="/lib/select2/js/select2.min.z1f3u68ax1.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(".select2").select2();
+        });
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-756JYX7QPN"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-756JYX7QPN');
+    </script>
+
+    <style>
+        .intro-body {
+            min-height: 650px;
+            width: 100vw;
+            height: 100vh;
+            font-family: Montserrat, sans-serif;
+            background-repeat: no-repeat !important;
+            background-size: cover !important;
+            background-color: #ffffff !important;
+        }
+
+        .top-logo {
+            margin-top: 40px;
+        }
+
+        .intro-title1 {
+            display: contents;
+            font-family: Montserrat;
+            font-size: 28px;
+            line-height: 34px;
+            font-weight: 800 !important;
+            letter-spacing: 0px;
+            color: #023980;
+        }
+
+        .intro-title1_1 {
+            display: contents;
+            font-family: Montserrat;
+            font-size: 28px;
+            line-height: 34px;
+            font-weight: 500 !important;
+            letter-spacing: 0px;
+            color: #023980;
+        }
+
+        .intro-text {
+            font-family: Montserrat;
+            font-weight: 400;
+            font-size: 15px;
+            line-height: 22px;
+            letter-spacing: -0.3px;
+            color: #023980;
+            text-align: center;
+            width: 530px;
+        }
+
+        .btn-intro-div {
+            width: 160px !important;
+            font-family: Montserrat;
+            font-weight: 700;
+            font-size: 17px;
+            line-height: 17px;
+            letter-spacing: -0.34px;
+            color: #ffffff;
+        }
+
+        .btn-intro {
+            background-color: #003472 !important;
+            border-color: #1279b4 !important;
+            color: #fff !important;
+        }
+
+        .intro-copyright {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            text-align: center;
+        }
+
+        .intro-copyright-text,
+        .intro-copyright-text1 {
+            font-family: Montserrat;
+            font-weight: 400;
+            font-size: 13px;
+            line-height: 16px;
+            letter-spacing: 0px;
+            color: #0a2b6c;
+        }
+
+        .intro-copyright-text2 {
+            font-family: Montserrat;
+            font-weight: 700;
+            font-size: 13px;
+            line-height: 16px;
+            letter-spacing: 0px;
+            color: #0a2b6c;
+        }
+
+        .bg-copyright {
+            background-color: #005f9c;
+            height: 15px;
+        }
+
+        .modal-content {
+            width: unset !important;
+        }
+
+        .modal-body .close {
+            position: absolute;
+            right: 15px;
+            top: 10px;
+            color: #ffffff;
+            text-shadow: 0 1px 0 #5e5873;
+        }
+
+        .btn-group
+        [class*="btn-"]:not([class*="btn-outline-"]):not([class*="btn-flat-"]):not([class*="btn-gradient-"]):not([class*="btn-relief-"]) {
+            border-left-color: rgb(255 255 255 / 50%) !important;
+        }
+
+        .match-height .match-height-div {
+            display: flex;
+            flex-flow: column;
+        }
+
+        @media only screen and (max-width: 600px) {
+            .mobile-row {
+                padding: 10px !important;
+            }
+
+
+            .intro-logo2 {
+                width: 60% !important;
+            }
+
+            .intro-text {
+                width: 380px;
+            }
+        }
+
+        .main-menu-content.student {
+            background-image: url('assets/images/alt-img-sf.png');
+            background-position: bottom center;
+            background-repeat: no-repeat;
+            background-size: inherit;
+        }
+
+            .main-menu-content.student.dark {
+                background-image: url('assets/images/alt-img-sf-dark.png') !important;
+            }
+
+        .menuotherinfo {
+            font-size: 1rem;
+        }
+
+        .backdrop {
+            min-height: 100vh !important;
+            height: 100vh !important;
+            overflow: auto;
+            position: fixed !important;
+            background-color: #ffffffba !important;
+        }
+
+        .loading-bg-global {
+            background-color: unset !important;
+        }
+
+        .cursor-pointer {
+            cursor: pointer !important;
+        }
+
+        .custom-mt-3 {
+            margin-top: 3rem !important;
+        }
+
+        .custom-mt-2 {
+            margin-top: 1.5rem !important;
+        }
+
+        .custom-mt-1 {
+            margin-top: 1rem !important;
+        }
+
+        .btn {
+            display: inline-block;
+            font-weight: 400;
+            color: #6e6b7b;
+            text-align: center;
+            vertical-align: middle;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+            background-color: transparent;
+            border: 1px solid transparent;
+            padding: .786rem 1.5rem;
+            font-size: 1rem;
+            line-height: 1;
+            border-radius: .358rem;
+            transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out, background 0s, border 0s;
+        }
+
+        .custom-padding-bt{
+            padding-top: 1.5rem;
+            padding-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-content content" style="transition:300ms ease all">
+        <div class="content-overlay">
+        </div><!---->
+        <content class="ng-tns-c90-1 ng-star-inserted">
+            <div class="ng-tns-c90-1 ng-trigger ng-trigger-zoomIn">
+                <div class="ng-star-inserted" style="">
+                    <div class="intro-body">
+                        <div class="row match-height justify-content-center align-items-center mobile-row">
+                            <div class="col-12 top-logo align-items-center match-height-div">
+                                <img src="/img/index/top_logo.svg" width="100px" alt="T.C. Cumhurbaşkanlığı" title="T.C. Cumhurbaşkanlığı" class="intro-logo1">
+                            </div>
+                            <div class="col-12 custom-mt-3 align-items-center match-height-div">
+                                <img src="/img/index/logo-kariyerkapisi.svg" width="380px" alt="Kariyer Kapısı" title="Kariyer Kapısı" class="intro-logo2">
+                                <hr class="custom-mt-2 mb-0" style="width: 50px; height: 3px; background: #023980 0% 0% no-repeat padding-box;">
+                            </div>
+                            <div class="col-12 custom-mt-2 align-items-center match-height-div">
+                                <span class="intro-title1">Kariyerine</span>
+                                <span class="intro-title1_1">  Açılan Kapı </span>
+                            </div>
+                            <div class="col-12 custom-mt-2 align-items-center match-height-div">
+                                <div class="intro-text">İstihdamda liyakat ve yetkinliğin artırılması, iş/staj ilanlarının kamuoyu ile etkin, şeffaf ve güvenilir bir şekilde paylaşılmasına yönelik e-Devlet entegrasyonu ile geliştirilen kariyer platformu</div>
+                            </div>
+                            <div class="col-12 custom-mt-3 align-items-center match-height-div">
+                                <div role="group" aria-label="" class="btn-group">
+                                    <button type="button" id="btn-ise-alim" href="/isealim" class="btn btn-intro shadow-none waves-effect waves-float waves-light custom-padding-bt">
+                                        <div class="btn-intro-div" style="width: 150px;">Kamu İş İlanları </div>
+                                    </button>
+                                    <button type="button" id="btn-usp" href="https://ulusalstajprogrami.gov.tr/" class="btn btn-intro shadow-none waves-effect waves-float waves-light custom-padding-bt" tabindex="0">
+                                        <div style="width: 150px;">
+                                            <img src="/img/index/ulusalstajprogrami-logo.svg" width="100px" alt="Ulusal Staj Programı" title="Ulusal Staj Programı">
+                                        </div>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="intro-copyright">
+                            <div class="row">
+                                <div class="col-12 align-items-center">
+                                    <span class="intro-copyright-text">© 2026 - </span><span class="intro-copyright-text1">Kariyer Kapısı</span><span class="intro-copyright-text2"> T.C. Cumhurbaşkanlığı</span>
+                                </div>
+                                <div class="col-12 custom-mt-1 bg-copyright">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div><!---->
+            </div>
+        </content>
+    </div>
+
+    <script charset="UTF-8" src="/lib/toastr/toastr.min.oosw0sin1v.js"></script>
+    <script charset="utf-8" src="/lib/moment/moment-with-locales.min.3p9mo4lqz2.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(".iframe").colorbox({ iframe: true, width: "95%", height: "95%" });
+            $("#cboxTitle").css("display", "none");
+        });
+    </script>
+
+    <script>
+        $(document).ready(function(){
+            $(document).on('click','#btn-ise-alim', function(e){
+                e.preventDefault();
+                window.location = "/isealim";
+            });
+
+            $(document).on('click','#btn-usp', function(e){
+                e.preventDefault();
+                window.location = "https://ulusalstajprogrami.gov.tr/";
+            });
+
+            $(document).on('click','#btn-univeri', function(e){
+                e.preventDefault();
+                window.location = "https://univeri.kariyerkapisi.gov.tr/";
+            });
+        });
+    </script>
+
+
+
+
+<div id="cboxOverlay" style="display: none;"></div><div id="colorbox" class="" role="dialog" tabindex="-1" style="display: none;"><div id="cboxWrapper"><div><div id="cboxTopLeft" style="float: left;"></div><div id="cboxTopCenter" style="float: left;"></div><div id="cboxTopRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxMiddleLeft" style="float: left;"></div><div id="cboxContent" style="float: left;"><div id="cboxTitle" style="float: left; display: none;"></div><div id="cboxCurrent" style="float: left;"></div><button type="button" id="cboxPrevious"></button><button type="button" id="cboxNext"></button><button type="button" id="cboxSlideshow"></button><div id="cboxLoadingOverlay" style="float: left;"></div><div id="cboxLoadingGraphic" style="float: left;"></div></div><div id="cboxMiddleRight" style="float: left;"></div></div><div style="clear: left;"><div id="cboxBottomLeft" style="float: left;"></div><div id="cboxBottomCenter" style="float: left;"></div><div id="cboxBottomRight" style="float: left;"></div></div></div><div style="position: absolute; width: 9999px; visibility: hidden; display: none; max-width: none;"></div></div></body></html>
