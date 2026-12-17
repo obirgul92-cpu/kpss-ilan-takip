@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:15:28+03:00",
+ "generatedAt": "2026-12-17T13:19:30+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -6033,7 +6033,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 73,
-   "lastScanLabel": "17.12 13:15",
+   "lastScanLabel": "17.12 13:19",
    "note": "65 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
@@ -6043,7 +6043,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 15,
-   "lastScanLabel": "17.12 13:15",
+   "lastScanLabel": "17.12 13:19",
    "note": "7 yeni ilan eklendi, 6 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -6053,7 +6053,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "17.12 13:15",
+   "lastScanLabel": "17.12 13:19",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -6063,7 +6063,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 12,
-   "lastScanLabel": "17.12 13:15",
+   "lastScanLabel": "17.12 13:19",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -6073,7 +6073,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 6,
-   "lastScanLabel": "17.12 13:15",
+   "lastScanLabel": "17.12 13:19",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -6083,7 +6083,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "17.12 13:15",
+   "lastScanLabel": "17.12 13:19",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -6105,13 +6105,23 @@
    "found": "—",
    "lastScanLabel": "—",
    "note": "Sayfalar tarayıcıda sonradan yüklendiği ya da sunucudan erişilemediği için otomatik okunamıyor; aynı ilanlar Resmî Gazete/Kamu İlan kopyalarından geliyor."
+  },
+  {
+   "id": "errors",
+   "order": 9,
+   "name": "Tarama hataları",
+   "url": "",
+   "kind": "Bilgi",
+   "found": 1,
+   "lastScanLabel": "17.12 13:19",
+   "note": "Eşitleme kaydı (Gist) okunamadı: HTTP Error 403: rate limit exceeded"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-17T13:15:28+03:00",
-  "lastRunLabel": "17.12.2026 13:15",
+  "lastRun": "2026-12-17T13:19:30+03:00",
+  "lastRunLabel": "17.12.2026 13:19",
   "nextRunLabel": "18.12 08:30 civarı",
-  "summary": "74 ilan takipte · tam uygun 0 · kısmen 3\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · 1 gün kaldı · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 3 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n71 yeni ilan şartlarına uymadığı için elendi.",
+  "summary": "74 ilan takipte · tam uygun 0 · kısmen 3\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · 1 gün kaldı · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 3 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n71 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital'deki açık ilanlar ve ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Deneme çalıştırması"
  }

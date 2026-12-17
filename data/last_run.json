@@ -1,7 +1,7 @@
 {
- "time": "2026-12-17T13:15:28+03:00",
+ "time": "2026-12-17T13:19:30+03:00",
  "token_set": true,
- "profile_source": "gist",
+ "profile_source": "secret",
  "gist_state_items": 0,
  "list_bytes": 135710,
  "listed": 73,
@@ -21,6 +21,8 @@
  "applied": 0,
  "tracked": 0,
  "sent": false,
- "errors": [],
+ "errors": [
+  "Eşitleme kaydı (Gist) okunamadı: HTTP Error 403: rate limit exceeded"
+ ],
  "ok": true
 }
