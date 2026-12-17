@@ -1,12 +1,12 @@
 {
- "time": "2026-12-17T19:28:24+03:00",
+ "time": "2026-12-17T19:33:27+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
  "list_bytes": 135710,
  "listed": 73,
- "parsed": 65,
- "parse_failed": 8,
+ "parsed": 64,
+ "parse_failed": 9,
  "memurlar": {
   "listed": 15,
   "new": 8,
@@ -17,8 +17,8 @@
   "stats": {
    "kamuilan": {
     "items": 190,
-    "new": 16,
-    "duplicate": 93,
+    "new": 17,
+    "duplicate": 92,
     "skipped": 81,
     "thin": 2
    },
@@ -53,15 +53,17 @@
   },
   "remote": "2026-12-17T18:54:06"
  },
- "jobs": 119,
- "active": 118,
+ "jobs": 120,
+ "active": 119,
  "full": 0,
- "part": 16,
- "new_good": 1,
+ "part": 17,
+ "new_good": 2,
  "soon": 2,
  "applied": 0,
  "tracked": 0,
  "sent": false,
- "errors": [],
+ "errors": [
+  "detay https://kpss.digital/kadro-bulucu/ilan/turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-20-alan-uzmani-alimi-20261214/: TimeoutError: The read operation timed out"
+ ],
  "ok": true
 }

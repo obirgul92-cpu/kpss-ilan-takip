@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T19:28:24+03:00",
+ "generatedAt": "2026-12-17T19:33:27+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -1371,93 +1371,6 @@
    "archived": false
   },
   {
-   "id": "turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-20-alan-uzmani-alimi-20261214",
-   "institution": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı",
-   "position": "20 sözleşmeli alan uzmanı alımı",
-   "kadro": "4/B sözleşmeli",
-   "code": "İlanda belirtilmemiş",
-   "count": 20,
-   "cities": [
-    "Ankara"
-   ],
-   "startDate": "2026-12-14",
-   "endDate": "2026-12-23",
-   "endTime": "23:59",
-   "method": "Kariyer Kapısı (e-Devlet), e-Devlet",
-   "selection": "Yazılı sınav, Sözlü sınav",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "kpss": {
-     "type": "KPSS",
-     "min": null,
-     "years": [],
-     "note": "KPSS puanı aranmıyor"
-    },
-    "dept": {
-     "list": [
-      "Elektrik, elektronik, makine, bilişim, iç mimarlık, kültür varlıklarını koruma programları mezunu; teknik alanlarda en az 5 yıl tecrübe"
-     ],
-     "note": "Pozisyon: Alan Uzmanı 4 · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
-     "unclear": [
-      "bilgisayar",
-      "bilişim"
-     ]
-    },
-    "experience": {
-     "years": 3
-    },
-    "military": {
-     "accept": [
-      "Yapıldı",
-      "Muaf",
-      "Tecilli"
-     ]
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [
-    "Kadrolar: Alan Uzmanı 1 (10); Alan Uzmanı 2 (3); Alan Uzmanı 3 (3); Alan Uzmanı 4 (4)",
-    "Yaş: Son ön başvuru tarihi itibarıyla 18 yaşını doldurmuş olmak",
-    "YDS/e-YDS: Alan Uzmanı 2 için Rusça, Fransızca, İspanyolca veya Arapçadan en az 90; diğer gruplar için bu dillerden biri veya İngilizceden en az 80",
-    "En az dört yıllık lisans; pozisyon grubuna göre belirtilen fakülte/programlardan mezun olmak",
-    "Gruba göre en az 1 ila 5 yıl mesleki tecrübe (belgelendirilmeli)",
-    "Görevin gerektirdiği yurt içi ve yurt dışı saha çalışmalarına ve seyahatlere katılabilmek",
-    "Yazılı ve sözlü sınavda en az 70 puan gerekir",
-    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
-    "yds.digital · KPSS Digital ekibinden YDS hazırlık uygulaması",
-    "Bu ilan yabancı dil puanı istiyor: en az 80–90 puan (kadroya ya da dile göre)",
-    "YDS’de 80 puan, 80 soruda 64 doğru demek. 5 dakikalık ücretsiz seviye testi tahmini YDS puan aralığını verir; ardından 10.000 kelime ve 689 açıklamalı soruyla çalışırsın.",
-    "Sınav: 7 Şubat 2027 · Ankara · Yazılı sınav test (10.00-12.00) ve kompozisyon (14.00-16.00) oturumlarından oluşur; ardından sözlü sınav"
-   ],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
-   "sources": [
-    {
-     "name": "kpss.digital özeti",
-     "url": "https://kpss.digital/kadro-bulucu/ilan/turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-20-alan-uzmani-alimi-20261214/"
-    },
-    {
-     "name": "Kamu İlan Portalı",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    },
-    {
-     "name": "Kariyer Kapısı (resmî)",
-     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48"
-    },
-    {
-     "name": "İŞKUR (resmî)",
-     "url": "https://www.iskur.gov.tr/medya/fq3nm521/tika-tuerk-i%C5%9Fbirli%C4%9Fi-ve-koordinasyon-ajans%C4%B1-soezle%C5%9Fmeli-alan-uzman%C4%B1-al%C4%B1m-ilan%C4%B1-23122026.pdf"
-    }
-   ],
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
    "id": "bozkoy-belediye-baskanligi-1-itfaiye-eri-alimi-20261221",
    "institution": "Bozköy Belediye Başkanlığı",
    "position": "1 itfaiye eri alımı",
@@ -1589,6 +1502,60 @@
    "archived": false
   },
   {
+   "institution": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı",
+   "position": "20 alan uzmanı alacak",
+   "kadro": "4/B sözleşmeli",
+   "code": "İlanda belirtilmemiş",
+   "count": 20,
+   "cities": [
+    "İlanda belirtilmemiş"
+   ],
+   "startDate": "2026-12-14",
+   "endDate": "2026-12-23",
+   "endTime": null,
+   "method": "Kariyer Kapısı (e-Devlet)",
+   "selection": "İlanda belirtilmemiş",
+   "reqs": {
+    "education": [
+     "Lisans"
+    ],
+    "dept": {
+     "list": [
+      "Bilgisayar / bilişim bölümleri (genel ifade)"
+     ],
+     "unclear": [
+      "bilgisayar",
+      "bilişim"
+     ],
+     "note": "Bilgisayar/bilişim bölümü genel ifadeyle isteniyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et."
+    }
+   },
+   "history": [],
+   "historyNote": "",
+   "otherConditions": [],
+   "documents": [],
+   "dates": [],
+   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "sources": [
+    {
+     "name": "Kamu İlan Portalı (resmî)",
+     "url": "https://kamuilan.sbb.gov.tr/"
+    },
+    {
+     "name": "Kariyer Kapısı (resmî)",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48"
+    },
+    {
+     "name": "İŞKUR (resmî)",
+     "url": "https://www.iskur.gov.tr/medya/fq3nm521/tika-tuerk-i%C5%9Fbirli%C4%9Fi-ve-koordinasyon-ajans%C4%B1-soezle%C5%9Fmeli-alan-uzman%C4%B1-al%C4%B1m-ilan%C4%B1-23122026.pdf"
+    }
+   ],
+   "id": "kamuilan-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-20-alan-uzm-20261223",
+   "addedAt": "2026-12-17",
+   "archived": false
+  },
+  {
    "institution": "Muğla Ula Belediyesi",
    "position": "Muğla Ula Belediyesi Zabıta Memuru Alım İlanı",
    "kadro": "Memur (kurum sınavı)",
@@ -1626,6 +1593,93 @@
     }
    ],
    "id": "iskur-mugla-ula-belediyesi-mugla-ula-belediyesi-zabita-memuru-alim-20261223",
+   "addedAt": "2026-12-17",
+   "archived": false
+  },
+  {
+   "id": "turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-20-alan-uzmani-alimi-20261214",
+   "institution": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı",
+   "position": "20 sözleşmeli alan uzmanı alımı",
+   "kadro": "4/B sözleşmeli",
+   "code": "İlanda belirtilmemiş",
+   "count": 20,
+   "cities": [
+    "Ankara"
+   ],
+   "startDate": "2026-12-14",
+   "endDate": "2026-12-23",
+   "endTime": "23:59",
+   "method": "Kariyer Kapısı (e-Devlet), e-Devlet",
+   "selection": "Yazılı sınav, Sözlü sınav",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
+   "reqs": {
+    "education": [
+     "Lisans"
+    ],
+    "kpss": {
+     "type": "KPSS",
+     "min": null,
+     "years": [],
+     "note": "KPSS puanı aranmıyor"
+    },
+    "dept": {
+     "list": [
+      "Elektrik, elektronik, makine, bilişim, iç mimarlık, kültür varlıklarını koruma programları mezunu; teknik alanlarda en az 5 yıl tecrübe"
+     ],
+     "note": "Pozisyon: Alan Uzmanı 4 · Bilgisayar/bilişim alanı istiyor; bölümünün sayılıp sayılmadığını resmî metinden kontrol et.",
+     "unclear": [
+      "bilgisayar",
+      "bilişim"
+     ]
+    },
+    "experience": {
+     "years": 3
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
+    }
+   },
+   "history": [],
+   "historyNote": "",
+   "otherConditions": [
+    "Kadrolar: Alan Uzmanı 1 (10); Alan Uzmanı 2 (3); Alan Uzmanı 3 (3); Alan Uzmanı 4 (4)",
+    "Yaş: Son ön başvuru tarihi itibarıyla 18 yaşını doldurmuş olmak",
+    "YDS/e-YDS: Alan Uzmanı 2 için Rusça, Fransızca, İspanyolca veya Arapçadan en az 90; diğer gruplar için bu dillerden biri veya İngilizceden en az 80",
+    "En az dört yıllık lisans; pozisyon grubuna göre belirtilen fakülte/programlardan mezun olmak",
+    "Gruba göre en az 1 ila 5 yıl mesleki tecrübe (belgelendirilmeli)",
+    "Görevin gerektirdiği yurt içi ve yurt dışı saha çalışmalarına ve seyahatlere katılabilmek",
+    "Yazılı ve sözlü sınavda en az 70 puan gerekir",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "yds.digital · KPSS Digital ekibinden YDS hazırlık uygulaması",
+    "Bu ilan yabancı dil puanı istiyor: en az 80–90 puan (kadroya ya da dile göre)",
+    "YDS’de 80 puan, 80 soruda 64 doğru demek. 5 dakikalık ücretsiz seviye testi tahmini YDS puan aralığını verir; ardından 10.000 kelime ve 689 açıklamalı soruyla çalışırsın.",
+    "Sınav: 7 Şubat 2027 · Ankara · Yazılı sınav test (10.00-12.00) ve kompozisyon (14.00-16.00) oturumlarından oluşur; ardından sözlü sınav"
+   ],
+   "documents": [],
+   "dates": [],
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
+   "sources": [
+    {
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-20-alan-uzmani-alimi-20261214/"
+    },
+    {
+     "name": "Kamu İlan Portalı",
+     "url": "https://kamuilan.sbb.gov.tr/"
+    },
+    {
+     "name": "Kariyer Kapısı (resmî)",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48"
+    },
+    {
+     "name": "İŞKUR (resmî)",
+     "url": "https://www.iskur.gov.tr/medya/fq3nm521/tika-tuerk-i%C5%9Fbirli%C4%9Fi-ve-koordinasyon-ajans%C4%B1-soezle%C5%9Fmeli-alan-uzman%C4%B1-al%C4%B1m-ilan%C4%B1-23122026.pdf"
+    }
+   ],
    "addedAt": "2026-12-17",
    "archived": false
   },
@@ -8485,8 +8539,8 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 73,
-   "lastScanLabel": "17.12 19:28",
-   "note": "65 ilanın ayrıntısı okundu, 8 okunamadı"
+   "lastScanLabel": "17.12 19:33",
+   "note": "64 ilanın ayrıntısı okundu, 9 okunamadı"
   },
   {
    "id": "memurlar",
@@ -8495,7 +8549,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 15,
-   "lastScanLabel": "17.12 19:28",
+   "lastScanLabel": "17.12 19:33",
    "note": "8 yeni ilan eklendi, 5 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -8505,7 +8559,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "17.12 19:28",
+   "lastScanLabel": "17.12 19:33",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -8515,7 +8569,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 12,
-   "lastScanLabel": "17.12 19:28",
+   "lastScanLabel": "17.12 19:33",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -8525,7 +8579,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 6,
-   "lastScanLabel": "17.12 19:28",
+   "lastScanLabel": "17.12 19:33",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -8535,7 +8589,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "17.12 19:28",
+   "lastScanLabel": "17.12 19:33",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -8546,7 +8600,7 @@
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 190,
    "lastScanLabel": "17.12 18:54",
-   "note": "16 ilan eklendi, 93 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 2 ilanın yalnızca başlığı ve tarihi okunabildi."
+   "note": "17 ilan eklendi, 92 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 2 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
    "id": "tr-kariyerkapisi",
@@ -8587,13 +8641,23 @@
    "found": 12,
    "lastScanLabel": "17.12 18:54",
    "note": "0 ilan eklendi, 0 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
+  },
+  {
+   "id": "errors",
+   "order": 20,
+   "name": "Tarama hataları",
+   "url": "",
+   "kind": "Bilgi",
+   "found": 1,
+   "lastScanLabel": "17.12 19:33",
+   "note": "detay https://kpss.digital/kadro-bulucu/ilan/turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-20-alan-uzmani-alimi-20261214/: TimeoutError: The read operation timed out"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-17T19:28:24+03:00",
-  "lastRunLabel": "17.12.2026 19:28",
+  "lastRun": "2026-12-17T19:33:27+03:00",
+  "lastRunLabel": "17.12.2026 19:33",
   "nextRunLabel": "18.12 08:30 civarı",
-  "summary": "118 ilan takipte · tam uygun 0 · kısmen 16\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 7 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n🗂 Resmî portallarda 13 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Konya Karatay Belediyesi – Konya Karatay Belediyesi Zabıta Memuru Alım İlanı · 1 gün · aç\n• Tokat Tanoba Belediyesi – Tokat Tanoba Belediyesi Memur Alım İlanı · 1 gün · aç\n• Muğla Ula Belediyesi – Muğla Ula Belediyesi Zabıta Memuru Alım İlanı · 6 gün · aç\n• Türkiye Su Enstitüsü – 1 alacak · 8 gün · aç\n• Türkiye Su Enstitüsü Başkanlığı – Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı · 8 gün · aç\n• Cumhurbaşkanlığı Siber Güvenlik Başkanlığı – Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı · 8 gün · aç\n• Doğa ve Milli Parklar Genel Müdürlüğü – Doğa ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı · 10 gün · aç\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 14 gün · aç\n• Bolu Gerede Belediyesi – Bolu Gerede Belediyesi Zabıta Memuru Alım İlanı · 22 gün · aç\n• Karaman Başyayla Belediyesi – Karaman Başyayla Belediyesi Sözleşmeli Personel Alım İlanı · 22 gün · aç\n… ve 3 ilan daha uygulamada.\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · 1 gün kaldı · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 3 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n102 yeni ilan şartlarına uymadığı için elendi.",
+  "summary": "119 ilan takipte · tam uygun 0 · kısmen 17\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nTürk İşbirliği ve Koordinasyon Ajansı Başkanlığı – 20 alan uzmanı alacak\n🟡 Kısmen uygun · 6 gün kaldı · KPSS şartı yok\n? bölüm belirsiz\n\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 7 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n🗂 Resmî portallarda 13 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Konya Karatay Belediyesi – Konya Karatay Belediyesi Zabıta Memuru Alım İlanı · 1 gün · aç\n• Tokat Tanoba Belediyesi – Tokat Tanoba Belediyesi Memur Alım İlanı · 1 gün · aç\n• Muğla Ula Belediyesi – Muğla Ula Belediyesi Zabıta Memuru Alım İlanı · 6 gün · aç\n• Türkiye Su Enstitüsü – 1 alacak · 8 gün · aç\n• Türkiye Su Enstitüsü Başkanlığı – Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı · 8 gün · aç\n• Cumhurbaşkanlığı Siber Güvenlik Başkanlığı – Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı · 8 gün · aç\n• Doğa ve Milli Parklar Genel Müdürlüğü – Doğa ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı · 10 gün · aç\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 14 gün · aç\n• Bolu Gerede Belediyesi – Bolu Gerede Belediyesi Zabıta Memuru Alım İlanı · 22 gün · aç\n• Karaman Başyayla Belediyesi – Karaman Başyayla Belediyesi Sözleşmeli Personel Alım İlanı · 22 gün · aç\n… ve 3 ilan daha uygulamada.\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · 1 gün kaldı · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 3 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n102 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Deneme çalıştırması"
  }
