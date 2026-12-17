@@ -1,0 +1,46 @@
+{
+ "ilangov": {
+  "url": "https://www.ilan.gov.tr/ilan/kategori/9/personel-alimlari",
+  "status": 200,
+  "text_len": 2203,
+  "api_count": 32
+ },
+ "iskur_memur": {
+  "url": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
+  "status": 200,
+  "text_len": 1302,
+  "api_count": 0
+ },
+ "iskur_isci": {
+  "url": "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/",
+  "status": 200,
+  "text_len": 1417,
+  "api_count": 0
+ },
+ "kamuilan": {
+  "url": "https://kamuilan.sbb.gov.tr/",
+  "status": 403,
+  "text_len": 286,
+  "api_count": 0
+ },
+ "kariyer1": {
+  "url": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://isealimkariyerkapisi.cbiko.gov.tr/\nCall log:\n  - navigating to \"https://isealimkariyerkapisi.cbiko.gov.tr/\", waiting until \"domcontentloaded\"\n",
+  "api_count": 0
+ },
+ "kariyer2": {
+  "url": "https://kariyerkapisi.cbiko.gov.tr/",
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://kariyerkapisi.cbiko.gov.tr/\nCall log:\n  - navigating to \"https://kariyerkapisi.cbiko.gov.tr/\", waiting until \"domcontentloaded\"\n",
+  "api_count": 0
+ },
+ "kariyer3": {
+  "url": "https://www.kariyerkapisi.gov.tr/",
+  "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.kariyerkapisi.gov.tr/\nCall log:\n  - navigating to \"https://www.kariyerkapisi.gov.tr/\", waiting until \"domcontentloaded\"\n",
+  "api_count": 0
+ },
+ "yerel": {
+  "url": "https://yerelyonetimler.csb.gov.tr/",
+  "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://yerelyonetimler.csb.gov.tr/\", waiting until \"domcontentloaded\"\n",
+  "api_count": 0
+ }
+}

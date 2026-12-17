@@ -1,0 +1,36 @@
+== www.ilan.gov.tr
+176.88.198.132  www.ilan.gov.tr
+http=200 t=0.994054
+== www.iskur.gov.tr
+212.174.173.70  www.iskur.gov.tr
+http=200 t=2.378297
+== kamuilan.sbb.gov.tr
+212.154.115.186 alyssum.sbb.gov.tr kamuilan.sbb.gov.tr
+http=403 t=0.924562
+== isealimkariyerkapisi.cbiko.gov.tr
+DNS YOK
+http=000 t=0.506134
+curl hata 6
+== kariyerkapisi.cbiko.gov.tr
+DNS YOK
+http=000 t=0.506069
+curl hata 6
+== www.kariyerkapisi.gov.tr
+DNS YOK
+http=000 t=0.506137
+curl hata 6
+== yerelyonetimler.csb.gov.tr
+212.174.24.27   yerelyonetimler.csb.gov.tr
+http=000 t=25.001743
+curl hata 28
+{
+  "ip": "128.85.146.170",
+  "city": "Boydton",
+  "region": "Virginia",
+  "country": "US",
+  "loc": "36.6676,-78.3875",
+  "org": "AS8075 Microsoft Corporation",
+  "postal": "23917",
+  "timezone": "America/New_York",
+  "readme": "https://ipinfo.io/missingauth"
+}
