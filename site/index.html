@@ -266,12 +266,14 @@ const ILLER='Adana,Adıyaman,Afyonkarahisar,Ağrı,Aksaray,Amasya,Ankara,Antalya
 /* ---------- değerlendirme ---------- */
 function ageAt(birth,at){const b=pd(birth),a=pd(at)||today();if(!b)return null;let y=a.getFullYear()-b.getFullYear();if(a.getMonth()<b.getMonth()||(a.getMonth()===b.getMonth()&&a.getDate()<b.getDate()))y--;return y}
 function myScore(p,req){if(!p||!req)return null;const rows=(p.kpss||[]).filter(r=>r.type===req.type&&(!req.years||!req.years.length||req.years.map(String).includes(String(r.year))));if(!rows.length)return null;return Math.max(...rows.map(r=>+r.score||0))}
+const ALIAS={ybs:'yonetim bilisim sistemleri','yonetim bilisim':'yonetim bilisim sistemleri',mis:'yonetim bilisim sistemleri'};
+function deptKey(s){const f=trl(s).replace(/\b(bolumu|programi|lisans programi|anabilim dali)\b/g,'').replace(/\s+/g,' ').trim();return ALIAS[f]||f}
 function evaluate(job,p){
  const R=job.reqs||{},out=[];
  const add=(label,need,have,st,why)=>out.push({label,need,have,st,why:why||''});
  if(!p){add('Profil','—','Profil girilmemiş','unk','Profil ekranını doldur');return out}
  if(R.education&&R.education.length){const ok=R.education.includes(p.level);add('Öğrenim düzeyi',R.education.join(' / '),p.level||'—',ok?'ok':'no')}
- if(R.dept){const D=R.dept,mine=trl(p.dept);
+ if(R.dept){const D=R.dept,mine=deptKey(p.dept);
   if(D.any)add('Bölüm','Herhangi bir '+(R.education||['lisans']).join('/').toLocaleLowerCase('tr')+' programı',p.dept,'ok',D.note);
   else if(D.unknown)add('Bölüm','Bölüm listesi okunamadı / henüz yayımlanmadı',p.dept,'unk',D.note||'Resmî metinden kontrol et');
   else{const hit=(D.list||[]).some(x=>{const t=trl(x);return t&&(t===mine||t.includes(mine)||mine.includes(t))});

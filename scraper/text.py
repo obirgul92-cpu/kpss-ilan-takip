@@ -87,3 +87,15 @@ def slug_id(url: str) -> str:
     m = re.search(r"/ilan/([a-z0-9-]+)/?$", url.rstrip("/") + "/")
     s = m.group(1) if m else fold(url).replace(" ", "-")
     return s[:90].strip("-")
+
+
+ALIASES = {"ybs": "yonetim bilisim sistemleri", "yonetim bilisim": "yonetim bilisim sistemleri",
+           "mis": "yonetim bilisim sistemleri", "bilgisayar muh": "bilgisayar muhendisligi",
+           "isletme yonetimi": "isletme", "kamu yon": "kamu yonetimi"}
+
+
+def dept_key(s: str) -> str:
+    """Bölüm adını karşılaştırma biçimine getirir; bilinen kısaltmaları açar (YBS → yönetim bilişim sistemleri)."""
+    f = fold(s)
+    f = re.sub(r"\b(bolumu|programi|lisans programi|anabilim dali)\b", "", f).strip()
+    return ALIASES.get(f, f)

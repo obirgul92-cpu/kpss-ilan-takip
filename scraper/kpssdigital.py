@@ -8,7 +8,7 @@ değişikliklerinde bozulmaz.
 import html as htmlmod
 import re
 
-from .text import clean, fold, lower_tr, parse_range, slug_id, strip_noise, to_lines
+from .text import clean, dept_key, fold, lower_tr, parse_range, slug_id, strip_noise, to_lines
 
 BASE = "https://kpss.digital"
 LIST_URLS = {
@@ -129,7 +129,7 @@ def _education(val: str) -> list[str]:
 
 def _dept(rows: list[dict], my_dept: str) -> dict:
     """Pozisyon satırlarından bölüm şartı. En iyi eşleşen satır seçilir."""
-    mine = fold(my_dept)
+    mine = dept_key(my_dept)
     if not rows:
         return {"unknown": True, "note": "Bölüm bilgisi okunamadı; resmî ilan metnine bak."}
     best, best_rank = None, -1

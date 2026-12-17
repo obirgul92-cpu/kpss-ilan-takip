@@ -1,7 +1,7 @@
 """Profil ile ilan şartlarını karşılaştırır (uygulamadaki mantığın Python karşılığı)."""
 import datetime as dt
 
-from .text import fold
+from .text import dept_key, fold
 
 
 def _score(p: dict, k: dict):
@@ -33,7 +33,7 @@ def evaluate(job: dict, p: dict, today: dt.date) -> tuple[str, list[str], str]:
     D = R.get("dept")
     cat = "Herhangi bir lisans"
     if D:
-        mine = fold(p.get("dept", ""))
+        mine = dept_key(p.get("dept", ""))
         if D.get("any"):
             add("ok")
         elif D.get("unknown"):

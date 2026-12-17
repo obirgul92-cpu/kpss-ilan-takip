@@ -5,23 +5,13 @@ from . import fetch
 
 URLS = {
     "memurlar_home": "https://ilan.memurlar.net/",
-    "memurlar_rss": "https://ilan.memurlar.net/rss/",
-    "memurlar_rss2": "https://www.memurlar.net/rss/ilan/",
+    "memurlar_d1": "https://ilan.memurlar.net/ilan/87270/diyanet-20-personel-alacak.html",
+    "memurlar_d2": "https://ilan.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html",
+    "rg_cesitli": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4.htm",
+    "iskur_memur": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
+    "iskur_isci": "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/",
+    "osym_kpss": "https://www.osym.gov.tr/SinavGrubu/Index/3",
     "isinolsa_feed": "https://www.isinolsa.com/feed/",
-    "memuralim_feed": "https://memuralim.com.tr/feed/",
-    "memuralim_home": "https://memuralim.com.tr/ilanlar/",
-    "kamuilan_home": "https://kamuilan.sbb.gov.tr/",
-    "ilangov_list": "https://www.ilan.gov.tr/ilan/kategori/9/personel-alimlari",
-    "yerel_home": "https://yerelyonetimler.csb.gov.tr/",
-    "yerel_ilan": "https://yerelyonetimler.csb.gov.tr/ilanlar",
-    "kariyerkapisi": "https://www.kariyerkapisi.gov.tr/",
-    "kariyerkapisi_isealim": "https://isealimkariyerkapisi.cbiko.gov.tr/",
-    "iskur": "https://www.iskur.gov.tr/",
-    "resmigazete": "https://www.resmigazete.gov.tr/",
-    "osym": "https://www.osym.gov.tr/",
-    "kpss_digital_tum": "https://kpss.digital/kadro-bulucu/",
-    "kamupersonel_feed": "https://www.kamupersonel.com/feed/",
-    "kamuilanlari_feed": "https://www.kamuilanlari.net/feed/",
 }
 
 

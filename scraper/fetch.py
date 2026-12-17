@@ -1,4 +1,5 @@
 import random
+import re
 import time
 import urllib.error
 import urllib.request
@@ -17,7 +18,18 @@ def get(url: str, retries: int = 4, timeout: int = 20) -> str:
         })
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return resp.read().decode("utf-8", errors="replace")
+                raw = resp.read()
+                cs = resp.headers.get_content_charset()
+                if not cs:
+                    m = re.search(rb'charset=["\']?([A-Za-z0-9_-]+)', raw[:4000])
+                    cs = m.group(1).decode() if m else "utf-8"
+                try:
+                    return raw.decode(cs, errors="strict")
+                except (LookupError, UnicodeDecodeError):
+                    try:
+                        return raw.decode("utf-8")
+                    except UnicodeDecodeError:
+                        return raw.decode("cp1254", errors="replace")
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return ""
