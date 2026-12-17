@@ -13,7 +13,7 @@ import traceback
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import fetch, kpssdigital, telegram
+from . import fetch, kpssdigital, sources_extra, telegram
 from .evaluate import evaluate
 from .text import clean, fold
 
@@ -24,7 +24,8 @@ TZ = ZoneInfo("Europe/Istanbul")
 SITE_URL = os.environ.get("SITE_URL", "https://obirgul92-cpu.github.io/kpss-ilan-takip/")
 MAX_DETAILS = int(os.environ.get("MAX_DETAILS", "120"))
 KEEP_EXPIRED_DAYS = 21
-OSYM_URLS = ["https://www.osym.gov.tr/", "https://osym.gov.tr/Duyurular/Index"]
+MAX_MEMURLAR = int(os.environ.get("MAX_MEMURLAR", "60"))
+NEWS_KEEP_DAYS = 14
 
 
 def jload(p: Path, default):
@@ -73,29 +74,9 @@ def load_profile() -> dict:
     return jload(DATA / "profile.default.json", {"level": "Lisans", "dept": "", "kpss": []})
 
 
-def osym_announcements(errors: list) -> list[dict]:
-    out = []
-    for u in OSYM_URLS:
-        try:
-            h = fetch.get(u)
-        except Exception as e:
-            errors.append(f"ÖSYM {u}: {e}")
-            continue
-        for m in re.finditer(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', h, flags=re.S | re.I):
-            t = clean(m.group(2))
-            f = fold(t)
-            if "kpss" in f and any(w in f for w in ("tercih", "kilavuz", "yerlestirme sonuc")) and 10 < len(t) < 200:
-                href = m.group(1)
-                if href.startswith("/"):
-                    href = "https://www.osym.gov.tr" + href
-                if not href.startswith("https://"):
-                    continue
-                key = fold(t)[:120]
-                if key not in [o["key"] for o in out]:
-                    out.append({"key": key, "title": t, "url": href})
-        if out:
-            break
-    return out
+def inst_key(j: dict) -> str:
+    words = [w for w in fold(j.get("institution", "")).split() if w not in ("t", "c", "baskanligi", "baskanlik", "genel", "mudurlugu", "bakanligi", "rektorlugu")]
+    return " ".join(words[:2]) + "|" + (j.get("endDate") or "")
 
 
 def run(dry: bool) -> dict:
@@ -150,6 +131,33 @@ def run(dry: bool) -> dict:
     status["parsed"] = len(jobs)
     status["parse_failed"] = parsed_fail
 
+    # 1b) memurlar.net: Resmî Gazete / Kamu İlan metinlerinin kopyaları
+    mem_links, mem_new, mem_dup = [], 0, 0
+    try:
+        mem_links = sources_extra.memurlar_links(fetch.get(sources_extra.MEMURLAR_HOME))
+    except Exception as e:
+        errors.append(f"memurlar.net liste: {e}")
+    keys = {inst_key(j): j for j in jobs.values()}
+    for i, u in enumerate(mem_links[:MAX_MEMURLAR]):
+        fetch.polite_pause(0.6, 1.4)
+        try:
+            j = sources_extra.memurlar_detail(u, fetch.get(u), profile.get("dept", ""), level, today)
+        except Exception as e:
+            errors.append(f"memurlar.net {u}: {type(e).__name__}: {e}")
+            continue
+        if not j:
+            continue
+        twin = keys.get(inst_key(j))
+        if twin:
+            mem_dup += 1
+            if not any(x.get("url") == u for x in twin.get("sources", [])):
+                twin.setdefault("sources", []).append({"name": "memurlar.net (ilan metni)", "url": u})
+            continue
+        jobs[j["id"]] = j
+        keys[inst_key(j)] = j
+        mem_new += 1
+    status["memurlar"] = {"listed": len(mem_links), "new": mem_new, "duplicate": mem_dup}
+
     # 2) Elle eklenenler (data/manual.json): süresi geçmediyse tut
     for j in jload(DATA / "manual.json", []):
         jobs.setdefault(j["id"], j)
@@ -168,15 +176,43 @@ def run(dry: bool) -> dict:
         j["archived"] = bool(j.get("endDate") and dt.date.fromisoformat(j["endDate"]) < today)
         j.pop("status_text", None)
 
-    # 4) ÖSYM duyuruları
+    # 4) ÖSYM KPSS duyuruları ve haber/Resmî Gazete duyuruları
     events = [e for e in prev.get("events", []) if e.get("date", "9999") >= (today - dt.timedelta(days=30)).isoformat()]
     new_osym = []
-    for a in osym_announcements(errors):
-        if a["key"] not in osym_seen:
-            osym_seen.add(a["key"])
-            new_osym.append(a)
-            events.append({"id": "osym-" + re.sub(r"[^a-z0-9]+", "-", a["key"])[:60], "date": today.isoformat(),
-                           "title": a["title"], "url": a["url"], "note": "ÖSYM duyurusu"})
+    try:
+        for a in sources_extra.osym_kpss(fetch.get(sources_extra.OSYM_KPSS)):
+            if a["key"] not in osym_seen:
+                osym_seen.add(a["key"])
+                if not a.get("date") or a["date"] >= (today - dt.timedelta(days=7)).isoformat():
+                    new_osym.append(a)
+                    events.append({"id": "osym-" + re.sub(r"[^a-z0-9]+", "-", a["key"])[:60], "date": a.get("date") or today.isoformat(),
+                                   "title": a["title"], "url": a["url"], "note": "ÖSYM duyurusu"})
+    except Exception as e:
+        errors.append(f"ÖSYM: {e}")
+    news_prev = {n["key"]: n for n in prev.get("news", [])}
+    news_new, feed_counts = [], {}
+    for name, url in sources_extra.FEEDS.items():
+        try:
+            items = sources_extra.feed_items(name, fetch.get(url))
+            feed_counts[name] = len(items)
+            for it in items:
+                if it["key"] not in news_prev:
+                    news_new.append(sources_extra.flag_item(it, profile.get("dept", "")))
+        except Exception as e:
+            errors.append(f"{name}: {e}")
+    try:
+        rg_url = sources_extra.rg_cesitli_url(fetch.get(sources_extra.RG_HOME))
+        rg = sources_extra.rg_items(rg_url, fetch.get(rg_url), today) if rg_url else []
+        feed_counts["rg"] = len(rg)
+        for it in rg:
+            if it["key"] not in news_prev:
+                it["flags"] = {"any": False, "mine": False, "lisans": False}
+                news_new.append(it)
+    except Exception as e:
+        errors.append(f"Resmî Gazete: {e}")
+    news = list(news_prev.values()) + news_new
+    news = [n for n in news if (n.get("date") or today.isoformat()) >= (today - dt.timedelta(days=NEWS_KEEP_DAYS)).isoformat()]
+    news.sort(key=lambda n: n.get("date") or "", reverse=True)
     for e in jload(DATA / "events.json", []):
         if e["id"] not in [x.get("id") for x in events]:
             events.append(e)
@@ -224,6 +260,10 @@ def run(dry: bool) -> dict:
     if new_osym:
         msg.append("\n🏛 <b>ÖSYM duyurusu</b>")
         msg += [f"• <a href=\"{html.escape(a['url'])}\">{html.escape(a['title'])}</a>" for a in new_osym]
+    hot_news = [n for n in news_new if n.get("flags", {}).get("any") or n.get("flags", {}).get("mine")]
+    if hot_news:
+        msg.append("\n📰 <b>Haberlerde: bölüm şartı olmayan ya da bölümünü anan ilanlar</b>")
+        msg += [f"• <a href=\"{html.escape(n['url'])}\">{html.escape(n['title'])}</a> ({html.escape(n['source'])})" for n in hot_news[:8]]
     if new_good:
         msg.append("\n🆕 <b>Yeni uygun / kısmen uygun ilanlar</b>")
         msg += [line(j) for j in sorted(new_good, key=lambda j: days(j) or 999)]
@@ -241,7 +281,7 @@ def run(dry: bool) -> dict:
     if tracked:
         msg.append("\n⭐ <b>Takip ettiklerin</b>")
         msg += [f"• {html.escape(j['institution'])} – {html.escape(j['position'])} · " + (f"{days(j)} gün kaldı" if days(j) is not None else "tarih yok") for j in sorted(tracked, key=lambda j: days(j) or 999)]
-    if not (new_good or soon or new_osym):
+    if not (new_good or soon or new_osym or hot_news):
         msg.append("\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.")
     if new_no:
         msg.append(f"\n{len(new_no)} yeni ilan şartlarına uymadığı için elendi.")
@@ -255,14 +295,24 @@ def run(dry: bool) -> dict:
 
     # 6) Site verisi
     next_run = (now + dt.timedelta(days=1)).replace(hour=8, minute=30)
+    lab_now = now.strftime("%d.%m %H:%M")
     sources = [
         {"id": "kpss-digital", "order": 1, "name": "kpss.digital (" + level.lower() + " ilanları)", "url": list_url, "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
-         "found": len(links), "lastScanLabel": now.strftime("%d.%m %H:%M"),
-         "note": f"{status['parsed']} ilanın ayrıntısı okundu" + (f", {parsed_fail} okunamadı" if parsed_fail else "")},
-        {"id": "osym", "order": 2, "name": "ÖSYM duyuruları", "url": "https://www.osym.gov.tr/", "kind": "Resmî", "found": len(new_osym),
-         "lastScanLabel": now.strftime("%d.%m %H:%M"), "note": "KPSS tercih/kılavuz duyuruları izleniyor; yenisi çıkınca Telegram'a yazılır."},
-        {"id": "kamu-ilan", "order": 3, "name": "Kamu İlan Portalı", "url": "https://kamuilan.sbb.gov.tr/", "kind": "Resmî", "found": "—",
-         "lastScanLabel": "—", "note": "Her ilandaki 'Resmî ilan' bağlantısı buraya ya da kurumun sayfasına gider."},
+         "found": len(links), "lastScanLabel": lab_now, "note": f"{status['parsed']} ilanın ayrıntısı okundu" + (f", {parsed_fail} okunamadı" if parsed_fail else "")},
+        {"id": "memurlar", "order": 2, "name": "memurlar.net (Resmî Gazete / Kamu İlan metinleri)", "url": sources_extra.MEMURLAR_HOME, "kind": "Resmî metin kopyası",
+         "found": len(mem_links), "lastScanLabel": lab_now, "note": f"{mem_new} yeni ilan eklendi, {mem_dup} tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."},
+        {"id": "osym", "order": 3, "name": "ÖSYM KPSS duyuruları", "url": sources_extra.OSYM_KPSS, "kind": "Resmî", "found": len(new_osym),
+         "lastScanLabel": lab_now, "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."},
+        {"id": "rg", "order": 4, "name": "Resmî Gazete – Çeşitli İlanlar", "url": sources_extra.RG_HOME, "kind": "Resmî", "found": feed_counts.get("rg", 0),
+         "lastScanLabel": lab_now, "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."},
+        {"id": "isinolsa", "order": 5, "name": "işinolsa.com (haber)", "url": "https://www.isinolsa.com/", "kind": "Haber (yalnızca ilk duyuru)", "found": feed_counts.get("işinolsa", 0),
+         "lastScanLabel": lab_now, "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."},
+        {"id": "memuralim", "order": 6, "name": "memuralim.com.tr (haber)", "url": "https://memuralim.com.tr/", "kind": "Haber (yalnızca ilk duyuru)", "found": feed_counts.get("memuralim", 0),
+         "lastScanLabel": lab_now, "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."},
+        {"id": "kamu-ilan", "order": 7, "name": "Kamu İlan Portalı", "url": "https://kamuilan.sbb.gov.tr/", "kind": "Resmî", "found": "—",
+         "lastScanLabel": "—", "note": "Otomatik erişime kapalı (403); ilanları kpss.digital ve memurlar.net üzerinden geliyor, 'Resmî ilan' bağlantıları buraya gider."},
+        {"id": "kariyer", "order": 8, "name": "Kariyer Kapısı / İŞKUR / ilan.gov.tr", "url": "https://isealimkariyerkapisi.cbiko.gov.tr/", "kind": "Resmî", "found": "—",
+         "lastScanLabel": "—", "note": "Sayfalar tarayıcıda sonradan yüklendiği ya da sunucudan erişilemediği için otomatik okunamıyor; aynı ilanlar Resmî Gazete/Kamu İlan kopyalarından geliyor."},
     ]
     if errors:
         sources.append({"id": "errors", "order": 9, "name": "Tarama hataları", "url": "", "kind": "Bilgi", "found": len(errors),
@@ -271,6 +321,7 @@ def run(dry: bool) -> dict:
         "generatedAt": now.isoformat(timespec="seconds"),
         "jobs": sorted(jobs.values(), key=lambda j: j.get("endDate") or "9999"),
         "events": events,
+        "news": news[:80],
         "sources": sources,
         "scan": {"lastRun": now.isoformat(timespec="seconds"), "lastRunLabel": now.strftime("%d.%m.%Y %H:%M"),
                  "nextRunLabel": next_run.strftime("%d.%m %H:%M") + " civarı", "summary": summary,

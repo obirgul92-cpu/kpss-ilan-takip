@@ -239,6 +239,7 @@ details.mini summary{cursor:pointer;color:var(--mut);font-size:14px;min-height:3
 .src a{font-weight:700;text-decoration:none}
 .src .n{font-size:22px;font-weight:300;text-align:right;grid-row:span 2}
 .src p{font-size:13px;color:var(--mut)}
+.news{display:flex;flex-direction:column;gap:8px}.nw{display:block;background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:11px 14px;text-decoration:none;color:var(--ink)}.nw b{font-size:15px;font-weight:600;display:block;line-height:1.3}.nw span{font-size:13px;color:var(--mut)}.nw.hot{border-left:5px solid #8ff0d6}
 #toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#fff;color:#0a2540;padding:10px 16px;border-radius:12px;font-weight:600;z-index:9;max-width:90vw;box-shadow:0 8px 30px rgba(0,0,0,.4)}
 @media(max-width:820px){#toast{bottom:calc(92px + env(safe-area-inset-bottom))}}
 </style>
@@ -256,7 +257,7 @@ const fmt=s=>{const d=pd(s);return d?d.toLocaleDateString('tr-TR',{day:'numeric'
 const fmtS=s=>{const d=pd(s);return d?d.toLocaleDateString('tr-TR',{day:'numeric',month:'short'}):'—'};
 const dayDiff=s=>{const d=pd(s);return d?Math.round((d-today())/864e5):null};
 
-const S={jobs:[],state:{},events:[],sources:[],profile:null,scan:null,ready:false,err:'',dirty:false,cal:null,calSel:null};
+const S={news:[],jobs:[],state:{},events:[],sources:[],profile:null,scan:null,ready:false,err:'',dirty:false,cal:null,calSel:null};
 const STATUSES=['Yeni','Takipte','Başvurdum','İlgilenmiyorum','Süresi doldu'];
 const KTYPES=['Memur (ÖSYM merkezi yerleştirme)','4/B sözleşmeli','4/D sürekli işçi','KİT','Üniversite','Belediye','Uzman yardımcılığı','Müfettiş yardımcılığı','Kalkınma ajansı','Diğer'];
 const PTYPES=['P3','P93','P94','P10','P121','P1','P2','P4','P5','P12','P14','P48','Diğer'];
@@ -385,6 +386,7 @@ function card(j){
  </article>`}
 const cards=(J,emp)=>J.length?`<div class="cards">${J.map(card).join('')}</div>`:`<p class="empty">${emp}</p>`;
 
+function newsList(N){return N.length?`<div class="news">${N.map(n=>{const f=n.flags||{};const hot=f.any||f.mine;return`<a class="nw${hot?' hot':''}" href="${esc(safeUrl(n.url)||'#kaynaklar')}" target="_blank" rel="noopener"><b>${esc(n.title)}</b><span>${esc(n.source||'')}${n.date?' · '+fmtS(n.date):''}${f.any?' · bölüm şartı olmayan kadro':''}${f.mine?' · bölümün geçiyor':''}</span></a>`}).join('')}</div>`:'<p class="empty">Haber yok.</p>'}
 function vPanel(){
  const A=active(),t=iso(today()),o={full:0,part:1,no:2};
  const full=A.filter(j=>j.lab==='full'),part=A.filter(j=>j.lab==='part');
@@ -413,6 +415,7 @@ function vPanel(){
  ${sc.summary?`<section class="sec"><details class="summary"${matchMedia('(min-width:821px)').matches?' open':''}><summary><span>Son tarama özeti <span class="mut">· ${esc(sc.lastRunLabel||'')}</span></span></summary><div class="body">${esc(sc.summary)}</div></details></section>`:''}
  <section class="sec"><div class="sh"><h2>🔴 Son günü yaklaşanlar</h2><small>uygun ve kısmen uygun</small></div>${cards(urgent.slice(0,6),'Son günü yaklaşan uygun ilan yok.')}</section>
  <section class="sec"><div class="sh"><h2>Bölüm şartı yok / belirsiz</h2><small>herhangi bir lisans mezununu alanlar dahil</small></div>${cards(anyB,'Şu an açık böyle bir ilan yok.')}</section>
+ ${(()=>{const N=S.news.filter(n=>n.flags&&(n.flags.any||n.flags.mine));return N.length?`<section class="sec"><div class="sh"><h2>📰 Haberlerde öne çıkanlar</h2><small>bölüm şartı olmayan ya da bölümünü anan</small></div>${newsList(N.slice(0,6))}</section>`:''})()}
  <section class="sec"><div class="sh"><h2>🆕 Yeni ilanlar</h2><small>son 2 gün</small></div>${cards(fresh,'Uygun ya da kısmen uygun yeni ilan yok.')}
  ${freshNo?`<p class="mut" style="margin-top:10px">${freshNo} yeni ilan şartlarını karşılamadığın için elendi. <a href="#ilanlar" data-f="no">Gör</a></p>`:''}</section>`}
 
@@ -605,7 +608,8 @@ function vSources(){
  ${sc.method?`<div class="note" style="margin-top:10px"><b>Nasıl çalışıyor:</b> ${esc(sc.method)}</div>`:''}
  <section class="sec"><div class="sh"><h2>Taranan siteler</h2></div>
  ${S.sources.length?`<div class="srcs">${[...S.sources].sort((a,b)=>(a.order??99)-(b.order??99)).map(s=>`<div class="src"><div>${safeUrl(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`:`<b>${esc(s.name)}</b>`} <span class="tag st">${esc(s.kind||'')}</span></div><div class="n">${esc(s.found??'—')}</div><p>${esc(s.note||'')} · Son tarama: ${esc(s.lastScanLabel||'—')}</p></div>`).join('')}</div>`:'<p class="empty">Kaynak listesi henüz yok.</p>'}
- </section>`}
+ </section>
+ <section class="sec"><div class="sh"><h2>Son duyurular</h2><small>haber siteleri ve Resmî Gazete; yalnızca ilk duyuru içindir</small></div>${newsList(S.news.slice(0,30))}</section>`}
 
 /* ---------- yönlendirme ---------- */
 function route(){return location.hash.slice(1)||'panel'}
@@ -669,7 +673,7 @@ if(location.hash.startsWith('#p=')){try{importCode(location.hash);toast('Bu ciha
 render(true);
 async function load(){
  try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(r.status);const d=await r.json();
-  S.jobs=(d.jobs||[]).filter(j=>j&&j.id);S.events=d.events||[];S.sources=d.sources||[];S.scan=d.scan||null;S.ready=true;S.err=''}
+  S.jobs=(d.jobs||[]).filter(j=>j&&j.id);S.news=d.news||[];S.events=d.events||[];S.sources=d.sources||[];S.scan=d.scan||null;S.ready=true;S.err=''}
  catch(e){if(!S.ready){S.err='Veriler yüklenemedi ('+(e.message||'ağ hatası')+'). İnternet bağlantını kontrol edip sayfayı yenile.'}}
  render()}
 load();setSy();sync();
