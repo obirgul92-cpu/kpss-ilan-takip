@@ -1,0 +1,74 @@
+{
+ "memurlar_home": {
+  "url": "https://ilan.memurlar.net/",
+  "bytes": 75967
+ },
+ "memurlar_rss": {
+  "url": "https://ilan.memurlar.net/rss/",
+  "bytes": 0
+ },
+ "memurlar_rss2": {
+  "url": "https://www.memurlar.net/rss/ilan/",
+  "bytes": 0
+ },
+ "isinolsa_feed": {
+  "url": "https://www.isinolsa.com/feed/",
+  "bytes": 91741
+ },
+ "memuralim_feed": {
+  "url": "https://memuralim.com.tr/feed/",
+  "bytes": 140138
+ },
+ "memuralim_home": {
+  "url": "https://memuralim.com.tr/ilanlar/",
+  "bytes": 82656
+ },
+ "kamuilan_home": {
+  "url": "https://kamuilan.sbb.gov.tr/",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "ilangov_list": {
+  "url": "https://www.ilan.gov.tr/ilan/kategori/9/personel-alimlari",
+  "bytes": 7926
+ },
+ "yerel_home": {
+  "url": "https://yerelyonetimler.csb.gov.tr/",
+  "error": "<urlopen error timed out>"
+ },
+ "yerel_ilan": {
+  "url": "https://yerelyonetimler.csb.gov.tr/ilanlar",
+  "error": "<urlopen error timed out>"
+ },
+ "kariyerkapisi": {
+  "url": "https://www.kariyerkapisi.gov.tr/",
+  "error": "<urlopen error [Errno -2] Name or service not known>"
+ },
+ "kariyerkapisi_isealim": {
+  "url": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+  "error": "<urlopen error [Errno -2] Name or service not known>"
+ },
+ "iskur": {
+  "url": "https://www.iskur.gov.tr/",
+  "bytes": 431553
+ },
+ "resmigazete": {
+  "url": "https://www.resmigazete.gov.tr/",
+  "bytes": 202401
+ },
+ "osym": {
+  "url": "https://www.osym.gov.tr/",
+  "bytes": 803163
+ },
+ "kpss_digital_tum": {
+  "url": "https://kpss.digital/kadro-bulucu/",
+  "bytes": 127750
+ },
+ "kamupersonel_feed": {
+  "url": "https://www.kamupersonel.com/feed/",
+  "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ "kamuilanlari_feed": {
+  "url": "https://www.kamuilanlari.net/feed/",
+  "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+ }
+}
