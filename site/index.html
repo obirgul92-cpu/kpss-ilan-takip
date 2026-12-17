@@ -342,7 +342,8 @@ async function findGist(){if(SY.gist)return SY.gist;for(let page=1;page<=5;page+
 async function pullRemote(){const g=await ghf('/gists/'+SY.gist);const f=(g.files||{})[GFILE];if(!f)return{};let t=f.content;if(f.truncated)t=await fetch(f.raw_url).then(r=>r.text());try{return JSON.parse(t||'{}')}catch(e){return{}}}
 async function sync(){if(!SY.token)return;if(SY.busy){SY.again=true;return}SY.busy=true;SY.err='';setSy();
  try{await findGist();const remote=await pullRemote();const local={profile:S.profile||null,state:S.state||{}};const m=mergeDoc(local,remote);
-  const js=JSON.stringify;if(js(m)!==js(local)){S.profile=m.profile;S.state=m.state;LS.set('kpss.profile',S.profile);LS.set('kpss.state',S.state);render()}
+  const js=JSON.stringify;if(js(m)!==js(local)){const pChanged=js(m.profile)!==js(local.profile);S.profile=m.profile;S.state=m.state;LS.set('kpss.profile',S.profile);LS.set('kpss.state',S.state);
+   if(pChanged&&route()==='profil'){const v=$('#view');if(S.pfDirty){const b=$('#pfRemote');if(b)b.hidden=false}else{v.dataset.r='';render(true);toast('Profil diğer cihazdan güncellendi')}}else render()}
   if(js(m)!==js({profile:remote.profile||null,state:remote.state||{}}))await ghf('/gists/'+SY.gist,{method:'PATCH',body:JSON.stringify({files:{[GFILE]:{content:JSON.stringify({...m,updatedAt:new Date().toISOString()},null,1)}}})});
   SY.last=new Date().toISOString();LS.set('kpss.synced',SY.last)}
  catch(e){SY.err=e.message||'ağ hatası'}
@@ -534,6 +535,7 @@ function vProfile(){
  const sel=(id,v,list)=>`<select id="${id}">${list.map(x=>`<option${x===v?' selected':''}>${esc(x)}</option>`).join('')}</select>`;
  const prefIl=p.cities||[];const ktypes=p.kadroTypes||[];
  return`<form class="form" id="pf" novalidate>
+ <div id="pfRemote" class="card" hidden style="margin-bottom:12px;border-left:4px solid var(--amb);padding:12px 14px">Profilin başka bir cihazda güncellendi. <button type="button" class="btn sm" id="pfReload" style="margin-left:6px">Güncel hâlini göster</button> <span class="mut" style="font-size:13px">(bu sayfada kaydetmediğin değişiklikler silinir)</span></div>
  <p class="mut">Kaydettiğinde bu sayfadaki ilanlar hemen yeniden değerlendirilir. Telegram özetleri GitHub'daki <b>KPSS_PROFILE</b> ayarını kullanır; profilini değiştirirsen aşağıdaki “Telegram için profil metnini kopyala” düğmesiyle o ayarı da güncelle.</p>
  <fieldset><legend>Eğitim</legend><div class="fg">
   <label class="fl">Mezuniyet düzeyi${sel('p-level',p.level||'Lisans',['Lise','Önlisans','Lisans','Yüksek Lisans'])}</label>
@@ -626,7 +628,7 @@ function render(force){
  if(r.startsWith('ilan-')){v.innerHTML=vDetail(r.slice(5));bindDetail(r.slice(5))}
  else if(r==='ilanlar'){v.innerHTML=vList();listOut();bindList()}
  else if(r==='takvim'){v.innerHTML=vCal();bindCal()}
- else if(r==='profil'){v.innerHTML=vProfile();bindProfile()}
+ else if(r==='profil'){v.innerHTML=vProfile();bindProfile();S.pfDirty=false;const f=$('#pf');if(f)f.addEventListener('input',()=>{S.pfDirty=true});const rb=$('#pfReload');if(rb)rb.onclick=()=>{v.dataset.r='';render(true)}}
  else if(r==='kaynaklar')v.innerHTML=vSources();
  else{v.innerHTML=vPanel();bindPanel()}
  S.dirty=false}
