@@ -47,12 +47,26 @@ jobs:
       - name: Veriyi kaydet
         if: always()
         run: |
+          # Çakışma olmaması için: taramanın ürettiği dosyalar kenara alınır, repo en güncel hâline
+          # getirilir (bilgisayardan gelen tr_ilanlar.json dahil), dosyalar geri konup kaydedilir.
+          set -e
           git config user.name "kpss-takip-bot"
           git config user.email "kpss-takip-bot@users.noreply.github.com"
-          git add data/ site/data.json
-          git diff --cached --quiet || git commit -m "Tarama $(TZ=Europe/Istanbul date +'%F %H:%M')"
-          git pull --rebase --autostash || true
-          git push || true
+          OUT=$(mktemp -d)
+          for f in site/data.json data/last_run.json data/first_seen.json data/notified.json data/osym_seen.json; do
+            [ -f "$f" ] && mkdir -p "$OUT/$(dirname $f)" && cp "$f" "$OUT/$f"
+          done
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            cp -r "$OUT"/. .
+            python -c "import json;json.load(open('site/data.json'))"
+            git add site/data.json data/last_run.json data/first_seen.json data/notified.json data/osym_seen.json
+            git diff --cached --quiet && break
+            git commit -qm "Tarama $(TZ=Europe/Istanbul date +'%F %H:%M')"
+            git push -q && break
+            sleep 5
+          done
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
