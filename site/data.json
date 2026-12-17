@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:10:25+03:00",
+ "generatedAt": "2026-12-17T12:18:44+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -5377,7 +5377,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 73,
-   "lastScanLabel": "17.12 12:10",
+   "lastScanLabel": "17.12 12:18",
    "note": "65 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
@@ -5387,7 +5387,7 @@
    "url": "https://www.osym.gov.tr/",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "17.12 12:10",
+   "lastScanLabel": "17.12 12:18",
    "note": "KPSS tercih/kılavuz duyuruları izleniyor; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -5402,11 +5402,11 @@
   }
  ],
  "scan": {
-  "lastRun": "2026-12-17T12:10:25+03:00",
-  "lastRunLabel": "17.12.2026 12:10",
+  "lastRun": "2026-12-17T12:18:44+03:00",
+  "lastRunLabel": "17.12.2026 12:18",
   "nextRunLabel": "18.12 08:30 civarı",
-  "summary": "67 ilan takipte · tam uygun 0 · kısmen 1\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n66 yeni ilan şartlarına uymadığı için elendi.",
+  "summary": "67 ilan takipte · tam uygun 0 · kısmen 3\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · 1 gün kaldı · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 3 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · 1 gün kaldı · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 3 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n64 yeni ilan şartlarına uymadığı için elendi.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital'deki açık ilanlar ve ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Deneme çalıştırması"
+  "notify": "Telegram özeti gönderildi."
  }
 }

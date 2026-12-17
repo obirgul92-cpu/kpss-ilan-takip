@@ -1,7 +1,7 @@
 {
- "time": "2026-12-17T12:10:25+03:00",
- "token_set": false,
- "profile_source": "default",
+ "time": "2026-12-17T12:18:44+03:00",
+ "token_set": true,
+ "profile_source": "secret",
  "gist_state_items": 0,
  "list_bytes": 135710,
  "listed": 73,
@@ -10,12 +10,12 @@
  "jobs": 67,
  "active": 67,
  "full": 0,
- "part": 1,
- "new_good": 0,
- "soon": 0,
+ "part": 3,
+ "new_good": 2,
+ "soon": 2,
  "applied": 0,
  "tracked": 0,
- "sent": false,
+ "sent": true,
  "errors": [],
  "ok": true
 }
