@@ -112,3 +112,31 @@ class T(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestTrSources(unittest.TestCase):
+    def test_numeric_dates(self):
+        import datetime as dt
+        from scraper.textjob import _end_from_text
+        t = "a) Sınav başvuruları 17/12/2026 tarihinde başlayacak ve başvurular 04/01/2027 tarihi saat 15:00’da sona erecektir."
+        s, e, h = _end_from_text(t, dt.date(2026, 12, 17))
+        self.assertEqual((s, e, h), (dt.date(2026, 12, 17), dt.date(2027, 1, 4), "15:00"))
+
+    def test_merge_dedupe_and_thin(self):
+        import datetime as dt
+        from scraper import trsources
+        jobs = {"x": {"id": "x", "institution": "Tarım ve Orman Bakanlığı", "position": "128 sözleşmeli personel",
+                      "endDate": "2026-12-20", "sources": []}}
+        data = {"items": [
+            {"src": "kamuilan", "inst": "TARIM VE ORMAN BAKANLIĞI", "title": "128 SÖZLEŞMELİ PERSONEL ALACAK", "end": "2026-12-20", "text": ""},
+            {"src": "kamuilan", "inst": "DİYANET İŞLERİ BAŞKANLIĞI", "title": "3 MUHASEBECİ ALACAK", "end": "2026-12-28", "text": ""},
+            {"src": "kamuilan", "inst": "DİYANET İŞLERİ BAŞKANLIĞI", "title": "10 DİYANET İŞLERİ UZMAN YARDIMCISI ALACAK", "end": "2026-12-28", "text": ""},
+            {"src": "kamuilan", "inst": "TPAO", "title": "23 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK", "end": "2026-12-21", "text": ""},
+        ]}
+        st = trsources.merge(jobs, data, "Yönetim Bilişim Sistemleri", "Lisans", dt.date(2026, 12, 17))
+        self.assertEqual(st["kamuilan"]["duplicate"], 1)
+        self.assertEqual(st["kamuilan"]["new"], 2)      # iki farklı Diyanet ilanı ayrı kalır
+        self.assertEqual(st["kamuilan"]["skipped"], 1)  # yalnızca önlisans
+        thin = [j for j in jobs.values() if j.get("thin")]
+        self.assertTrue(all(j["reqs"]["dept"].get("unknown") for j in thin))
+        self.assertEqual(thin[0]["institution"], "Diyanet İşleri Başkanlığı")

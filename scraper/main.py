@@ -13,7 +13,7 @@ import traceback
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import fetch, kpssdigital, sources_extra, telegram
+from . import fetch, kpssdigital, sources_extra, telegram, trsources
 from .evaluate import evaluate
 from .text import clean, fold
 
@@ -158,6 +158,22 @@ def run(dry: bool) -> dict:
         mem_new += 1
     status["memurlar"] = {"listed": len(mem_links), "new": mem_new, "duplicate": mem_dup}
 
+    # 1c) Bilgisayardaki Türkiye taraması (Kamu İlan Portalı, İŞKUR, ilan.gov.tr)
+    tr = jload(DATA / "tr_ilanlar.json", {})
+    tr_age = None
+    if tr.get("generatedAt"):
+        try:
+            tr_age = (today - dt.date.fromisoformat(tr["generatedAt"][:10])).days
+        except ValueError:
+            pass
+    tr_stats = {}
+    if tr_age is not None and tr_age <= 3:
+        try:
+            tr_stats = trsources.merge(jobs, tr, profile.get("dept", ""), level, today)
+        except Exception as e:
+            errors.append(f"TR kaynakları: {type(e).__name__}: {e}")
+    status["tr"] = {"age_days": tr_age, "stats": tr_stats, "remote": (tr.get("status") or {}).get("time")}
+
     # 2) Elle eklenenler (data/manual.json): süresi geçmediyse tut
     for j in jload(DATA / "manual.json", []):
         jobs.setdefault(j["id"], j)
@@ -233,9 +249,14 @@ def run(dry: bool) -> dict:
     tracked = [j for j in active if ust(j) == "Takipte"]
     full = [j for j in active if ev[j["id"]][0] == "full"]
     part = [j for j in active if ev[j["id"]][0] == "part"]
-    new_good = [j for j in active if j["addedAt"] == today.isoformat() and ev[j["id"]][0] != "no"
-                and "new" not in notified.get(j["id"], [])]
-    soon = [j for j in active if ev[j["id"]][0] != "no" and days(j) is not None and 0 <= days(j) <= 3 and not ((start_in(j) or 0) > 0)]
+    # Dün akşam (ör. bilgisayar geç açıldığında) eklenip henüz bildirilmeyenler de "yeni" sayılır.
+    recent = (today - dt.timedelta(days=1)).isoformat()
+    new_good = [j for j in active if j["addedAt"] >= recent and ev[j["id"]][0] != "no"
+                and "new" not in notified.get(j["id"], []) and not j.get("thin")]
+    # Yalnızca listeden gelen (şartları okunamamış) resmî portal ilanları Telegram'da toplu gösterilir.
+    new_thin = [j for j in active if j["addedAt"] >= recent and j.get("thin") and "new" not in notified.get(j["id"], [])]
+    soon = [j for j in active if ev[j["id"]][0] != "no" and days(j) is not None and 0 <= days(j) <= 3 and not ((start_in(j) or 0) > 0)
+            and not (j.get("thin") and ust(j) not in ("Takipte", "Başvurdum"))]
     new_no = [j for j in active if j["addedAt"] == today.isoformat() and ev[j["id"]][0] == "no"]
 
     LBL = {"full": "✅ Tam uygun", "part": "🟡 Kısmen uygun", "no": "Uygun değil"}
@@ -267,6 +288,12 @@ def run(dry: bool) -> dict:
     if new_good:
         msg.append("\n🆕 <b>Yeni uygun / kısmen uygun ilanlar</b>")
         msg += [line(j) for j in sorted(new_good, key=lambda j: days(j) or 999)]
+    if new_thin:
+        msg.append(f"\n🗂 <b>Resmî portallarda {len(new_thin)} yeni ilan</b> (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)")
+        for j in sorted(new_thin, key=lambda j: days(j) if days(j) is not None else 999)[:10]:
+            msg.append(f"• {html.escape(j['institution'])} – {html.escape(j['position'])} · {days(j)} gün · <a href=\"{SITE_URL}#ilan-{j['id']}\">aç</a>")
+        if len(new_thin) > 10:
+            msg.append(f"… ve {len(new_thin) - 10} ilan daha uygulamada.")
     if soon:
         msg.append("\n🔴 <b>Son günü yaklaşanlar</b>")
         msg += [line(j) for j in sorted(soon, key=lambda j: days(j) or 0)]
@@ -281,7 +308,7 @@ def run(dry: bool) -> dict:
     if tracked:
         msg.append("\n⭐ <b>Takip ettiklerin</b>")
         msg += [f"• {html.escape(j['institution'])} – {html.escape(j['position'])} · " + (f"{days(j)} gün kaldı" if days(j) is not None else "tarih yok") for j in sorted(tracked, key=lambda j: days(j) or 999)]
-    if not (new_good or soon or new_osym or hot_news):
+    if not (new_good or soon or new_osym or hot_news or new_thin):
         msg.append("\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.")
     if new_no:
         msg.append(f"\n{len(new_no)} yeni ilan şartlarına uymadığı için elendi.")
@@ -309,13 +336,32 @@ def run(dry: bool) -> dict:
          "lastScanLabel": lab_now, "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."},
         {"id": "memuralim", "order": 6, "name": "memuralim.com.tr (haber)", "url": "https://memuralim.com.tr/", "kind": "Haber (yalnızca ilk duyuru)", "found": feed_counts.get("memuralim", 0),
          "lastScanLabel": lab_now, "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."},
-        {"id": "kamu-ilan", "order": 7, "name": "Kamu İlan Portalı", "url": "https://kamuilan.sbb.gov.tr/", "kind": "Resmî", "found": "—",
-         "lastScanLabel": "—", "note": "Otomatik erişime kapalı (403); ilanları kpss.digital ve memurlar.net üzerinden geliyor, 'Resmî ilan' bağlantıları buraya gider."},
-        {"id": "kariyer", "order": 8, "name": "Kariyer Kapısı / İŞKUR / ilan.gov.tr", "url": "https://isealimkariyerkapisi.cbiko.gov.tr/", "kind": "Resmî", "found": "—",
-         "lastScanLabel": "—", "note": "Sayfalar tarayıcıda sonradan yüklendiği ya da sunucudan erişilemediği için otomatik okunamıyor; aynı ilanlar Resmî Gazete/Kamu İlan kopyalarından geliyor."},
     ]
+    remote = (tr.get("status") or {})
+    TR_SRC = [("kamuilan", "Kamu İlan Portalı", "https://kamuilan.sbb.gov.tr/"),
+              ("kariyerkapisi", "Kariyer Kapısı", "https://kariyerkapisi.gov.tr/isealim"),
+              ("iskur", "İŞKUR kamu memur ilanları", "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/"),
+              ("ilangov", "ilan.gov.tr – Kamu Personel Alım ve Sınavları", "https://www.ilan.gov.tr/ilan/tum-ilanlar/personel-alimi?ats=5"),
+              ("yerel", "Yerel Yönetimler (belediye ilan duyuruları)", "https://yerelyonetimler.csb.gov.tr/duyurular")]
+    tr_when = "—"
+    if remote.get("time"):
+        try:
+            tr_when = dt.datetime.fromisoformat(remote["time"]).strftime("%d.%m %H:%M")
+        except ValueError:
+            pass
+    for n, (key, name, url) in enumerate(TR_SRC):
+        stx = tr_stats.get(key) or {}
+        if tr_age is None:
+            note = "Bilgisayarındaki tarayıcıdan henüz veri gelmedi."
+        elif tr_age > 3:
+            note = f"Son veri {tr_age} gün önce geldi; bilgisayar kapalı ya da tarama durmuş olabilir."
+        else:
+            note = (f"{stx.get('new', 0)} ilan eklendi, {stx.get('duplicate', 0)} tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)"
+                    + (f"; {stx['thin']} ilanın yalnızca başlığı ve tarihi okunabildi" if stx.get("thin") else "") + ".")
+        sources.append({"id": "tr-" + key, "order": 7 + n, "name": name, "url": url, "kind": "Resmî (bilgisayarından, Türkiye'den)",
+                        "found": stx.get("items", "—") if tr_age is not None else "—", "lastScanLabel": tr_when, "note": note})
     if errors:
-        sources.append({"id": "errors", "order": 9, "name": "Tarama hataları", "url": "", "kind": "Bilgi", "found": len(errors),
+        sources.append({"id": "errors", "order": 20, "name": "Tarama hataları", "url": "", "kind": "Bilgi", "found": len(errors),
                         "lastScanLabel": now.strftime("%d.%m %H:%M"), "note": " | ".join(errors[:5])[:600]})
     out = {
         "generatedAt": now.isoformat(timespec="seconds"),
@@ -325,7 +371,7 @@ def run(dry: bool) -> dict:
         "sources": sources,
         "scan": {"lastRun": now.isoformat(timespec="seconds"), "lastRunLabel": now.strftime("%d.%m.%Y %H:%M"),
                  "nextRunLabel": next_run.strftime("%d.%m %H:%M") + " civarı", "summary": summary,
-                 "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital'deki açık ilanlar ve ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
+                 "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
                  "notify": "Telegram"},
     }
 
@@ -336,7 +382,7 @@ def run(dry: bool) -> dict:
         try:
             telegram.send(text)
             sent = True
-            for j in new_good:
+            for j in new_good + new_thin:
                 notified.setdefault(j["id"], []).append("new")
         except Exception as e:
             errors.append(f"Telegram: {e}")

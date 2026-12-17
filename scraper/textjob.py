@@ -4,6 +4,7 @@ Metin birden fazla kadroyu kapsayabildiği için sonuçlar temkinlidir: bölüm 
 açıkça "herhangi bir lisans" değilse ve profil bölümü geçmiyorsa "uymuyor", bilgisayar/bilişim
 bölümü genel ifadeyle isteniyorsa "belirsiz" sayılır.
 """
+import datetime as dt
 import re
 
 from .text import dept_key, fold, lower_tr, parse_range, slug_id
@@ -19,6 +20,19 @@ def _inst(title: str) -> str:
     return t.strip() or title
 
 
+NUM_DATE = r"(?<!\d)(\d{1,2})[./](\d{1,2})[./](20\d\d)(?!\d)"
+
+
+def _num_dates(s: str):
+    out = []
+    for d, m, y in re.findall(NUM_DATE, s):
+        try:
+            out.append(dt.date(int(y), int(m), int(d)))
+        except ValueError:
+            pass
+    return out
+
+
 def _end_from_text(text: str, today):
     t = lower_tr(text)
     best = (None, None, None)
@@ -26,7 +40,37 @@ def _end_from_text(text: str, today):
         s, e, h = parse_range(m.group(0), today)
         if e:
             return s, e, h
+    # Sayısal tarihler: "başvurular 17/12/2026 tarihinde başlayacak ve 04/01/2027 ... sona erecektir"
+    cands = []
+    for line in re.split(r"\n|(?<=[a-zçğıöşü)])\.\s", t):
+        if "başvuru" not in line:
+            continue
+        ds = _num_dates(line)
+        if not ds:
+            continue
+        w = 2 if re.search(r"sona er|son başvuru|bitiş|kadar|arasında|başla", line) else 1
+        if re.search(r"itiraz|sınav tarihi|sınav yeri|ilan tarihi|mezun|tebliğ|sonuç", line) and w == 1:
+            continue
+        hm = re.search(r"saat\s*(\d{1,2})[:.](\d{2})", line)
+        cands.append((w, ds, hm))
+    if cands:
+        w, ds, hm = max(cands, key=lambda c: c[0])
+        hour = f"{int(hm.group(1)):02d}:{hm.group(2)}" if hm else None
+        return (min(ds) if len(ds) > 1 else None), max(ds), hour
     return best
+
+
+def reqs_from_text(text: str, my_dept: str, level: str) -> dict:
+    """İlan metninden öğrenim, bölüm, KPSS ve yaş şartları (tarih aranmaz)."""
+    lv = _levels(text)
+    reqs = {"education": lv or [level], "dept": dept_from_text(text, my_dept)}
+    k = _kpss(text)
+    if k:
+        reqs["kpss"] = k
+    am = re.search(r"(\d{2})\s*\(?[a-zçğıöşü ]*\)?\s*yaşını\s*doldurmamış", lower_tr(text))
+    if am:
+        reqs["age"] = {"max": int(am.group(1))}
+    return reqs
 
 
 def _kpss(text: str):

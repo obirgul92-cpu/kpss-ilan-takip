@@ -6,7 +6,7 @@ on:
   workflow_dispatch:          # Actions sekmesinden "Run workflow" ile elle çalıştırma
   push:
     branches: [main]
-    paths: ["scraper/**", "site/**", "data/manual.json", "data/events.json", ".github/workflows/**"]
+    paths: ["scraper/**", "site/**", "data/manual.json", "data/events.json", "data/tr_ilanlar.json", ".github/workflows/**"]
 
 permissions:
   contents: write
