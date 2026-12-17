@@ -11,6 +11,8 @@ Uygulama: https://obirgul92-cpu.github.io/kpss-ilan-takip/
 | Adım | Dosya |
 |---|---|
 | kpss.digital'deki açık / yakında açılacak ilanlar (Kamu İlan Portalı kaynaklı özetler) | `scraper/kpssdigital.py` |
+| memurlar.net (Resmî Gazete / Kamu İlan metin kopyaları), Resmî Gazete, haber akışları | `scraper/sources_extra.py` |
+| **Resmî portallar** (Kamu İlan Portalı, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler): bilgisayardaki gizli `kpss-tr-tarayici` reposu her sabah 08:00'de Türkiye'den okuyup `data/tr_ilanlar.json` olarak gönderir; burada tekrarlar ayıklanıp birleştirilir | `scraper/trsources.py` |
 | ÖSYM ana sayfasında yeni KPSS tercih / kılavuz duyurusu | `scraper/main.py` |
 | Şartları profille karşılaştırma (Tam / Kısmen / Uygun değil) | `scraper/evaluate.py` |
 | Telegram raporu: yeni uygun ilanlar, son 3 günü kalanlar, ÖSYM duyuruları, başvurduklarının ve takip ettiklerinin tarihleri | `scraper/telegram.py` |
@@ -44,6 +46,9 @@ karşılıyor** sayılır. Bilgisayar/bilişim alanı isteyen ama bölümünü a
 - ÖSYM tercih kılavuzundaki kadro tablosu (PDF) okunmaz; kılavuz duyurusu Telegram'a bağlantı olarak gelir.
 - Eşitleme için GitHub'da yalnızca "gist" izinli bir anahtar kullanılır; anahtar her cihazın kendi
   tarayıcısında durur, repoya yazılmaz.
+- Resmî portallar yalnızca Türkiye'den açıldığı için bilgisayardaki tarayıcıya bağlıdır. Bilgisayar
+  kapalıysa rapor yine gelir, yalnızca bu kaynaklar o gün eksik kalır (Kaynaklar ekranında yazar);
+  bilgisayar açılınca bekleyen tarama çalışır ve uygulama güncellenir.
 - Site yapısı değişirse tarama boş dönebilir; uygulamada Kaynaklar ekranında ve `data/last_run.json`'da hata yazar.
 
 ## Yerelde deneme

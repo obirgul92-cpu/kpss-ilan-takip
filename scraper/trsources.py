@@ -7,7 +7,7 @@ import datetime as dt
 import re
 
 from .text import fold, lower_tr
-from .textjob import _levels, parse_text_job
+from .textjob import _levels, parse_text_job, reqs_from_text
 
 NAMES = {"kamuilan": "Kamu İlan Portalı", "iskur": "İŞKUR", "ilangov": "ilan.gov.tr",
          "kariyerkapisi": "Kariyer Kapısı", "yerel": "Yerel Yönetimler"}
@@ -165,6 +165,21 @@ def merge(jobs: dict, data: dict, my_dept: str, level: str, today: dt.date) -> d
                 srcs.append({"name": f"{name} (resmî)", "url": link})
             continue
 
+        if not job and len(text.strip()) > 300:
+            # Metin var ama tarih metinden okunamadı: tarih listeden, şartlar metinden.
+            job = {
+                "institution": tr_title(inst), "position": tr_sentence(title),
+                "kadro": "4/B sözleşmeli" if "sözleşmeli" in lower_tr(title + " " + text[:3000]) else "Memur (kurum sınavı)",
+                "code": "İlanda belirtilmemiş", "count": None, "cities": it.get("cities") or ["İlanda belirtilmemiş"],
+                "startDate": it.get("start"), "endDate": end, "endTime": it.get("endTime"),
+                "method": "Kariyer Kapısı (e-Devlet)" if "kariyer kapısı" in lower_tr(text) else "İlanda belirtilmemiş",
+                "selection": "İlanda belirtilmemiş", "reqs": reqs_from_text(text, my_dept, level),
+                "history": [], "historyNote": "", "otherConditions": [], "documents": [], "dates": [],
+                "verifiedFrom": f"{name} ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
+            }
+            m = re.match(r"\s*(\d{1,4})\b", title)
+            if m:
+                job["count"] = int(m.group(1))
         if not job:
             # Ayrıntı metni yok: tarih ve başlıkla temkinli kayıt; şartlar resmî metinden kontrol edilecek.
             job = {

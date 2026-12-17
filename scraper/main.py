@@ -179,8 +179,12 @@ def run(dry: bool) -> dict:
         jobs.setdefault(j["id"], j)
 
     # 3) Önceki taramadan kalan, artık listede olmayanlar
+    tr_fresh = bool(tr_stats)
     for jid, j in prev_jobs.items():
         if jid in jobs:
+            continue
+        # Resmî portal ilanları her gün bilgisayardan gelen güncel listeden yeniden kurulur.
+        if tr_fresh and jid.split("-")[0] in trsources.NAMES:
             continue
         end = j.get("endDate")
         if end and dt.date.fromisoformat(end) >= today - dt.timedelta(days=KEEP_EXPIRED_DAYS):
