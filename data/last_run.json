@@ -1,5 +1,5 @@
 {
- "time": "2026-12-17T18:51:46+03:00",
+ "time": "2026-12-17T19:14:30+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 0,
@@ -20,7 +20,7 @@
     "new": 16,
     "duplicate": 94,
     "skipped": 80,
-    "thin": 7
+    "thin": 2
    },
    "iskur": {
     "items": 42,
@@ -41,7 +41,7 @@
     "new": 10,
     "duplicate": 33,
     "skipped": 6,
-    "thin": 6
+    "thin": 0
    },
    "yerel": {
     "items": 12,
@@ -53,11 +53,11 @@
   },
   "remote": "2026-12-17T18:18:33"
  },
- "jobs": 135,
- "active": 135,
- "full": 1,
- "part": 39,
- "new_good": 2,
+ "jobs": 118,
+ "active": 118,
+ "full": 0,
+ "part": 17,
+ "new_good": 1,
  "soon": 2,
  "applied": 0,
  "tracked": 0,

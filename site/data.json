@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T18:51:46+03:00",
+ "generatedAt": "2026-12-17T19:14:30+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -476,11 +476,15 @@
    "selection": "İlanda belirtilmemiş",
    "reqs": {
     "education": [
-     "Lisans"
+     "Lisans",
+     "Önlisans",
+     "Lise"
     ],
     "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
+     "list": [
+      "İlan metnindeki bölümler (bölümün geçmiyor)"
+     ],
+     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
     }
    },
    "history": [],
@@ -488,8 +492,7 @@
    "otherConditions": [],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kariyer Kapısı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
+   "verifiedFrom": "Kariyer Kapısı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
    "url": "https://statik.iskur.gov.tr/docs/kamu_isci_ilanlarina_basvuru_rehberi.pdf",
    "sources": [
     {
@@ -580,137 +583,6 @@
     }
    ],
    "id": "iskur-tokat-tanoba-belediyesi-tokat-tanoba-belediyesi-memur-alim-i-20261218",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "T.c.devlet Demiryolları İşletmesi Genel Müdürlüğü",
-   "position": "47 engelli ve 20 eski hükümlü/tmy işçi alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 47,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-14",
-   "endDate": "2026-12-18",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GlNII9k0aPI4RNE7gXvTrCrcxJYICA4YDVkDkR7fTe2mTr%2fWerzP3cCYY41JTOd38NOXHeOifLaQCDeuJQhZsa0qPf0VS1ArwUFWAnCFYpzbisp0HDi8wfyNpGO2okE4",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GlNII9k0aPI4RNE7gXvTrCrcxJYICA4YDVkDkR7fTe2mTr%2fWerzP3cCYY41JTOd38NOXHeOifLaQCDeuJQhZsa0qPf0VS1ArwUFWAnCFYpzbisp0HDi8wfyNpGO2okE4"
-    }
-   ],
-   "id": "kamuilan-t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-47-engelli-20261218",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "Tanoba Belediye Başkanlığı",
-   "position": "1 memur alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 1,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-16",
-   "endDate": "2026-12-18",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    },
-    {
-     "name": "İŞKUR (resmî)",
-     "url": "https://www.iskur.gov.tr/medya/nqbjhtnz/tokat-tanoba-belediyesi-memur-al%C4%B1m-ilan%C4%B1-18122026.pdf"
-    }
-   ],
-   "id": "kamuilan-tanoba-belediye-baskanligi-1-memur-alacak-20261218",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "Karatay Belediye Başkanlığı",
-   "position": "9 memur alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 9,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-14",
-   "endDate": "2026-12-18",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    },
-    {
-     "name": "İŞKUR (resmî)",
-     "url": "https://www.iskur.gov.tr/medya/gral20t1/konya-karatay-belediyesi-zab%C4%B1ta-memuru-al%C4%B1m-ilan%C4%B1-18122026.pdf"
-    }
-   ],
-   "id": "kamuilan-karatay-belediye-baskanligi-9-memur-alacak-20261218",
    "addedAt": "2026-12-17",
    "archived": false
   },
@@ -1412,57 +1284,6 @@
    "archived": false
   },
   {
-   "id": "ilangov-sivas-bilim-ve-teknoloji-universitesi-rektorlugu-sivas-bilim-20261222",
-   "institution": "Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğü",
-   "position": "Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "kadro": "Üniversite",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-08",
-   "endDate": "2026-12-22",
-   "endTime": "09:00",
-   "method": "Kariyer Kapısı (e-Devlet)",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://www.ilan.gov.tr/ilan/2317757/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sivas-bilim-ve-teknoloji-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "reqs": {
-    "education": [
-     "Lisans",
-     "Önlisans",
-     "Lise"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    },
-    "age": {
-     "max": 35
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "ilan.gov.tr ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "sources": [
-    {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.ilan.gov.tr/ilan/2317757/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sivas-bilim-ve-teknoloji-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani"
-    },
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FAMiFcV1rMWHcmgnkJDYxBnSo%2bFPgmNiT9W8%2fq25cRSet9JxlH5qcJMVuJCw2bmYWgxsyuS2rpMgdeOXCxmsZt9vKCXRn6tZu0gjJbdRyb9Zc9rPiq1P5BKxDKwzMxOa"
-    }
-   ],
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
    "id": "kultur-ve-turizm-bakanligi-20-uzman-yardimcisi-alimi-20261209",
    "institution": "Kültür ve Turizm Bakanlığı",
    "position": "20 kültür ve turizm uzman yardımcısı alımı",
@@ -1809,51 +1630,6 @@
    "archived": false
   },
   {
-   "institution": "Ula Belediye Başkanlığı",
-   "position": "4 zabıta memuru alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 4,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-23",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    },
-    {
-     "name": "İŞKUR (resmî)",
-     "url": "https://www.iskur.gov.tr/medya/o02d3fjp/mu%C4%9Fla-ula-belediyesi-zab%C4%B1ta-memuru-al%C4%B1m-ilan%C4%B1-23122026.pdf"
-    }
-   ],
-   "id": "kamuilan-ula-belediye-baskanligi-4-zabita-memuru-alacak-20261223",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
    "institution": "Ege Üniversitesi",
    "position": "273 sözleşmeli personel alacak",
    "kadro": "4/B sözleşmeli",
@@ -1872,8 +1648,10 @@
      "Lisans"
     ],
     "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
+     "list": [
+      "İlan metnindeki bölümler (bölümün geçmiyor)"
+     ],
+     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
     }
    },
    "history": [],
@@ -1881,8 +1659,7 @@
    "otherConditions": [],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
+   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
    "url": "https://kamuilan.sbb.gov.tr/",
    "sources": [
     {
@@ -1910,11 +1687,14 @@
    "selection": "İlanda belirtilmemiş",
    "reqs": {
     "education": [
-     "Lisans"
+     "Lisans",
+     "Önlisans"
     ],
     "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
+     "list": [
+      "İlan metnindeki bölümler (bölümün geçmiyor)"
+     ],
+     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
     }
    },
    "history": [],
@@ -1922,8 +1702,7 @@
    "otherConditions": [],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
+   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
    "url": "https://kamuilan.sbb.gov.tr/",
    "sources": [
     {
@@ -1993,11 +1772,15 @@
    "selection": "İlanda belirtilmemiş",
    "reqs": {
     "education": [
-     "Lisans"
+     "Lisans",
+     "Önlisans",
+     "Lise"
     ],
     "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
+     "list": [
+      "İlan metnindeki bölümler (bölümün geçmiyor)"
+     ],
+     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
     }
    },
    "history": [],
@@ -2005,8 +1788,7 @@
    "otherConditions": [],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kariyer Kapısı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
+   "verifiedFrom": "Kariyer Kapısı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
    "url": "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf",
    "sources": [
     {
@@ -2030,15 +1812,17 @@
    "startDate": null,
    "endDate": "2026-12-24",
    "endTime": null,
-   "method": "İlanda belirtilmemiş",
+   "method": "Kariyer Kapısı (e-Devlet)",
    "selection": "İlanda belirtilmemiş",
    "reqs": {
     "education": [
      "Lisans"
     ],
     "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
+     "list": [
+      "İlan metnindeki bölümler (bölümün geçmiyor)"
+     ],
+     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
     }
    },
    "history": [],
@@ -2046,8 +1830,7 @@
    "otherConditions": [],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kariyer Kapısı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
+   "verifiedFrom": "Kariyer Kapısı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
    "sources": [
     {
@@ -3149,105 +2932,6 @@
    "archived": false
   },
   {
-   "id": "ilangov-marmara-universitesi-rektorlugu-marmara-universitesi-rektorl-20261225",
-   "institution": "Marmara Üniversitesi Rektörlüğü",
-   "position": "Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "kadro": "Üniversite",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-11",
-   "endDate": "2026-12-25",
-   "endTime": null,
-   "method": "Kariyer Kapısı (e-Devlet)",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "reqs": {
-    "education": [
-     "Lisans",
-     "Önlisans",
-     "Lise"
-    ],
-    "dept": {
-     "any": true,
-     "note": "Metinde 'herhangi bir lisans programı' gibi bölüm şartı olmayan kadro var; hangi kadro olduğunu resmî metinden kontrol et."
-    },
-    "age": {
-     "max": 35
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "ilan.gov.tr ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "sources": [
-    {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani"
-    },
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KTYmB07SUYk1CYbgJFfVjnF3DtYdLq7ed9ElgSsi4IFLHjsbnm%2bzw3c6%2b5ppJ9CUTqNQ%2fHzpfm7Z0FY98zz%2ffm7vVsBR8VEwoSxIYDxdcBoXY02ISvYGUO5DkITc6HYM"
-    }
-   ],
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "id": "ilangov-akseki-belediye-baskanligi-akseki-belediye-baskanligi-memur-20261225",
-   "institution": "Akseki Belediye Başkanlığı",
-   "position": "Akseki Belediye Başkanlığı Memur Alım İlanı",
-   "kadro": "Belediye",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-25",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://www.ilan.gov.tr/ilan/2283081/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akseki-belediye-baskanligi-memur-alim-ilani",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "ilan.gov.tr ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "sources": [
-    {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.ilan.gov.tr/ilan/2283081/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akseki-belediye-baskanligi-memur-alim-ilani"
-    },
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    },
-    {
-     "name": "İŞKUR (resmî)",
-     "url": "https://www.iskur.gov.tr/medya/st5kxr5x/antalya-akseki-belediyesi-memur-al%C4%B1m-ilan%C4%B1-25122026.pdf"
-    }
-   ],
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
    "id": "aile-ve-sosyal-hizmetler-bakanligi-2828-sayili-kanun-kapsaminda-2026-aralik-donemi-kura-il",
    "institution": "Aile ve Sosyal Hizmetler Bakanlığı",
    "position": "2828 sayılı Kanun kapsamında 2026 Aralık dönemi kura ile yerleştirme (3.708 kadro ve pozisyon)",
@@ -3425,15 +3109,17 @@
    "startDate": null,
    "endDate": "2026-12-27",
    "endTime": null,
-   "method": "İlanda belirtilmemiş",
+   "method": "Kariyer Kapısı (e-Devlet)",
    "selection": "İlanda belirtilmemiş",
    "reqs": {
     "education": [
      "Lisans"
     ],
     "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
+     "list": [
+      "İlan metnindeki bölümler (bölümün geçmiyor)"
+     ],
+     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
     }
    },
    "history": [],
@@ -3441,8 +3127,7 @@
    "otherConditions": [],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kariyer Kapısı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
+   "verifiedFrom": "Kariyer Kapısı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13",
    "sources": [
     {
@@ -4289,47 +3974,6 @@
    "archived": false
   },
   {
-   "institution": "Bursa Teknik Üniversitesi",
-   "position": "2 sözleşmeli destek personeli alacak",
-   "kadro": "4/B sözleşmeli",
-   "code": "İlanda belirtilmemiş",
-   "count": 2,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-10",
-   "endDate": "2026-12-28",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Gz%2bd27OB1%2fBqm%2bxudyo4Jl2ooHPgd%2bbv3yjf6i9E1W5jSFNMYJy2ctKOpDWVQJJKLKq9smEAE7Gz3pI9YC8Z0%2f67gMgaalo89NRFz69fVsSKxuxId2AW%2fG99tVwNLPKo",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Gz%2bd27OB1%2fBqm%2bxudyo4Jl2ooHPgd%2bbv3yjf6i9E1W5jSFNMYJy2ctKOpDWVQJJKLKq9smEAE7Gz3pI9YC8Z0%2f67gMgaalo89NRFz69fVsSKxuxId2AW%2fG99tVwNLPKo"
-    }
-   ],
-   "id": "kamuilan-bursa-teknik-universitesi-2-sozlesmeli-destek-personeli-alac-20261228",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
    "id": "adalet-bakanligi-22-sozlesmeli-bilisim-personeli-alimi-20261215",
    "institution": "Adalet Bakanlığı",
    "position": "22 sözleşmeli bilişim personeli alımı",
@@ -4659,47 +4303,6 @@
      "url": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani"
     }
    ],
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "Mardin Artuklu Üniversitesi",
-   "position": "2 sözleşmeli personel alacak",
-   "kadro": "4/B sözleşmeli",
-   "code": "İlanda belirtilmemiş",
-   "count": 2,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-15",
-   "endDate": "2026-12-29",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=p1QOHGMkXOO9l4uUVfw0y0wPT7pPdBpS%2fYSnw%2fsqJqyMD3CMGL9fgOf7h40r2aKtD%2bG9BR73kTufeJfoOLlhebotB6qRmXSfI94VDwa24QLis%2fW8UynrZPa1k3yaHm1A",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=p1QOHGMkXOO9l4uUVfw0y0wPT7pPdBpS%2fYSnw%2fsqJqyMD3CMGL9fgOf7h40r2aKtD%2bG9BR73kTufeJfoOLlhebotB6qRmXSfI94VDwa24QLis%2fW8UynrZPa1k3yaHm1A"
-    }
-   ],
-   "id": "kamuilan-mardin-artuklu-universitesi-2-sozlesmeli-personel-alacak-20261229",
    "addedAt": "2026-12-17",
    "archived": false
   },
@@ -6005,15 +5608,23 @@
    "startDate": "2026-12-21",
    "endDate": "2026-12-31",
    "endTime": null,
-   "method": "İlanda belirtilmemiş",
+   "method": "Kariyer Kapısı (e-Devlet)",
    "selection": "İlanda belirtilmemiş",
    "reqs": {
     "education": [
      "Lisans"
     ],
     "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
+     "list": [
+      "İlan metnindeki bölümler (bölümün geçmiyor)"
+     ],
+     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
+    },
+    "kpss": {
+     "type": "P48/P4",
+     "min": 80,
+     "years": [],
+     "note": "Metinden okundu; kadroya göre farklı olabilir."
     }
    },
    "history": [],
@@ -6021,8 +5632,7 @@
    "otherConditions": [],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
+   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
    "url": "https://kamuilan.sbb.gov.tr/",
    "sources": [
     {
@@ -6046,15 +5656,17 @@
    "startDate": null,
    "endDate": "2026-12-31",
    "endTime": null,
-   "method": "İlanda belirtilmemiş",
+   "method": "Kariyer Kapısı (e-Devlet)",
    "selection": "İlanda belirtilmemiş",
    "reqs": {
     "education": [
      "Lisans"
     ],
     "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
+     "list": [
+      "İlan metnindeki bölümler (bölümün geçmiyor)"
+     ],
+     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
     }
    },
    "history": [],
@@ -6062,8 +5674,7 @@
    "otherConditions": [],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kariyer Kapısı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
+   "verifiedFrom": "Kariyer Kapısı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
    "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/sb-011226-tablo1.pdf",
    "sources": [
     {
@@ -6674,8 +6285,19 @@
      "Lisans"
     ],
     "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
+     "list": [
+      "İlan metnindeki bölümler (bölümün geçmiyor)"
+     ],
+     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
+    },
+    "kpss": {
+     "type": "P48",
+     "min": 48,
+     "years": [],
+     "note": "Metinden okundu; kadroya göre farklı olabilir."
+    },
+    "age": {
+     "max": 35
     }
    },
    "history": [],
@@ -6683,8 +6305,7 @@
    "otherConditions": [],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
+   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
    "url": "https://kamuilan.sbb.gov.tr/",
    "sources": [
     {
@@ -6821,144 +6442,6 @@
     }
    ],
    "id": "iskur-karaman-basyayla-belediyesi-karaman-basyayla-belediyesi-sozl-20270108",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "id": "ilangov-t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-kurumsal-i-20270108",
-   "institution": "T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğü Kurumsal İletişim Daire Başkanlığı",
-   "position": "Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": null,
-   "endDate": "2027-01-08",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://www.ilan.gov.tr/ilan/2318538/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    },
-    "kpss": {
-     "type": "P48",
-     "min": 48,
-     "years": [],
-     "note": "Metinden okundu; kadroya göre farklı olabilir."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "ilan.gov.tr ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "sources": [
-    {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.ilan.gov.tr/ilan/2318538/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu"
-    },
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZF19sLctaBToANKd9h5F33dA1%2b%2fgwxBymJtI4CVAXtlREsJND%2fOCsq46%2f1dX2LxteTp5cB%2fqPWMLlMJoyEV467n0P%2bWj1PwuAh23phb33ERjq3rs7QTKwSsdvlgdKhUW"
-    }
-   ],
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "Gerede Belediye Başkanlığı",
-   "position": "1 memur alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 1,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2027-01-06",
-   "endDate": "2027-01-08",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    },
-    {
-     "name": "İŞKUR (resmî)",
-     "url": "https://www.iskur.gov.tr/medya/4iki3qfl/bolu-gerede-belediyesi-zab%C4%B1ta-memuru-al%C4%B1m-ilan%C4%B1-08012027.pdf"
-    }
-   ],
-   "id": "kamuilan-gerede-belediye-baskanligi-1-memur-alacak-20270108",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "Başyayla Belediye Başkanlığı",
-   "position": "1 sözleşmeli personel alacak",
-   "kadro": "4/B sözleşmeli",
-   "code": "İlanda belirtilmemiş",
-   "count": 1,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2027-01-06",
-   "endDate": "2027-01-08",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    }
-   ],
-   "id": "kamuilan-basyayla-belediye-baskanligi-1-sozlesmeli-personel-alacak-20270108",
    "addedAt": "2026-12-17",
    "archived": false
   },
@@ -7270,51 +6753,6 @@
     }
    ],
    "id": "iskur-istanbul-zeytinburnu-belediyesi-istanbul-zeytinburnu-belediy-20270113",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "Zeytinburnu Belediye Başkanlığı",
-   "position": "30 zabıta memuru alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 30,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2027-01-11",
-   "endDate": "2027-01-13",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cO48V4cBuZhYC7TBcEAhA%2bagdQKpYbh6Bt28TcMuCuccULElWHHS9dzz4qEIgkvUJZMdKe2vcRDdnC5hiPcjk0X0l8RwVnXj8hcjiq5ijFdqgRFVhJm27fLbsM2K2ajC",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cO48V4cBuZhYC7TBcEAhA%2bagdQKpYbh6Bt28TcMuCuccULElWHHS9dzz4qEIgkvUJZMdKe2vcRDdnC5hiPcjk0X0l8RwVnXj8hcjiq5ijFdqgRFVhJm27fLbsM2K2ajC"
-    },
-    {
-     "name": "İŞKUR (resmî)",
-     "url": "https://www.iskur.gov.tr/medya/rypdmuls/istanbul-zeytinburnu-belediyesi-zab%C4%B1ta-memuru-al%C4%B1m-ilan%C4%B1-13012026.pdf"
-    }
-   ],
-   "id": "kamuilan-zeytinburnu-belediye-baskanligi-30-zabita-memuru-alacak-20270113",
    "addedAt": "2026-12-17",
    "archived": false
   },
@@ -7867,51 +7305,6 @@
    "archived": false
   },
   {
-   "id": "ilangov-bozkoy-belediye-bsk-nigde-ili-bozkoy-belediye-baskanligindan-20270126",
-   "institution": "Bozköy Belediye BŞK.",
-   "position": "Niğde İli Bozköy Belediye Başkanlığından Zabıta Memuru Alım İlanı",
-   "kadro": "Belediye",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": null,
-   "endDate": "2027-01-26",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://www.ilan.gov.tr/ilan/2320946/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nigde%C2%A0ili%C2%A0bozkoy%C2%A0belediye%C2%A0baskanligindan-zabita-memuru-alim-ilani",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    },
-    "age": {
-     "max": 30
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "ilan.gov.tr ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "sources": [
-    {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.ilan.gov.tr/ilan/2320946/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nigde%C2%A0ili%C2%A0bozkoy%C2%A0belediye%C2%A0baskanligindan-zabita-memuru-alim-ilani"
-    }
-   ],
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
    "id": "adiyaman-belediye-baskanligi-3-mimar-alimi-20270125",
    "institution": "Adıyaman Belediye Başkanlığı",
    "position": "3 mimar alımı",
@@ -8137,88 +7530,6 @@
    "archived": false
   },
   {
-   "institution": "Safranbolu Belediye Başkanlığı",
-   "position": "1 sözleşmeli personel alacak",
-   "kadro": "4/B sözleşmeli",
-   "code": "İlanda belirtilmemiş",
-   "count": 1,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2027-01-25",
-   "endDate": "2027-01-27",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mRIP2sJ9FSH6rF7zQqajHtrTaxEfMwLq4AcCk4t1oDjL81sydyV4GqK6TZ8tGeRUay%2bbHNgDNunWxJxupGQ2jeYwmOaoz5oLbe7tloOMxOVST7OUVg%2bdscFFhFdCWHl7",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mRIP2sJ9FSH6rF7zQqajHtrTaxEfMwLq4AcCk4t1oDjL81sydyV4GqK6TZ8tGeRUay%2bbHNgDNunWxJxupGQ2jeYwmOaoz5oLbe7tloOMxOVST7OUVg%2bdscFFhFdCWHl7"
-    }
-   ],
-   "id": "kamuilan-safranbolu-belediye-baskanligi-1-sozlesmeli-personel-alacak-20270127",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "Konya Büyükşehir Belediye Başkanlığı",
-   "position": "100 itfaiye eri alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 100,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2027-01-25",
-   "endDate": "2027-01-29",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rdr4B98KbUnhaG6gjPVfzvI6sAsG4oE797jmup3K6QJJOZHR9Nt04e2bfAUM8B2JOqaH5zhOODVU7XuvdpeAHHadQf62My1KqWytNEqgWX5fiJnfeQCWyM1NgxPSem0i",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rdr4B98KbUnhaG6gjPVfzvI6sAsG4oE797jmup3K6QJJOZHR9Nt04e2bfAUM8B2JOqaH5zhOODVU7XuvdpeAHHadQf62My1KqWytNEqgWX5fiJnfeQCWyM1NgxPSem0i"
-    }
-   ],
-   "id": "kamuilan-konya-buyuksehir-belediye-baskanligi-100-itfaiye-eri-alacak-20270129",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
    "id": "konya-buyuksehir-belediye-baskanligi-146-memur-alimi-20270209",
    "institution": "Konya Büyükşehir Belediye Başkanlığı",
    "position": "146 memur alımı",
@@ -8312,47 +7623,6 @@
      "url": "https://kamuilan.sbb.gov.tr/"
     }
    ],
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "Mersin Büyükşehir Belediye Başkanlığı",
-   "position": "40 itfaiye eri alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 40,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2027-02-15",
-   "endDate": "2027-02-19",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=kToLMJf5EcHbHM2kakNiNNt%2b%2b0%2bFsdd5AvYbzCvtSTR%2bYIkBKI%2f6arBl096WORUMssWtfUU%2bIio4i4YHV5DrwKCvSmZUppSfDxpvCiy2TX9Lx8pxaEX%2f5COEVGgefKoP",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=kToLMJf5EcHbHM2kakNiNNt%2b%2b0%2bFsdd5AvYbzCvtSTR%2bYIkBKI%2f6arBl096WORUMssWtfUU%2bIio4i4YHV5DrwKCvSmZUppSfDxpvCiy2TX9Lx8pxaEX%2f5COEVGgefKoP"
-    }
-   ],
-   "id": "kamuilan-mersin-buyuksehir-belediye-baskanligi-40-itfaiye-eri-alacak-20270219",
    "addedAt": "2026-12-17",
    "archived": false
   },
@@ -8539,15 +7809,17 @@
    "startDate": null,
    "endDate": "2027-05-14",
    "endTime": null,
-   "method": "İlanda belirtilmemiş",
+   "method": "Kariyer Kapısı (e-Devlet)",
    "selection": "İlanda belirtilmemiş",
    "reqs": {
     "education": [
      "Lisans"
     ],
     "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
+     "list": [
+      "İlan metnindeki bölümler (bölümün geçmiyor)"
+     ],
+     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
     }
    },
    "history": [],
@@ -8555,8 +7827,7 @@
    "otherConditions": [],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kariyer Kapısı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
+   "verifiedFrom": "Kariyer Kapısı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
    "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/spk-271126.pdf",
    "sources": [
     {
@@ -9169,7 +8440,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 73,
-   "lastScanLabel": "17.12 18:51",
+   "lastScanLabel": "17.12 19:14",
    "note": "65 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
@@ -9179,7 +8450,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 15,
-   "lastScanLabel": "17.12 18:51",
+   "lastScanLabel": "17.12 19:14",
    "note": "8 yeni ilan eklendi, 5 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -9189,7 +8460,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "17.12 18:51",
+   "lastScanLabel": "17.12 19:14",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -9199,7 +8470,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 12,
-   "lastScanLabel": "17.12 18:51",
+   "lastScanLabel": "17.12 19:14",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -9208,8 +8479,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 7,
-   "lastScanLabel": "17.12 18:51",
+   "found": 6,
+   "lastScanLabel": "17.12 19:14",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9219,7 +8490,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "17.12 18:51",
+   "lastScanLabel": "17.12 19:14",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9230,7 +8501,7 @@
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 190,
    "lastScanLabel": "17.12 18:18",
-   "note": "16 ilan eklendi, 94 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 7 ilanın yalnızca başlığı ve tarihi okunabildi."
+   "note": "16 ilan eklendi, 94 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 2 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
    "id": "tr-kariyerkapisi",
@@ -9240,7 +8511,7 @@
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 49,
    "lastScanLabel": "17.12 18:18",
-   "note": "10 ilan eklendi, 33 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 6 ilanın yalnızca başlığı ve tarihi okunabildi."
+   "note": "10 ilan eklendi, 33 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   },
   {
    "id": "tr-iskur",
@@ -9274,10 +8545,10 @@
   }
  ],
  "scan": {
-  "lastRun": "2026-12-17T18:51:46+03:00",
-  "lastRunLabel": "17.12.2026 18:51",
+  "lastRun": "2026-12-17T19:14:30+03:00",
+  "lastRunLabel": "17.12.2026 19:14",
   "nextRunLabel": "18.12 08:30 civarı",
-  "summary": "135 ilan takipte · tam uygun 1 · kısmen 39\n\n📰 Haberlerde: bölüm şartı olmayan ya da bölümünü anan ilanlar\n• KPSS 2026/2 İle Kamuya 3778 Memur Alınacak! Lise, Ön Lisans ve Lisans (işinolsa)\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 7 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\nMarmara Üniversitesi Rektörlüğü – Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı\n✅ Tam uygun · 8 gün kaldı · KPSS şartı yok · bölüm şartı yok\n\n\n🗂 Resmî portallarda 36 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü – 47 engelli - 20 eski hükümlü/tmy alımı · 1 gün · aç\n• Konya Karatay Belediyesi – Konya Karatay Belediyesi Zabıta Memuru Alım İlanı · 1 gün · aç\n• Tokat Tanoba Belediyesi – Tokat Tanoba Belediyesi Memur Alım İlanı · 1 gün · aç\n• T.c.devlet Demiryolları İşletmesi Genel Müdürlüğü – 47 engelli ve 20 eski hükümlü/tmy işçi alacak · 1 gün · aç\n• Tanoba Belediye Başkanlığı – 1 memur alacak · 1 gün · aç\n• Karatay Belediye Başkanlığı – 9 memur alacak · 1 gün · aç\n• Muğla Ula Belediyesi – Muğla Ula Belediyesi Zabıta Memuru Alım İlanı · 6 gün · aç\n• Ula Belediye Başkanlığı – 4 zabıta memuru alacak · 6 gün · aç\n• Ege Üniversitesi – 273 sözleşmeli personel alacak · 7 gün · aç\n• Pamukkale Üniversitesi – 24 sözleşmeli personel alacak · 7 gün · aç\n… ve 26 ilan daha uygulamada.\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · 1 gün kaldı · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 3 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n95 yeni ilan şartlarına uymadığı için elendi.",
+  "summary": "118 ilan takipte · tam uygun 0 · kısmen 17\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 7 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n🗂 Resmî portallarda 14 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Konya Karatay Belediyesi – Konya Karatay Belediyesi Zabıta Memuru Alım İlanı · 1 gün · aç\n• Tokat Tanoba Belediyesi – Tokat Tanoba Belediyesi Memur Alım İlanı · 1 gün · aç\n• Muğla Ula Belediyesi – Muğla Ula Belediyesi Zabıta Memuru Alım İlanı · 6 gün · aç\n• Marmara Üniversitesi – 3 sözleşmeli personel alacak · 8 gün · aç\n• Türkiye Su Enstitüsü Başkanlığı – Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı · 8 gün · aç\n• Cumhurbaşkanlığı Siber Güvenlik Başkanlığı – Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı · 8 gün · aç\n• Doğa ve Milli Parklar Genel Müdürlüğü – Doğa ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı · 10 gün · aç\n• Orman Genel Müdürlüğü – 76 sözleşmeli personel alacak · 11 gün · aç\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 14 gün · aç\n• Bolu Gerede Belediyesi – Bolu Gerede Belediyesi Zabıta Memuru Alım İlanı · 22 gün · aç\n… ve 4 ilan daha uygulamada.\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · 1 gün kaldı · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 3 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n101 yeni ilan şartlarına uymadığı için elendi.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Deneme çalıştırması"
  }
