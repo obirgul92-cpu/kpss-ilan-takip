@@ -27,7 +27,7 @@ ANY_PATTERNS = ["herhangi bir lisans", "lisans programlarinin herhangi", "herhan
 def list_links(page_html: str) -> list[str]:
     """Liste sayfasındaki açık/yakında açılacak ilan bağlantıları (kapananlar hariç)."""
     h = page_html
-    cut = re.search(r"Başvurusu kapanan ilanlar|Başvurusu kapanan|Kapanan ilanlar", h)
+    cut = re.search(r"<h[1-6][^>]*>\s*Başvurusu kapanan", h) or re.search(r'id="kapanan-ilanlar"', h)
     if cut:
         h = h[:cut.start()]
     out = []
