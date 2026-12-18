@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T14:30:08+03:00",
+ "generatedAt": "2026-12-18T18:57:48+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -373,48 +373,6 @@
    "archived": false
   },
   {
-   "id": "memurlar-87225",
-   "institution": "TCDD",
-   "position": "TCDD 67 Engelli ve Eski Hükümlü İşçi Alacak",
-   "kadro": "4/D sürekli işçi",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": null,
-   "endDate": "2026-12-18",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://ilan.memurlar.net/ilan/87225/tcdd-67-engelli-ve-eski-hukumlu-isci-alacak.html",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "memurlar.net (Resmî Gazete / Kamu İlan metni) ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "sources": [
-    {
-     "name": "memurlar.net (Resmî Gazete / Kamu İlan metni)",
-     "url": "https://ilan.memurlar.net/ilan/87225/tcdd-67-engelli-ve-eski-hukumlu-isci-alacak.html"
-    }
-   ],
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
    "id": "kamuilan-emniyet-genel-mudurlugu-1-sozlesmeli-pilot-alacak-20261218",
    "institution": "Emniyet Genel Müdürlüğü",
    "position": "1 sözleşmeli pilot alacak",
@@ -583,6 +541,48 @@
     }
    ],
    "id": "iskur-tokat-tanoba-belediyesi-tokat-tanoba-belediyesi-memur-alim-i-20261218",
+   "addedAt": "2026-12-17",
+   "archived": false
+  },
+  {
+   "id": "memurlar-87225",
+   "institution": "TCDD",
+   "position": "TCDD 67 Engelli ve Eski Hükümlü İşçi Alacak",
+   "kadro": "4/D sürekli işçi",
+   "code": "İlanda belirtilmemiş",
+   "count": null,
+   "cities": [
+    "İlanda belirtilmemiş"
+   ],
+   "startDate": null,
+   "endDate": "2026-12-18",
+   "endTime": null,
+   "method": "İlanda belirtilmemiş",
+   "selection": "İlanda belirtilmemiş",
+   "url": "https://ilan.memurlar.net/ilan/87225/tcdd-67-engelli-ve-eski-hukumlu-isci-alacak.html",
+   "reqs": {
+    "education": [
+     "Lisans"
+    ],
+    "dept": {
+     "list": [
+      "İlan metnindeki bölümler (bölümün geçmiyor)"
+     ],
+     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
+    }
+   },
+   "history": [],
+   "historyNote": "",
+   "otherConditions": [],
+   "documents": [],
+   "dates": [],
+   "verifiedFrom": "memurlar.net (Resmî Gazete / Kamu İlan metni) ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
+   "sources": [
+    {
+     "name": "memurlar.net (Resmî Gazete / Kamu İlan metni)",
+     "url": "https://ilan.memurlar.net/ilan/87225/tcdd-67-engelli-ve-eski-hukumlu-isci-alacak.html"
+    }
+   ],
    "addedAt": "2026-12-17",
    "archived": false
   },
@@ -6020,6 +6020,10 @@
      "url": "https://kamuilan.sbb.gov.tr/"
     },
     {
+     "name": "memurlar.net (ilan metni)",
+     "url": "https://ilan.memurlar.net/ilan/87193/tcdd-isletmesi-genel-mudurlugu-3-mufettis-yardimcisi-alacak.html"
+    },
+    {
      "name": "ilan.gov.tr (resmî)",
      "url": "https://www.ilan.gov.tr/ilan/2317794/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-mufettis-yardimcisi-alim-ilani"
     },
@@ -9093,7 +9097,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 76,
-   "lastScanLabel": "18.12 14:30",
+   "lastScanLabel": "18.12 18:57",
    "note": "68 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
@@ -9103,8 +9107,8 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 15,
-   "lastScanLabel": "18.12 14:30",
-   "note": "8 yeni ilan eklendi, 5 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
+   "lastScanLabel": "18.12 18:57",
+   "note": "7 yeni ilan eklendi, 6 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
    "id": "osym",
@@ -9113,7 +9117,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "18.12 14:30",
+   "lastScanLabel": "18.12 18:57",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -9123,7 +9127,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 16,
-   "lastScanLabel": "18.12 14:30",
+   "lastScanLabel": "18.12 18:57",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -9132,8 +9136,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 6,
-   "lastScanLabel": "18.12 14:30",
+   "found": 5,
+   "lastScanLabel": "18.12 18:57",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9143,7 +9147,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "18.12 14:30",
+   "lastScanLabel": "18.12 18:57",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9198,8 +9202,8 @@
   }
  ],
  "scan": {
-  "lastRun": "2026-12-18T14:30:08+03:00",
-  "lastRunLabel": "18.12.2026 14:30",
+  "lastRun": "2026-12-18T18:57:48+03:00",
+  "lastRunLabel": "18.12.2026 18:57",
   "nextRunLabel": "19.12 08:30 civarı",
   "summary": "123 ilan takipte · tam uygun 0 · kısmen 17\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · bugün son gün · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 2 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n5 yeni ilan şartlarına uymadığı için elendi.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",

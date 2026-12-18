@@ -1,5 +1,5 @@
 {
- "time": "2026-12-18T14:30:08+03:00",
+ "time": "2026-12-18T18:57:48+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
@@ -9,8 +9,8 @@
  "parse_failed": 8,
  "memurlar": {
   "listed": 15,
-  "new": 8,
-  "duplicate": 5
+  "new": 7,
+  "duplicate": 6
  },
  "tr": {
   "age_days": 0,
