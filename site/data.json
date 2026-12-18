@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:26:46+03:00",
+ "generatedAt": "2026-12-18T14:30:08+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -8893,6 +8893,42 @@
    }
   },
   {
+   "key": "işinolsa-hazine ve maliye bakanligi 2027 yili mufettis yardimcisi alacak",
+   "title": "Hazine ve Maliye Bakanlığı 2027 Yılı Müfettiş Yardımcısı Alacak!",
+   "url": "https://www.isinolsa.com/hazine-ve-maliye-bakanligi-2027-yili-mufettis-yardimcisi-alacak/",
+   "source": "işinolsa",
+   "date": "2026-12-17",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-doga koruma ve milli parklar kpss sartsiz 8 personel alacak basvurular basladi",
+   "title": "Doğa Koruma ve Milli Parklar KPSS Şartsız 8 Personel Alacak! Başvurular Başladı",
+   "url": "https://www.isinolsa.com/doga-koruma-ve-milli-parklar-kpss-sartsiz-8-personel-alacak-basvurular-basladi/",
+   "source": "işinolsa",
+   "date": "2026-12-17",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-aile bakanligi 7 bin personel aliminda iki etap ilk 4 bin kisilik ilan ne zaman gelecek",
+   "title": "Aile Bakanlığı 7 Bin Personel Alımında İki Etap! İlk 4 Bin Kişilik İlan Ne Zaman Gelecek?",
+   "url": "https://www.isinolsa.com/aile-bakanligi-7-bin-personel-aliminda-iki-etap-ilk-4-bin-kisilik-ilan-ne-zaman-gelecek/",
+   "source": "işinolsa",
+   "date": "2026-12-17",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
    "key": "işinolsa-saglik bakanligi kpss sartsiz personel alacak 3 katina kadar ucret odenecek",
    "title": "Sağlık Bakanlığı KPSS Şartsız Personel Alacak! 3 Katına Kadar Ücret Ödenecek",
    "url": "https://www.isinolsa.com/saglik-bakanligi-kpss-sartsiz-personel-alacak-3-katina-kadar-ucret-odenecek/",
@@ -9057,7 +9093,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 76,
-   "lastScanLabel": "18.12 12:26",
+   "lastScanLabel": "18.12 14:30",
    "note": "68 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
@@ -9067,7 +9103,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 15,
-   "lastScanLabel": "18.12 12:26",
+   "lastScanLabel": "18.12 14:30",
    "note": "8 yeni ilan eklendi, 5 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -9077,7 +9113,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "18.12 12:26",
+   "lastScanLabel": "18.12 14:30",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -9087,7 +9123,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 16,
-   "lastScanLabel": "18.12 12:26",
+   "lastScanLabel": "18.12 14:30",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -9096,8 +9132,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 5,
-   "lastScanLabel": "18.12 12:26",
+   "found": 6,
+   "lastScanLabel": "18.12 14:30",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9107,7 +9143,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "18.12 12:26",
+   "lastScanLabel": "18.12 14:30",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9162,11 +9198,11 @@
   }
  ],
  "scan": {
-  "lastRun": "2026-12-18T12:26:46+03:00",
-  "lastRunLabel": "18.12.2026 12:26",
+  "lastRun": "2026-12-18T14:30:08+03:00",
+  "lastRunLabel": "18.12.2026 14:30",
   "nextRunLabel": "19.12 08:30 civarı",
-  "summary": "123 ilan takipte · tam uygun 0 · kısmen 17\n\n📰 Haberlerde: bölüm şartı olmayan ya da bölümünü anan ilanlar\n• Kadıköy Belediyesi 31 Zabıta Memuru Alacak! Lise, Ön Lisans ve Lisans (işinolsa)\n\n🗂 Resmî portallarda 14 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Konya Karatay Belediyesi – Konya Karatay Belediyesi Zabıta Memuru Alım İlanı · 0 gün · aç\n• Tokat Tanoba Belediyesi – Tokat Tanoba Belediyesi Memur Alım İlanı · 0 gün · aç\n• Yunak Belediye Başkanlığı – 1 SüREKLİ İŞÇİ ALACAK · 4 gün · aç\n• Muğla Ula Belediyesi – Muğla Ula Belediyesi Zabıta Memuru Alım İlanı · 5 gün · aç\n• Türkiye Su Enstitüsü Başkanlığı – Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı · 7 gün · aç\n• Cumhurbaşkanlığı Siber Güvenlik Başkanlığı – Cumhurbaşkanlığı Siber Güvenlik Başkanlığı Sözleşmeli Personel Alım İlanı · 7 gün · aç\n• Doğa ve Milli Parklar Genel Müdürlüğü – Doğa ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı · 9 gün · aç\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 13 gün · aç\n• Bolu Gerede Belediyesi – Bolu Gerede Belediyesi Zabıta Memuru Alım İlanı · 21 gün · aç\n• Karaman Başyayla Belediyesi – Karaman Başyayla Belediyesi Sözleşmeli Personel Alım İlanı · 21 gün · aç\n… ve 4 ilan daha uygulamada.\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · bugün son gün · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 2 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n5 yeni ilan şartlarına uymadığı için elendi.",
+  "summary": "123 ilan takipte · tam uygun 0 · kısmen 17\n\n🔴 Son günü yaklaşanlar\nHakimler ve Savcılar Kurulu – 8 memur alımı (1 istatistikçi, 7 veri hazırlama ve kontrol işletmeni)\n🟡 Kısmen uygun · bugün son gün · P3/P93/P94 ≥ 70\n? bölüm belirsiz\n\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 2 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n5 yeni ilan şartlarına uymadığı için elendi.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Telegram özeti gönderildi."
+  "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
 }
