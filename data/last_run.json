@@ -1,46 +1,46 @@
 {
- "time": "2026-12-17T19:33:27+03:00",
+ "time": "2026-12-18T12:03:35+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
- "list_bytes": 135710,
- "listed": 73,
- "parsed": 64,
- "parse_failed": 9,
+ "list_bytes": 137617,
+ "listed": 76,
+ "parsed": 68,
+ "parse_failed": 8,
  "memurlar": {
   "listed": 15,
   "new": 8,
   "duplicate": 5
  },
  "tr": {
-  "age_days": 0,
+  "age_days": 1,
   "stats": {
    "kamuilan": {
     "items": 190,
-    "new": 17,
-    "duplicate": 92,
-    "skipped": 81,
+    "new": 16,
+    "duplicate": 91,
+    "skipped": 83,
     "thin": 2
    },
    "iskur": {
     "items": 42,
     "new": 12,
-    "duplicate": 30,
-    "skipped": 0,
+    "duplicate": 29,
+    "skipped": 1,
     "thin": 12
    },
    "ilangov": {
     "items": 74,
     "new": 10,
-    "duplicate": 30,
-    "skipped": 34,
+    "duplicate": 29,
+    "skipped": 35,
     "thin": 0
    },
    "kariyerkapisi": {
     "items": 49,
     "new": 10,
-    "duplicate": 33,
-    "skipped": 6,
+    "duplicate": 32,
+    "skipped": 7,
     "thin": 0
    },
    "yerel": {
@@ -53,17 +53,15 @@
   },
   "remote": "2026-12-17T18:54:06"
  },
- "jobs": 120,
- "active": 119,
+ "jobs": 122,
+ "active": 121,
  "full": 0,
- "part": 17,
- "new_good": 2,
+ "part": 16,
+ "new_good": 0,
  "soon": 2,
  "applied": 0,
  "tracked": 0,
  "sent": false,
- "errors": [
-  "detay https://kpss.digital/kadro-bulucu/ilan/turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-20-alan-uzmani-alimi-20261214/: TimeoutError: The read operation timed out"
- ],
+ "errors": [],
  "ok": true
 }
