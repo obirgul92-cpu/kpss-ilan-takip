@@ -2,7 +2,13 @@ name: KPSS ilan taraması
 
 on:
   schedule:
-    - cron: "30 5 * * *"     # her gün 08:30 (Türkiye); GitHub birkaç dakika geciktirebilir
+    # 08:30 (Türkiye) ve yedek saatler: GitHub'ın zamanlayıcısı bazen saatlerce gecikiyor ya da atlıyor.
+    # Günde en fazla bir Telegram raporu gider (data/report_sent.json); sonraki denemeler yalnızca siteyi günceller.
+    - cron: "30 5 * * *"
+    - cron: "17 7 * * *"
+    - cron: "47 9 * * *"
+    - cron: "23 12 * * *"
+    - cron: "53 15 * * *"
   workflow_dispatch:          # Actions sekmesinden "Run workflow" ile elle çalıştırma
   push:
     branches: [main]
@@ -38,10 +44,14 @@ jobs:
           GIST_ID: ${{ secrets.GIST_ID }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then
-            python -m scraper.main --dry-run   # kod değişikliğinde Telegram'a yazmadan siteyi günceller
+          EVENT="${{ github.event_name }}"
+          MSG="$(git log -1 --format=%s)"
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            python -m scraper.main                 # elle: her zaman gönderir
+          elif [ "$EVENT" = "schedule" ] || { [ "$EVENT" = "push" ] && [[ "$MSG" == "TR kaynakları"* ]]; }; then
+            python -m scraper.main --auto          # zamanlanmış ya da bilgisayar taraması bitti: bugün gönderilmediyse gönderir
           else
-            python -m scraper.main
+            python -m scraper.main --dry-run       # kod değişikliği: Telegram'a yazmadan siteyi günceller
           fi
 
       - name: Veriyi kaydet
@@ -53,7 +63,7 @@ jobs:
           git config user.name "kpss-takip-bot"
           git config user.email "kpss-takip-bot@users.noreply.github.com"
           OUT=$(mktemp -d)
-          for f in site/data.json data/last_run.json data/first_seen.json data/notified.json data/osym_seen.json; do
+          for f in site/data.json data/last_run.json data/first_seen.json data/notified.json data/osym_seen.json data/report_sent.json; do
             [ -f "$f" ] && mkdir -p "$OUT/$(dirname $f)" && cp "$f" "$OUT/$f"
           done
           for i in 1 2 3; do
@@ -62,6 +72,7 @@ jobs:
             cp -r "$OUT"/. .
             python -c "import json;json.load(open('site/data.json'))"
             git add site/data.json data/last_run.json data/first_seen.json data/notified.json data/osym_seen.json
+            [ -f data/report_sent.json ] && git add data/report_sent.json
             git diff --cached --quiet && break
             git commit -qm "Tarama $(TZ=Europe/Istanbul date +'%F %H:%M')"
             git push -q && break

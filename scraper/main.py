@@ -79,7 +79,7 @@ def inst_key(j: dict) -> str:
     return " ".join(words[:2]) + "|" + (j.get("endDate") or "")
 
 
-def run(dry: bool) -> dict:
+def run(dry: bool, auto: bool = False) -> dict:
     now = dt.datetime.now(TZ)
     today = now.date()
     status = {"time": now.isoformat(timespec="seconds"), "token_set": bool(os.environ.get("TELEGRAM_BOT_TOKEN"))}
@@ -380,19 +380,22 @@ def run(dry: bool) -> dict:
     }
 
     sent = False
-    if dry:
-        print(text)
+    sent_info = jload(DATA / "report_sent.json", {})
+    already = auto and sent_info.get("date") == today.isoformat()
+    if dry or already:
+        print(text if dry else "Bugünün raporu zaten gönderildi; yalnızca uygulama güncellendi.")
     elif os.environ.get("TELEGRAM_BOT_TOKEN"):
         try:
             telegram.send(text)
             sent = True
+            jsave(DATA / "report_sent.json", {"date": today.isoformat(), "at": dt.datetime.now(TZ).isoformat(timespec="seconds")})
             for j in new_good + new_thin:
                 notified.setdefault(j["id"], []).append("new")
         except Exception as e:
             errors.append(f"Telegram: {e}")
     else:
         errors.append("TELEGRAM_BOT_TOKEN tanımlı değil")
-    out["scan"]["notify"] = "Telegram özeti gönderildi." if sent else ("Deneme çalıştırması" if dry else "Telegram'a gönderilemedi: " + "; ".join(e for e in errors if "Telegram" in e or "TOKEN" in e))
+    out["scan"]["notify"] = "Telegram özeti gönderildi." if sent else ("Deneme çalıştırması" if dry else "Bugünün Telegram özeti daha önce gönderildi." if already else "Telegram'a gönderilemedi: " + "; ".join(e for e in errors if "Telegram" in e or "TOKEN" in e))
 
     jsave(SITE / "data.json", out)
     jsave(DATA / "first_seen.json", {k: v for k, v in first_seen.items() if k in jobs})
@@ -405,9 +408,10 @@ def run(dry: bool) -> dict:
 
 def main() -> None:
     dry = "--dry-run" in sys.argv
+    auto = "--auto" in sys.argv   # zamanlanmış / bilgisayardan gelen çalıştırma: günde en fazla bir rapor
     status = {}
     try:
-        status = run(dry)
+        status = run(dry, auto)
         status["ok"] = True
     except Exception as e:
         status = {"ok": False, "error": f"{type(e).__name__}: {e}", "trace": traceback.format_exc()[-1500:]}
