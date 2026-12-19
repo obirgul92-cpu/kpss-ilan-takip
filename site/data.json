@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T18:13:07+03:00",
+ "generatedAt": "2026-12-19T20:12:45+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -9236,7 +9236,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 73,
-   "lastScanLabel": "19.12 18:13",
+   "lastScanLabel": "19.12 20:12",
    "note": "65 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
@@ -9246,7 +9246,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 15,
-   "lastScanLabel": "19.12 18:13",
+   "lastScanLabel": "19.12 20:12",
    "note": "7 yeni ilan eklendi, 6 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -9256,7 +9256,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "19.12 18:13",
+   "lastScanLabel": "19.12 20:12",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -9266,7 +9266,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 13,
-   "lastScanLabel": "19.12 18:13",
+   "lastScanLabel": "19.12 20:12",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -9276,7 +9276,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 4,
-   "lastScanLabel": "19.12 18:13",
+   "lastScanLabel": "19.12 20:12",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9286,7 +9286,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "19.12 18:13",
+   "lastScanLabel": "19.12 20:12",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9341,8 +9341,8 @@
   }
  ],
  "scan": {
-  "lastRun": "2026-12-19T18:13:07+03:00",
-  "lastRunLabel": "19.12.2026 18:13",
+  "lastRun": "2026-12-19T20:12:45+03:00",
+  "lastRunLabel": "19.12.2026 20:12",
   "nextRunLabel": "20.12 08:30 civarı",
   "summary": "116 ilan takipte · tam uygun 0 · kısmen 15\n\n🔴 Son günü yaklaşanlar\nTarım ve Orman Bakanlığı – 128 sözleşmeli personel alımı\n🟡 Kısmen uygun · 1 gün kaldı · P94/P93/P3\n? bölüm okunamadı\n\n\n5 yeni ilan şartlarına uymadığı için elendi.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
