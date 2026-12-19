@@ -1,5 +1,5 @@
 {
- "time": "2026-12-19T13:44:42+03:00",
+ "time": "2026-12-19T13:55:17+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
@@ -61,7 +61,7 @@
  "soon": 1,
  "applied": 0,
  "tracked": 0,
- "sent": true,
+ "sent": false,
  "errors": [],
  "ok": true
 }
