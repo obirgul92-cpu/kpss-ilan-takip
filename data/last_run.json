@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T13:59:02+03:00",
+ "time": "2026-12-20T14:01:20+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
@@ -13,14 +13,14 @@
   "duplicate": 0
  },
  "tr": {
-  "age_days": 1,
+  "age_days": 0,
   "stats": {
    "kamuilan": {
-    "items": 164,
-    "new": 16,
-    "duplicate": 88,
-    "skipped": 60,
-    "thin": 2
+    "items": 167,
+    "new": 17,
+    "duplicate": 89,
+    "skipped": 61,
+    "thin": 3
    },
    "iskur": {
     "items": 38,
@@ -30,10 +30,10 @@
     "thin": 11
    },
    "ilangov": {
-    "items": 32,
-    "new": 6,
-    "duplicate": 11,
-    "skipped": 15,
+    "items": 68,
+    "new": 10,
+    "duplicate": 27,
+    "skipped": 31,
     "thin": 0
    },
    "kariyerkapisi": {
@@ -51,12 +51,12 @@
     "thin": 0
    }
   },
-  "remote": "2026-12-19T13:33:00"
+  "remote": "2026-12-20T13:39:02"
  },
- "jobs": 118,
- "active": 112,
+ "jobs": 123,
+ "active": 117,
  "full": 0,
- "part": 14,
+ "part": 15,
  "new_good": 0,
  "soon": 1,
  "applied": 0,
