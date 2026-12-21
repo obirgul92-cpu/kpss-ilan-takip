@@ -1,8 +1,8 @@
 {
- "time": "2026-12-22T00:11:33+03:00",
+ "time": "2026-12-22T00:56:21+03:00",
  "token_set": true,
- "profile_source": "gist",
- "gist_state_items": 1,
+ "profile_source": "secret",
+ "gist_state_items": 0,
  "list_bytes": 128777,
  "listed": 68,
  "parsed": 60,
@@ -13,34 +13,34 @@
   "duplicate": 0
  },
  "tr": {
-  "age_days": 1,
+  "age_days": 0,
   "stats": {
    "kamuilan": {
-    "items": 184,
-    "new": 22,
-    "duplicate": 84,
-    "skipped": 78,
+    "items": 173,
+    "new": 23,
+    "duplicate": 85,
+    "skipped": 65,
     "thin": 4
    },
    "iskur": {
-    "items": 38,
-    "new": 10,
-    "duplicate": 26,
-    "skipped": 2,
-    "thin": 10
+    "items": 0,
+    "new": 0,
+    "duplicate": 0,
+    "skipped": 0,
+    "thin": 0
    },
    "ilangov": {
-    "items": 80,
+    "items": 70,
     "new": 12,
     "duplicate": 29,
-    "skipped": 39,
+    "skipped": 29,
     "thin": 0
    },
    "kariyerkapisi": {
-    "items": 47,
+    "items": 45,
     "new": 9,
     "duplicate": 29,
-    "skipped": 9,
+    "skipped": 7,
     "thin": 0
    },
    "yerel": {
@@ -51,18 +51,19 @@
     "thin": 0
    }
   },
-  "remote": "2026-12-21T15:45:05"
+  "remote": "2026-12-22T00:37:43"
  },
- "jobs": 129,
- "active": 118,
+ "jobs": 120,
+ "active": 110,
  "full": 0,
- "part": 14,
+ "part": 5,
  "new_good": 0,
  "soon": 1,
  "applied": 0,
  "tracked": 0,
- "sent": true,
+ "sent": false,
  "errors": [
+  "Eşitleme kaydı (Gist) okunamadı: HTTP Error 403: rate limit exceeded",
   "memurlar.net liste: HTTP Error 403: Forbidden",
   "ÖSYM: <urlopen error timed out>"
  ],
