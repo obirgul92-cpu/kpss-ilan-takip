@@ -1,5 +1,5 @@
 {
- "time": "2026-12-21T16:09:05+03:00",
+ "time": "2026-12-21T16:23:14+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
@@ -61,10 +61,9 @@
  "soon": 1,
  "applied": 0,
  "tracked": 0,
- "sent": true,
+ "sent": false,
  "errors": [
-  "memurlar.net liste: HTTP Error 403: Forbidden",
-  "ÖSYM: <urlopen error [Errno 104] Connection reset by peer>"
+  "memurlar.net liste: HTTP Error 403: Forbidden"
  ],
  "ok": true
 }
