@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T15:52:36+03:00",
+ "generatedAt": "2026-12-22T17:59:25+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -8703,6 +8703,90 @@
    }
   },
   {
+   "key": "işinolsa-saglik bakanligi isci alimina basvuru yapamayacaklar belli oldu",
+   "title": "Sağlık Bakanlığı İşçi Alımına Başvuru Yapamayacaklar Belli Oldu!",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-isci-alimina-basvuru-yapamayacaklar-belli-oldu/",
+   "source": "işinolsa",
+   "date": "2026-12-22",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "key": "işinolsa-et ve sut kurumu 10 ilde 30 personeli alimi sartlari",
+   "title": "Et ve Süt Kurumu 10 İlde 30 Personeli Alımı Şartları",
+   "url": "https://www.isinolsa.com/et-ve-sut-kurumu-10-ilde-30-personeli-alimi-sartlari/",
+   "source": "işinolsa",
+   "date": "2026-12-22",
+   "flags": {
+    "any": true,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-jandarma 9 memur ve teknisyen alimi gerceklestirilecek",
+   "title": "Jandarma 9 Memur ve Teknisyen Alımı Gerçekleştirilecek",
+   "url": "https://www.isinolsa.com/jandarma-9-memur-ve-teknisyen-alimi-gerceklestirilecek/",
+   "source": "işinolsa",
+   "date": "2026-12-22",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-afad lise mezunu 9 memur alimi yapacak 2828 sayili kanun",
+   "title": "AFAD Lise Mezunu 9 Memur Alımı Yapacak! 2828 Sayılı Kanun",
+   "url": "https://www.isinolsa.com/afad-lise-mezunu-9-memur-alimi-yapacak-2828-sayili-kanun/",
+   "source": "işinolsa",
+   "date": "2026-12-22",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-turkiye taskomuru kurumu 16 memur alimi yapilacak",
+   "title": "Türkiye Taşkömürü Kurumu 16 Memur Alımı Yapılacak!",
+   "url": "https://www.isinolsa.com/turkiye-taskomuru-kurumu-16-memur-alimi-yapilacak/",
+   "source": "işinolsa",
+   "date": "2026-12-22",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-goc idaresi baskanligi 16 personel alimi yapacak kpss sarti olmadan",
+   "title": "Göç İdaresi Başkanlığı 16 Personel Alımı Yapacak! KPSS Şartı Olmadan",
+   "url": "https://www.isinolsa.com/goc-idaresi-baskanligi-16-personel-alimi-yapacak-kpss-sarti-olmadan/",
+   "source": "işinolsa",
+   "date": "2026-12-22",
+   "flags": {
+    "any": true,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-hacettepe universitesine 17 memur yerlestirilecek 2828 sayili kanun ile",
+   "title": "Hacettepe Üniversitesine 17 Memur Yerleştirilecek! 2828 Sayılı Kanun İle",
+   "url": "https://www.isinolsa.com/hacettepe-universitesine-17-memur-yerlestirilecek-2828-sayili-kanun-ile/",
+   "source": "işinolsa",
+   "date": "2026-12-22",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
    "key": "işinolsa-dsi 2 ve kgm 6 bolge mudurlugu isci personel alimi yapacak",
    "title": "DSİ 2. ve KGM 6. Bölge Müdürlüğü İşçi Personel Alımı Yapacak!",
    "url": "https://www.isinolsa.com/dsi-2-ve-kgm-6-bolge-mudurlugu-isci-personel-alimi-yapacak/",
@@ -9337,90 +9421,6 @@
     "mine": false,
     "lisans": false
    }
-  },
-  {
-   "title": "Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-2.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-milli egitim bakanligi destek hizmetleri genel mudurlugunden2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Milli Eğitim Bakanlığı İnşaat ve Emlak Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-3.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-milli egitim bakanligi insaat ve emlak genel mudurlugunden2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Millî Savunma Bakanlığı Askeri Fabrikalar Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-4.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-milli savunma bakanligi askeri fabrikalar genel mudurlugunden2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Millî Savunma Bakanlığı Tedarik Hizmetleri Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-5.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-milli savunma bakanligi tedarik hizmetleri genel mudurlugunden2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Sivas Cumhuriyet Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-6.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-sivas cumhuriyet universitesi rektorlugunden2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Tarım ve Orman Bakanlığı Tarım İşletmeleri Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-7.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-tarim ve orman bakanligi tarim isletmeleri genel mudurlugunden2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Adalet Bakanlığından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-8.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-adalet bakanligindan2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
   }
  ],
  "sources": [
@@ -9431,7 +9431,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 74,
-   "lastScanLabel": "22.12 15:52",
+   "lastScanLabel": "22.12 17:59",
    "note": "66 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
@@ -9441,7 +9441,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "22.12 15:52",
+   "lastScanLabel": "22.12 17:59",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -9451,7 +9451,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "22.12 15:52",
+   "lastScanLabel": "22.12 17:59",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -9461,7 +9461,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 18,
-   "lastScanLabel": "22.12 15:52",
+   "lastScanLabel": "22.12 17:59",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -9470,8 +9470,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 6,
-   "lastScanLabel": "22.12 15:52",
+   "found": 7,
+   "lastScanLabel": "22.12 17:59",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9481,7 +9481,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "22.12 15:52",
+   "lastScanLabel": "22.12 17:59",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9540,16 +9540,16 @@
    "name": "Tarama hataları",
    "url": "",
    "kind": "Bilgi",
-   "found": 1,
-   "lastScanLabel": "22.12 15:52",
-   "note": "memurlar.net liste: HTTP Error 403: Forbidden"
+   "found": 2,
+   "lastScanLabel": "22.12 17:59",
+   "note": "memurlar.net liste: HTTP Error 403: Forbidden | ÖSYM: <urlopen error _ssl.c:994: The handshake operation timed out>"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-22T15:52:36+03:00",
-  "lastRunLabel": "22.12.2026 15:52",
+  "lastRun": "2026-12-22T17:59:25+03:00",
+  "lastRunLabel": "22.12.2026 17:59",
   "nextRunLabel": "23.12 08:30 civarı",
-  "summary": "110 ilan takipte · tam uygun 0 · kısmen 3\n\n🔴 Son günü yaklaşanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 2 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n6 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "summary": "110 ilan takipte · tam uygun 0 · kısmen 3\n\n📰 Haberlerde: bölüm şartı olmayan ya da bölümünü anan ilanlar\n• Et ve Süt Kurumu 10 İlde 30 Personeli Alımı Şartları (işinolsa)\n• Göç İdaresi Başkanlığı 16 Personel Alımı Yapacak! KPSS Şartı Olmadan (işinolsa)\n\n🔴 Son günü yaklaşanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 2 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n6 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 2 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
