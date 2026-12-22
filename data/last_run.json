@@ -1,11 +1,11 @@
 {
- "time": "2026-12-22T22:29:01+03:00",
+ "time": "2026-12-23T00:04:44+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
- "list_bytes": 135194,
- "listed": 74,
- "parsed": 66,
+ "list_bytes": 133122,
+ "listed": 72,
+ "parsed": 64,
  "parse_failed": 8,
  "memurlar": {
   "listed": 0,
@@ -13,14 +13,14 @@
   "duplicate": 0
  },
  "tr": {
-  "age_days": 0,
+  "age_days": 1,
   "stats": {
    "kamuilan": {
     "items": 173,
-    "new": 18,
-    "duplicate": 90,
-    "skipped": 65,
-    "thin": 3
+    "new": 15,
+    "duplicate": 85,
+    "skipped": 73,
+    "thin": 2
    },
    "iskur": {
     "items": 0,
@@ -32,15 +32,15 @@
    "ilangov": {
     "items": 70,
     "new": 12,
-    "duplicate": 29,
-    "skipped": 29,
+    "duplicate": 27,
+    "skipped": 31,
     "thin": 0
    },
    "kariyerkapisi": {
     "items": 45,
     "new": 9,
-    "duplicate": 29,
-    "skipped": 7,
+    "duplicate": 28,
+    "skipped": 8,
     "thin": 0
    },
    "yerel": {
@@ -53,15 +53,15 @@
   },
   "remote": "2026-12-22T00:37:43"
  },
- "jobs": 121,
- "active": 110,
+ "jobs": 118,
+ "active": 105,
  "full": 0,
- "part": 3,
+ "part": 2,
  "new_good": 0,
  "soon": 1,
  "applied": 0,
  "tracked": 0,
- "sent": false,
+ "sent": true,
  "errors": [
   "memurlar.net liste: HTTP Error 403: Forbidden"
  ],
