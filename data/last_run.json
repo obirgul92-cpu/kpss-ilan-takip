@@ -1,5 +1,5 @@
 {
- "time": "2026-12-22T17:59:25+03:00",
+ "time": "2026-12-22T20:16:22+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
@@ -63,8 +63,7 @@
  "tracked": 0,
  "sent": false,
  "errors": [
-  "memurlar.net liste: HTTP Error 403: Forbidden",
-  "ÖSYM: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  "memurlar.net liste: HTTP Error 403: Forbidden"
  ],
  "ok": true
 }
