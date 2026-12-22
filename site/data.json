@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T01:45:04+03:00",
+ "generatedAt": "2026-12-22T15:52:36+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -2082,6 +2082,102 @@
    "archived": false
   },
   {
+   "id": "kiyi-emniyeti-genel-mudurlugu-2-surekli-isci-alimi-20261221",
+   "institution": "Kıyı Emniyeti Genel Müdürlüğü",
+   "position": "2 sürekli işçi (mühendis, deniz trafik operatörü) alımı",
+   "kadro": "4/D sürekli işçi",
+   "code": "İlanda belirtilmemiş",
+   "count": 2,
+   "cities": [
+    "İstanbul",
+    "Çanakkale"
+   ],
+   "startDate": "2026-12-21",
+   "endDate": "2026-12-25",
+   "endTime": null,
+   "method": "İŞKUR",
+   "selection": "Sözlü sınav",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "reqs": {
+    "education": [
+     "Lisans"
+    ],
+    "kpss": {
+     "type": "P3",
+     "min": null,
+     "years": [],
+     "note": "KPSS P3"
+    },
+    "dept": {
+     "list": [
+      "Gemi İnşaatı ve Gemi Makineleri Müh., Deniz Ulaştırma ve İşletme Müh., Gemi Makinaları İşletme Müh. veya Gemi ve Deniz Teknolojisi Müh.; Uzakyol Kaptanı belgesi; YDS en az 60"
+     ],
+     "note": "Pozisyon: Mühendis İstanbul"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
+    }
+   },
+   "history": [
+    {
+     "label": "KPSS-2026/1 · 188",
+     "min": 71.59,
+     "median": 85.04,
+     "max": 94.74
+    },
+    {
+     "label": "KPSS-2025/2 · 513",
+     "min": 72.62,
+     "median": 85.52,
+     "max": 96.05
+    },
+    {
+     "label": "KPSS-2025/1 · 284",
+     "min": 61.01,
+     "median": 87.59,
+     "max": 100.0
+    }
+   ],
+   "historyNote": "Geçmiş atama puanları kpss.digital'den; bu ilanın şartı değildir, fikir verir.",
+   "otherConditions": [
+    "Kadrolar: Mühendis İstanbul (1); Deniz Trafik Operatörü (Türk Boğazları) İstanbul/Çanakkale (1)",
+    "Yaş: İŞKUR'daki talebin son başvuru tarihi itibarıyla 36 yaşından gün almamış olmak",
+    "Mühendis: YDS (İngilizce) en az 60 veya denk belge / Denizcilik İngilizcesi en az 75",
+    "Mühendis: denizcilikle ilgili belirtilen mühendislik bölümlerinden birinden mezun, Uzakyol Kaptanı belgeli, en az 1 yıl deniz hizmeti",
+    "Deniz Trafik Operatörü: denizcilik alanında lisans eğitimi veren yükseköğretim kurumlarından mezun olmak",
+    "Mühendis İstanbul'da, Deniz Trafik Operatörü İstanbul veya Çanakkale'de istihdam edilir",
+    "Güvenlik soruşturması ve arşiv araştırması olumlu olmalı",
+    "Deneme süresi mühendis için 2 ay, deniz trafik operatörü için 3 ay",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "yds.digital · KPSS Digital ekibinden YDS hazırlık uygulaması",
+    "Bu ilan yabancı dil puanı istiyor: en az 60 puan",
+    "Sınav: Sözlü sınav/mülakat yeri ve tarihi İŞKUR'dan nihai listeler geldikten sonra duyurulacak; başarı için en az 60 puan"
+   ],
+   "documents": [],
+   "dates": [],
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
+   "sources": [
+    {
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/kiyi-emniyeti-genel-mudurlugu-2-surekli-isci-alimi-20261221/"
+    },
+    {
+     "name": "Kamu İlan Portalı (resmî)",
+     "url": "https://kamuilan.sbb.gov.tr/"
+    },
+    {
+     "name": "Kariyer Kapısı (resmî)",
+     "url": "https://esube.iskur.gov.tr/istihdam/AcikisilanAra.aspx"
+    }
+   ],
+   "addedAt": "2026-12-22",
+   "archived": false
+  },
+  {
    "id": "akseki-belediye-baskanligi-1-memur-alimi-20261221",
    "institution": "Akseki Belediye Başkanlığı",
    "position": "1 mühendis alımı",
@@ -2401,58 +2497,6 @@
     }
    ],
    "id": "kamuilan-t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-77-surekli-20261225",
-   "addedAt": "2026-12-21",
-   "archived": false
-  },
-  {
-   "institution": "Kıyı Emniyeti Genel Müdürlüğü",
-   "position": "2 sürekli işçi alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 2,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-25",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    },
-    "kpss": {
-     "type": "P3",
-     "min": 60,
-     "years": [],
-     "note": "Metinden okundu; kadroya göre farklı olabilir."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    },
-    {
-     "name": "Kariyer Kapısı (resmî)",
-     "url": "https://esube.iskur.gov.tr/istihdam/AcikisilanAra.aspx"
-    }
-   ],
-   "id": "kamuilan-kiyi-emniyeti-genel-mudurlugu-2-surekli-isci-alacak-20261225",
    "addedAt": "2026-12-21",
    "archived": false
   },
@@ -2938,6 +2982,81 @@
    "archived": false
   },
   {
+   "id": "saglik-bakanligi-8939-surekli-isci-alimi-20261222",
+   "institution": "Sağlık Bakanlığı",
+   "position": "8.939 sürekli işçi alımı",
+   "kadro": "4/D sürekli işçi",
+   "code": "İlanda belirtilmemiş",
+   "count": 8939,
+   "cities": [
+    "Türkiye geneli"
+   ],
+   "startDate": "2026-12-22",
+   "endDate": "2026-12-28",
+   "endTime": null,
+   "method": "İŞKUR",
+   "selection": "Kura",
+   "url": "https://yhgm.saglik.gov.tr/TR-129336/tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-8939-surekli-isci-alim-ilani.html",
+   "reqs": {
+    "education": [
+     "Lisans",
+     "Önlisans",
+     "Lise"
+    ],
+    "kpss": {
+     "type": "KPSS",
+     "min": null,
+     "years": [],
+     "note": "KPSS puanı aranmıyor"
+    },
+    "dept": {
+     "list": [
+      "En az 8 yıllık ilköğretim/ortaokul, ortaöğretim, önlisans veya lisans mezunu; geçerli özel güvenlik kimlik kartı"
+     ],
+     "note": "Pozisyon: Güvenlik Görevlisi (Silahsız)"
+    },
+    "age": {
+     "max": 40,
+     "note": "İlandaki yaş sınırı (tarih itibarıyla resmî metne bak)"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
+    }
+   },
+   "history": [],
+   "historyNote": "",
+   "otherConditions": [
+    "Kadrolar: Güvenlik Görevlisi (Silahsız) (–)",
+    "Yaş: 18 yaşını tamamlamış olmak; başvuru ilk günü itibarıyla 40 yaşını doldurmamış olmak (22/12/1986 ve sonrası doğumlular)",
+    "Başvurulan meslek için istenen okuldan/programdan mezun olmak",
+    "Güvenlik soruşturması ve arşiv araştırması (7315 sayılı Kanun) yönünden engel bulunmamak",
+    "Güvenlik görevlisi (silahsız) için özel güvenlik kimlik kartı şartı; engelli veya eski hükümlü olmamak",
+    "Sağlık Bakanlığı merkez/taşra teşkilatında sürekli işçi olanlar ve emekli aylığı alanlar başvuramaz",
+    "Yerleştirilenler yasal asgari ücretle başlatılır",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "Sınav: Sınavsız noter kurası; tarih ve yer https://yhgm.saglik.gov.tr adresinde ilan edilecek"
+   ],
+   "documents": [],
+   "dates": [],
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
+   "sources": [
+    {
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/saglik-bakanligi-8939-surekli-isci-alimi-20261222/"
+    },
+    {
+     "name": "Kamu İlan Portalı",
+     "url": "https://kamuilan.sbb.gov.tr/"
+    }
+   ],
+   "addedAt": "2026-12-22",
+   "archived": false
+  },
+  {
    "id": "milli-savunma-bakanligi-hava-kuvvetleri-komutanligina-en-az-dort-yil-sureli-20261214",
    "institution": "Milli Savunma Bakanlığı",
    "position": "Hava Kuvvetleri Komutanlığı 2026 yılı pilot sınıfı muvazzaf subay adayı temini",
@@ -3396,49 +3515,73 @@
    "archived": false
   },
   {
-   "institution": "Sağlık Bakanlığı",
-   "position": "8939 sürekli işçi alacak",
-   "kadro": "Memur (kurum sınavı)",
+   "id": "emniyet-genel-mudurlugu-75-komiser-yardimcisi-alimi-20261223",
+   "institution": "Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı",
+   "position": "PAEM 8. dönem sivil kaynaklı 75 öğrenci (komiser yardımcısı adayı) alımı",
+   "kadro": "Diğer",
    "code": "İlanda belirtilmemiş",
-   "count": 8939,
+   "count": 75,
    "cities": [
-    "İlanda belirtilmemiş"
+    "Türkiye geneli"
    ],
-   "startDate": "2026-12-22",
+   "startDate": "2026-12-23",
    "endDate": "2026-12-28",
    "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
+   "method": "resmî ilan metninde yazıyor.",
+   "selection": "Puan sıralaması, Mülakat",
+   "url": "https://kamuilan.sbb.gov.tr/",
    "reqs": {
     "education": [
-     "Lisans",
-     "Önlisans",
-     "Lise"
+     "Lisans"
     ],
+    "kpss": {
+     "type": "P3",
+     "min": 65,
+     "years": [
+      "2025",
+      "2026"
+     ],
+     "note": "KPSS P3 · en az 65 puan · 2025 ve 2026 KPSS"
+    },
     "dept": {
      "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
+      "Hukuk Fakültesi mezunu"
      ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
+     "note": "Pozisyon: PAEM öğrencisi (Hukuk Fakültesi)"
     },
-    "age": {
-     "max": 40
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
     }
    },
    "history": [],
    "historyNote": "",
-   "otherConditions": [],
+   "otherConditions": [
+    "Kadrolar: PAEM öğrencisi (Hukuk Fakültesi) (15); PAEM öğrencisi (Mühendislik Fakültesi) (15); PAEM öğrencisi (Siyasal Bilgiler/İktisadi ve İdari Bilimler Fakültesi) (15); PAEM öğrencisi (Diğer Fakülteler/Bölümler) (30)",
+    "Yaş: Sınav yılının 1 Ocak tarihi itibarıyla 28 yaşından gün almamış olmak (01.01.1999 ve sonrası doğumlu)",
+    "Örgün eğitim veren üniversitelerin ilanda belirlenen en az dört yıllık fakülte bölümlerinden mezun olmak",
+    "67 erkek, 8 kadın aday alınacak",
+    "Emniyet Teşkilatı Sağlık Şartları Yönetmeliği'ndeki şartları taşımak; silah taşımaya engel hâli olmamak",
+    "Güvenlik soruşturması ve arşiv araştırması olumlu olmalı",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "Sınav: Giriş sınavı takvimi www.pa.edu.tr adresinde ilan edilecek; 600 aday şahsen müracaata çağrılacak"
+   ],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
    "sources": [
+    {
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/emniyet-genel-mudurlugu-75-komiser-yardimcisi-alimi-20261223/"
+    },
     {
      "name": "Kamu İlan Portalı (resmî)",
      "url": "https://kamuilan.sbb.gov.tr/"
     }
    ],
-   "id": "kamuilan-saglik-bakanligi-8939-surekli-isci-alacak-20261228",
    "addedAt": "2026-12-22",
    "archived": false
   },
@@ -3638,47 +3781,6 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "Emniyet Genel Müdürlüğü",
-   "position": "75 komiser yardımcısı alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 75,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-23",
-   "endDate": "2026-12-28",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    }
-   ],
-   "id": "kamuilan-emniyet-genel-mudurlugu-75-komiser-yardimcisi-alacak-20261228",
-   "addedAt": "2026-12-20",
    "archived": false
   },
   {
@@ -4388,6 +4490,105 @@
     }
    ],
    "addedAt": "2026-12-17",
+   "archived": false
+  },
+  {
+   "id": "devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alimi-20261221",
+   "institution": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı",
+   "position": "30 sözleşmeli personel alımı",
+   "kadro": "4/B sözleşmeli",
+   "code": "İlanda belirtilmemiş",
+   "count": 30,
+   "cities": [
+    "Ankara",
+    "İstanbul"
+   ],
+   "startDate": "2026-12-21",
+   "endDate": "2026-12-31",
+   "endTime": "23:59",
+   "method": "e-Devlet, Kariyer Kapısı (e-Devlet)",
+   "selection": "Puan sıralaması, Sözlü sınav",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "reqs": {
+    "education": [
+     "Lisans",
+     "Önlisans",
+     "Lise"
+    ],
+    "kpss": {
+     "type": "P3/P93/P94",
+     "min": 60,
+     "years": [
+      "2026"
+     ],
+     "note": "KPSS P3, KPSS P93, KPSS P94 · en az 60 puan · 2026 KPSS"
+    },
+    "dept": {
+     "list": [
+      "Tarih Öğretmenliği veya Fars Dili ve Edebiyatı lisans bölümü mezunu"
+     ],
+     "note": "Pozisyon: Arşiv Uzmanı İstanbul"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
+    }
+   },
+   "history": [
+    {
+     "label": "KPSS-2026/1 · 27",
+     "min": 69.23,
+     "median": 71.23,
+     "max": 91.48
+    },
+    {
+     "label": "KPSS-2025/2 · 105",
+     "min": 69.77,
+     "median": 80.89,
+     "max": 91.49
+    },
+    {
+     "label": "KPSS-2025/1 · 24",
+     "min": 72.66,
+     "median": 81.73,
+     "max": 91.03
+    }
+   ],
+   "historyNote": "Geçmiş atama puanları kpss.digital'den; bu ilanın şartı değildir, fikir verir.",
+   "otherConditions": [
+    "Kadrolar: Arşiv Uzmanı İstanbul (2); Büro Personeli İstanbul (2)",
+    "Koruma ve güvenlik görevlisinde geçerli silahlı özel güvenlik kimlik kartı aranır",
+    "Arşiv Uzmanı için Tarih Öğretmenliği veya Fars Dili ve Edebiyatı mezunu olmak",
+    "Başka bir kamu kurumunda 4/B sözleşmeli olarak çalışmıyor olmak",
+    "Atama öncesi güvenlik soruşturması ve arşiv araştırması yapılır",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "Sınav: Pozisyon sayısının 3 katı aday sözlü sınava çağrılır; tarih ve yer www.devletarsivleri.gov.tr'de ilan edilecek"
+   ],
+   "documents": [],
+   "dates": [],
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
+   "sources": [
+    {
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alimi-20261221/"
+    },
+    {
+     "name": "Kamu İlan Portalı (resmî)",
+     "url": "https://kamuilan.sbb.gov.tr/"
+    },
+    {
+     "name": "ilan.gov.tr (resmî)",
+     "url": "https://www.ilan.gov.tr/ilan/2332189/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak"
+    },
+    {
+     "name": "Kariyer Kapısı (resmî)",
+     "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/DAB-Tablo-141226.pdf"
+    }
+   ],
+   "addedAt": "2026-12-22",
    "archived": false
   },
   {
@@ -5365,66 +5566,6 @@
    "archived": false
   },
   {
-   "id": "kamuilan-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak-20261231",
-   "institution": "Devlet Arşivleri Başkanlığı",
-   "position": "30 sözleşmeli personel alacak",
-   "kadro": "4/B sözleşmeli",
-   "code": "İlanda belirtilmemiş",
-   "count": 30,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-31",
-   "endTime": null,
-   "method": "Kariyer Kapısı (e-Devlet)",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "reqs": {
-    "education": [
-     "Lisans",
-     "Önlisans",
-     "Lise"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    },
-    "kpss": {
-     "type": "P3/P93/P94",
-     "min": 70,
-     "years": [
-      "2026"
-     ],
-     "note": "Metinden okundu; kadroya göre farklı olabilir."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    },
-    {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.ilan.gov.tr/ilan/2332189/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak"
-    },
-    {
-     "name": "Kariyer Kapısı (resmî)",
-     "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/DAB-Tablo-141226.pdf"
-    }
-   ],
-   "addedAt": "2026-12-21",
-   "archived": false
-  },
-  {
    "institution": "Sağlık Bakanlığı",
    "position": "35 müfettiş yardımcısı alacak",
    "kadro": "Memur (kurum sınavı)",
@@ -6259,20 +6400,20 @@
    "archived": false
   },
   {
-   "id": "kamuilan-kapadokya-alan-baskanligi-15-surekli-isci-alacak-20270111",
+   "id": "kapadokya-alan-baskanligi-15-surekli-isci-alimi-20261228",
    "institution": "Kapadokya Alan Başkanlığı",
-   "position": "15 sürekli işçi alacak",
+   "position": "15 sürekli işçi alımı",
    "kadro": "4/D sürekli işçi",
    "code": "İlanda belirtilmemiş",
-   "count": null,
+   "count": 15,
    "cities": [
-    "İlanda belirtilmemiş"
+    "Nevşehir"
    ],
    "startDate": "2026-12-28",
    "endDate": "2027-01-11",
    "endTime": null,
    "method": "Kariyer Kapısı (e-Devlet)",
-   "selection": "İlanda belirtilmemiş",
+   "selection": "Puan sıralaması, Sözlü sınav",
    "url": "https://kamuilan.sbb.gov.tr/",
    "reqs": {
     "education": [
@@ -6280,29 +6421,74 @@
      "Önlisans",
      "Lise"
     ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    },
     "kpss": {
      "type": "P3/P93/P94",
      "min": 60,
-     "years": [],
-     "note": "Metinden okundu; kadroya göre farklı olabilir."
+     "years": [
+      "2026"
+     ],
+     "note": "Bazı kadrolarda aranıyor · KPSS P3, KPSS P93, KPSS P94 · en az 60 puan · 2026 KPSS"
+    },
+    "dept": {
+     "list": [
+      "Mimarlık lisans mezunu; en az 3 yıl mesleki deneyim"
+     ],
+     "note": "Pozisyon: Mimar (KPSS puanÄ±yla)"
     },
     "age": {
-     "max": 35
+     "max": 35,
+     "note": "İlandaki yaş sınırı (tarih itibarıyla resmî metne bak)"
+    },
+    "experience": {
+     "years": 3
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
     }
    },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
+   "history": [
+    {
+     "label": "KPSS-2026/1 · 27",
+     "min": 69.23,
+     "median": 71.23,
+     "max": 91.48
+    },
+    {
+     "label": "KPSS-2025/2 · 105",
+     "min": 69.77,
+     "median": 80.89,
+     "max": 91.49
+    },
+    {
+     "label": "KPSS-2025/1 · 24",
+     "min": 72.66,
+     "median": 81.73,
+     "max": 91.03
+    }
+   ],
+   "historyNote": "Geçmiş atama puanları kpss.digital'den; bu ilanın şartı değildir, fikir verir.",
+   "otherConditions": [
+    "Kadrolar: Mimar (KPSS puanÄ±yla) (1); Mimar (KPSS ÅartÄ± aranmayan) (1); Şehir Plancısı (KPSS puanÄ±yla) (1); Şehir Plancısı (KPSS ÅartÄ± aranmayan) (1); İnşaat Mühendisi (1); Makine Mühendisi (1); Avukat (1)",
+    "Yaş: Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak",
+    "Mimar, Şehir Plancısı, İnşaat/Makine Mühendisi ve Avukat için 3–5 yıllık mesleki deneyim belgelenir",
+    "Aşçı, temizlik ve güvenlik kadroları için ilgili sertifika, hijyen belgesi veya özel güvenlik kimlik kartı aranır",
+    "Koruma ve güvenlik görevlisinde boy ve kilo şartı vardır",
+    "Şoför için en az 3 yıllık D sınıfı sürücü belgesi gerekir",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "Sınav: KPSS puanÄ±yla alÄ±nacak kadrolarda pozisyon sayısının 4 katı aday sözlü sınava çağrılır; tarih ktb.gov.tr ve kapadokyaalan.ktb.gov.tr'de ilan edilecek"
+   ],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
    "sources": [
+    {
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/kapadokya-alan-baskanligi-15-surekli-isci-alimi-20261228/"
+    },
     {
      "name": "Kamu İlan Portalı (resmî)",
      "url": "https://kamuilan.sbb.gov.tr/"
@@ -6312,7 +6498,7 @@
      "url": "https://www.ilan.gov.tr/ilan/2332240/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0kapadokya%C2%A0alan%C2%A0baskanligi-personel-alim-ilani"
     }
    ],
-   "addedAt": "2026-12-21",
+   "addedAt": "2026-12-22",
    "archived": false
   },
   {
@@ -6631,6 +6817,81 @@
     }
    ],
    "addedAt": "2026-12-21",
+   "archived": false
+  },
+  {
+   "id": "vakiflar-genel-mudurlugu-8-mufettis-yardimcisi-alimi-20261228",
+   "institution": "Vakıflar Genel Müdürlüğü",
+   "position": "8 müfettiş yardımcısı alımı",
+   "kadro": "Müfettiş yardımcılığı",
+   "code": "İlanda belirtilmemiş",
+   "count": 8,
+   "cities": [
+    "Ankara"
+   ],
+   "startDate": "2026-12-28",
+   "endDate": "2027-01-15",
+   "endTime": "23:59",
+   "method": "e-Devlet, Kariyer Kapısı (e-Devlet)",
+   "selection": "Yazılı sınav, Sözlü sınav",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "reqs": {
+    "education": [
+     "Lisans"
+    ],
+    "kpss": {
+     "type": "P48",
+     "min": 80,
+     "years": [
+      "2025",
+      "2026"
+     ],
+     "note": "KPSS P48 · en az 80 puan · 2025 ve 2026 KPSS"
+    },
+    "dept": {
+     "list": [
+      "Hukuk, siyasal bilgiler, iktisat, işletme veya iktisadi ve idari bilimler fakültesi mezunu; Rehberlik ve Teftiş Başkanlığı"
+     ],
+     "note": "Pozisyon: Müfettiş Yardımcısı Ankara"
+    },
+    "age": {
+     "max": 35,
+     "note": "İlandaki yaş sınırı (tarih itibarıyla resmî metne bak)"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
+    }
+   },
+   "history": [],
+   "historyNote": "",
+   "otherConditions": [
+    "Kadrolar: Müfettiş Yardımcısı Ankara (8)",
+    "Yaş: Giriş sınavı yılının ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve sonrası doğumlular)",
+    "YDS/e-YDS en az 50 (son 5 yıl içinde; Almanca, Arapça, Fransızca veya İngilizce)",
+    "Hukuk, siyasal bilgiler, iktisat, işletme veya iktisadi ve idari bilimler fakültesi mezunu olmak",
+    "657 sayılı Kanun'un 48. maddesinin (A) bendindeki genel şartları taşımak",
+    "Müfettişlik görevini yapmasına engel hali bulunmadığını yazılı beyan etmek",
+    "Yazılı sınavda her konu grubundan en az 60 ve ortalama en az 70 puan gerekir",
+    "Sözlü sınavda en az 70 puan ortalaması gerekir",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "yds.digital · KPSS Digital ekibinden YDS hazırlık uygulaması",
+    "Bu ilan yabancı dil puanı istiyor: en az 50 puan",
+    "Sınav: 20 Mart 2027 · Ankara · Yazılı sınav 20-21 Mart 2027 (hukuk, iktisat, maliye, muhasebe, kompozisyon); ilk 160 aday yazılıya çağrılır"
+   ],
+   "documents": [],
+   "dates": [],
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
+   "sources": [
+    {
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/vakiflar-genel-mudurlugu-8-mufettis-yardimcisi-alimi-20261228/"
+    }
+   ],
+   "addedAt": "2026-12-22",
    "archived": false
   },
   {
@@ -8418,6 +8679,30 @@
    }
   },
   {
+   "key": "işinolsa-ankara universitesi 17 memur alimi yapiyor kpss sarti olmadan",
+   "title": "Ankara Üniversitesi 17 Memur Alımı Yapıyor! KPSS Şartı Olmadan",
+   "url": "https://www.isinolsa.com/ankara-universitesi-17-memur-alimi-yapiyor-kpss-sarti-olmadan/",
+   "source": "işinolsa",
+   "date": "2026-12-22",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "memuralim-saglik bakanligi 8 939 surekli isci alimi 2026 basvurular basladi",
+   "title": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı 2026: Başvurular Başladı!",
+   "url": "https://memuralim.com.tr/ilanlar/saglik-bakanligi-8-939-surekli-isci-alimi-2026-basvurular-basladi/",
+   "source": "memuralim",
+   "date": "2026-12-22",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
    "key": "işinolsa-dsi 2 ve kgm 6 bolge mudurlugu isci personel alimi yapacak",
    "title": "DSİ 2. ve KGM 6. Bölge Müdürlüğü İşçi Personel Alımı Yapacak!",
    "url": "https://www.isinolsa.com/dsi-2-ve-kgm-6-bolge-mudurlugu-isci-personel-alimi-yapacak/",
@@ -8725,6 +9010,66 @@
    "date": "2026-12-21",
    "flags": {
     "any": true,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-saglik bakanligi 8 bin 939 isci alimi robotu hazir ilini sec ilanini bul",
+   "title": "Sağlık Bakanlığı 8 Bin 939 İşçi Alımı Robotu Hazır! İlini Seç, İlanını Bul",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-8-bin-939-isci-alimi-robotu-hazir-ilini-sec-ilanini-bul/",
+   "source": "işinolsa",
+   "date": "2026-12-21",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "key": "işinolsa-saglik bakanligi 34 ilde kpss sartsiz 856 klinik destek elemani alimi basladi",
+   "title": "Sağlık Bakanlığı 34 İlde KPSS Şartsız 856 Klinik Destek Elemanı Alımı Başladı!",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-34-ilde-kpss-sartsiz-856-klinik-destek-elemani-alimi-basladi/",
+   "source": "işinolsa",
+   "date": "2026-12-21",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-saglik bakanligi 874 guvenlik gorevlisi alimi basladi",
+   "title": "Sağlık Bakanlığı 874 Güvenlik Görevlisi Alımı Başladı!",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-874-guvenlik-gorevlisi-alimi-basladi/",
+   "source": "işinolsa",
+   "date": "2026-12-21",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-saglik bakanligi 7209 temizlik gorevlisi alimi basladi 54 ilde kpss sartsiz",
+   "title": "Sağlık Bakanlığı 7209 Temizlik Görevlisi Alımı Başladı! 54 İlde KPSS Şartsız",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-7209-temizlik-gorevlisi-alimi-basladi-54-ilde-kpss-sartsiz/",
+   "source": "işinolsa",
+   "date": "2026-12-21",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-vgm kpss puani ile mufettis yardimcisi alimi yapacak",
+   "title": "VGM KPSS Puanı ile Müfettiş Yardımcısı Alımı Yapacak!",
+   "url": "https://www.isinolsa.com/vgm-kpss-puani-ile-mufettis-yardimcisi-alimi-yapacak/",
+   "source": "işinolsa",
+   "date": "2026-12-21",
+   "flags": {
+    "any": false,
     "mine": false,
     "lisans": true
    }
@@ -9076,90 +9421,6 @@
     "mine": false,
     "lisans": false
    }
-  },
-  {
-   "title": "Necmettin Erbakan Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-9.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-necmettin erbakan universitesi rektorlugunden2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Türkiye Barolar Birliği Başkanlığından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-10.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-turkiye barolar birligi baskanligindan2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Afyonkarahisar İli Emirdağ Belediye Başkanlığından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-afyonkarahisar ili emirdag belediye baskanligindan2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Konya Büyükşehir Belediye Başkanlığından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-konya buyuksehir belediye baskanligindan2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Kültür ve Turizm Bakanlığından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-13.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-19",
-   "key": "rg-kultur ve turizm bakanligindan2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-inonu universitesi 48 personel alimi yapiyor",
-   "title": "İnönü Üniversitesi 48 Personel Alımı Yapıyor",
-   "url": "https://www.isinolsa.com/inonu-universitesi-48-personel-alimi-yapiyor/",
-   "source": "işinolsa",
-   "date": "2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
-  },
-  {
-   "key": "işinolsa-sgk 55 memur alimi yapacak kpss 2026 2 ile",
-   "title": "SGK 55 Memur Alımı Yapacak! KPSS 2026/2 İle",
-   "url": "https://www.isinolsa.com/sgk-55-memur-alimi-yapacak-kpss-2026-2-ile/",
-   "source": "işinolsa",
-   "date": "2026-12-19",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
   }
  ],
  "sources": [
@@ -9169,9 +9430,9 @@
    "name": "kpss.digital (lisans ilanları)",
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
-   "found": 68,
-   "lastScanLabel": "22.12 01:45",
-   "note": "60 ilanın ayrıntısı okundu, 8 okunamadı"
+   "found": 74,
+   "lastScanLabel": "22.12 15:52",
+   "note": "66 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
    "id": "memurlar",
@@ -9180,7 +9441,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "22.12 01:45",
+   "lastScanLabel": "22.12 15:52",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -9190,7 +9451,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "22.12 01:45",
+   "lastScanLabel": "22.12 15:52",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -9200,7 +9461,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 18,
-   "lastScanLabel": "22.12 01:45",
+   "lastScanLabel": "22.12 15:52",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -9209,8 +9470,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 8,
-   "lastScanLabel": "22.12 01:45",
+   "found": 6,
+   "lastScanLabel": "22.12 15:52",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9220,7 +9481,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "22.12 01:45",
+   "lastScanLabel": "22.12 15:52",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9231,7 +9492,7 @@
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 173,
    "lastScanLabel": "22.12 00:37",
-   "note": "23 ilan eklendi, 85 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 4 ilanın yalnızca başlığı ve tarihi okunabildi."
+   "note": "18 ilan eklendi, 90 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 3 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
    "id": "tr-kariyerkapisi",
@@ -9280,15 +9541,15 @@
    "url": "",
    "kind": "Bilgi",
    "found": 1,
-   "lastScanLabel": "22.12 01:45",
+   "lastScanLabel": "22.12 15:52",
    "note": "memurlar.net liste: HTTP Error 403: Forbidden"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-22T01:45:04+03:00",
-  "lastRunLabel": "22.12.2026 01:45",
+  "lastRun": "2026-12-22T15:52:36+03:00",
+  "lastRunLabel": "22.12.2026 15:52",
   "nextRunLabel": "23.12 08:30 civarı",
-  "summary": "109 ilan takipte · tam uygun 0 · kısmen 4\n\n🔴 Son günü yaklaşanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 2 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n1 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "summary": "110 ilan takipte · tam uygun 0 · kısmen 3\n\n🔴 Son günü yaklaşanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 2 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n6 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
