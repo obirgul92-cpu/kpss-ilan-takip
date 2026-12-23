@@ -1,11 +1,11 @@
 {
- "time": "2026-12-23T19:53:43+03:00",
+ "time": "2026-12-23T22:10:44+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
- "list_bytes": 133122,
- "listed": 72,
- "parsed": 64,
+ "list_bytes": 138916,
+ "listed": 78,
+ "parsed": 70,
  "parse_failed": 8,
  "memurlar": {
   "listed": 0,
@@ -17,10 +17,10 @@
   "stats": {
    "kamuilan": {
     "items": 176,
-    "new": 20,
-    "duplicate": 87,
+    "new": 15,
+    "duplicate": 92,
     "skipped": 69,
-    "thin": 3
+    "thin": 2
    },
    "iskur": {
     "items": 36,
@@ -53,11 +53,11 @@
   },
   "remote": "2026-12-23T15:03:27"
  },
- "jobs": 134,
- "active": 121,
- "full": 1,
- "part": 13,
- "new_good": 1,
+ "jobs": 135,
+ "active": 122,
+ "full": 0,
+ "part": 12,
+ "new_good": 0,
  "soon": 1,
  "applied": 0,
  "tracked": 0,

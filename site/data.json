@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:53:43+03:00",
+ "generatedAt": "2026-12-23T22:10:44+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -3166,8 +3166,8 @@
    ],
    "startDate": "2026-12-23",
    "endDate": "2026-12-28",
-   "endTime": null,
-   "method": "resmî ilan metninde yazıyor.",
+   "endTime": "17:00",
+   "method": "e-Devlet",
    "selection": "Puan sıralaması, Mülakat",
    "url": "https://kamuilan.sbb.gov.tr/",
    "reqs": {
@@ -8287,173 +8287,424 @@
    "archived": false
   },
   {
-   "institution": "Pazar (rize) Belediye Başkanlığı",
-   "position": "4 memur alacak",
-   "kadro": "Memur (kurum sınavı)",
+   "id": "pazar-rize-belediye-baskanligi-4-memur-alimi-20270127",
+   "institution": "Pazar (Rize) Belediye Başkanlığı",
+   "position": "4 zabıta memuru alımı",
+   "kadro": "Belediye",
    "code": "İlanda belirtilmemiş",
    "count": 4,
    "cities": [
-    "İlanda belirtilmemiş"
+    "Rize"
    ],
    "startDate": "2027-01-27",
    "endDate": "2027-01-29",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
+   "endTime": "16:00",
+   "method": "Şahsen",
+   "selection": "Sözlü sınav, Uygulamalı sınav",
+   "url": "https://yerelyonetimler.csb.gov.tr/rize-ili-pazar-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479999",
    "reqs": {
     "education": [
      "Lisans"
     ],
+    "kpss": {
+     "type": "P3",
+     "min": 70,
+     "years": [
+      "2026"
+     ],
+     "note": "KPSS P3 · en az 70 puan · 2026 KPSS"
+    },
     "dept": {
      "list": [
-      "yönetim bilişim sistemleri"
+      "İşletme, iktisat, maliye, kamu yönetimi, siyaset bilimi, ekonometri, ÇEEİ, uluslararası ilişkiler veya YBS lisansı; B sınıfı ehliyet"
      ],
-     "note": "Bölümün ilan metninde geçiyor; hangi kadro için olduğunu resmî metinden kontrol et."
+     "note": "Pozisyon: Zabıta Memuru (Kadın)"
     },
     "age": {
-     "max": 30
+     "max": 30,
+     "note": "İlandaki yaş sınırı (tarih itibarıyla resmî metne bak)"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
     }
    },
    "history": [],
    "historyNote": "",
-   "otherConditions": [],
+   "otherConditions": [
+    "Kadrolar: Zabıta Memuru (Kadın) (1); Zabıta Memuru (Erkek) (3)",
+    "Yaş: Sınav tarihinde 30 yaşını doldurmamış olmak",
+    "Boy: erkek en az 1.67 m, kadın en az 1.60 m",
+    "Boyun 1 metreden fazla kısmı ile kilo arasındaki fark 10 kg'ı geçmemeli",
+    "En az (B) sınıfı sürücü belgesi",
+    "1 kadro kadın, 3 kadro erkek adaylar için",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "Sınav: 9 Şubat 2027 · Pazar, Rize · Sözlü 10.00, uygulamalı 13.00"
+   ],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
    "sources": [
     {
-     "name": "Kamu İlan Portalı (resmî)",
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/pazar-rize-belediye-baskanligi-4-memur-alimi-20270127/"
+    },
+    {
+     "name": "Kamu İlan Portalı",
      "url": "https://kamuilan.sbb.gov.tr/"
     }
    ],
-   "id": "kamuilan-pazar-rize-belediye-baskanligi-4-memur-alacak-20270129",
    "addedAt": "2026-12-23",
    "archived": false
   },
   {
-   "institution": "Saraykent Belediye Başkanlığı",
-   "position": "5 itfaiye eri alacak",
-   "kadro": "Memur (kurum sınavı)",
+   "id": "pazaryolu-belediye-baskanligi-1-memur-alimi-20270201",
+   "institution": "Pazaryolu Belediye Başkanlığı",
+   "position": "1 şehir plancısı memur alımı",
+   "kadro": "Belediye",
    "code": "İlanda belirtilmemiş",
-   "count": 5,
+   "count": 1,
    "cities": [
-    "İlanda belirtilmemiş"
+    "Erzurum"
    ],
    "startDate": "2027-02-01",
    "endDate": "2027-02-03",
    "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
+   "method": "E-posta, Şahsen, Posta",
+   "selection": "Sözlü sınav",
+   "url": "https://yerelyonetimler.csb.gov.tr/erzurum-ili-pazaryolu-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-480009",
+   "reqs": {
+    "education": [
+     "Lisans"
+    ],
+    "kpss": {
+     "type": "P3",
+     "min": 70,
+     "years": [
+      "2026"
+     ],
+     "note": "KPSS P3 · en az 70 puan · 2026 KPSS"
+    },
+    "dept": {
+     "list": [
+      "Şehir ve bölge planlama lisans mezunu; İngilizce YDS en az D; en az B sınıfı sürücü belgesi"
+     ],
+     "note": "Pozisyon: Şehir Plancısı"
+    },
+    "license": {
+     "cls": "B"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
+    }
+   },
+   "history": [
+    {
+     "label": "KPSS-2026/1 · 95",
+     "min": 74.47,
+     "median": 80.64,
+     "max": 97.0
+    },
+    {
+     "label": "KPSS-2025/2 · 112",
+     "min": 68.18,
+     "median": 81.27,
+     "max": 97.86
+    },
+    {
+     "label": "KPSS-2025/1 · 108",
+     "min": 76.6,
+     "median": 82.34,
+     "max": 97.86
+    }
+   ],
+   "historyNote": "Geçmiş atama puanları kpss.digital'den; bu ilanın şartı değildir, fikir verir.",
+   "otherConditions": [
+    "Kadrolar: Şehir Plancısı (1)",
+    "YDS İngilizce en az D düzeyi",
+    "İngilizce YDS'de en az (D) düzeyinde puan",
+    "En az (B) sınıfı sürücü belgesi",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "yds.digital · KPSS Digital ekibinden YDS hazırlık uygulaması",
+    "Bu ilan yabancı dil puanı istiyor: en az 60 puan",
+    "YDS’de 60 puan, 80 soruda 48 doğru demek. 5 dakikalık ücretsiz seviye testi tahmini YDS puan aralığını verir; ardından 10.000 kelime ve 689 açıklamalı soruyla çalışırsın.",
+    "Ücretsiz seviye testini çöz",
+    "ya da tarayıcıda aç",
+    "Eşdeğerlik tablosu Sınav takvimi Puan hesaplama",
+    "Sınav: 23 Şubat 2027 · Pazaryolu Belediyesi Meclis Salonu, Erzurum · Saat 10.00"
+   ],
+   "documents": [],
+   "dates": [],
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
+   "sources": [
+    {
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/pazaryolu-belediye-baskanligi-1-memur-alimi-20270201/"
+    },
+    {
+     "name": "Kamu İlan Portalı",
+     "url": "https://kamuilan.sbb.gov.tr/"
+    }
+   ],
+   "addedAt": "2026-12-23",
+   "archived": false
+  },
+  {
+   "id": "saraykent-belediye-baskanligi-5-itfaiye-eri-alimi-20270201",
+   "institution": "Saraykent Belediye Başkanlığı",
+   "position": "5 itfaiye eri alımı",
+   "kadro": "Belediye",
+   "code": "İlanda belirtilmemiş",
+   "count": 5,
+   "cities": [
+    "Yozgat"
+   ],
+   "startDate": "2027-02-01",
+   "endDate": "2027-02-03",
+   "endTime": null,
+   "method": "Şahsen",
+   "selection": "Sözlü sınav, Uygulamalı sınav",
+   "url": "https://yerelyonetimler.csb.gov.tr/yozgat-ili-saraykent-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-duyuru-480008",
    "reqs": {
     "education": [
      "Lisans",
      "Önlisans"
     ],
+    "kpss": {
+     "type": "P3/P93",
+     "min": 55,
+     "years": [
+      "2026"
+     ],
+     "note": "KPSS P3, KPSS P93 · en az 55 puan · 2026 KPSS"
+    },
     "dept": {
      "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
+      "Siyaset bilimi ve kamu yönetimi, çalışma ekonomisi veya ÇEEİ lisansı; erkek; B sınıfı ehliyet"
      ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
+     "note": "Pozisyon: İtfaiye Eri (Lisans)"
     },
     "age": {
-     "max": 30
+     "max": 30,
+     "note": "İlandaki yaş sınırı (tarih itibarıyla resmî metne bak)"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
     }
    },
    "history": [],
    "historyNote": "",
-   "otherConditions": [],
+   "otherConditions": [
+    "Kadrolar: İtfaiye Eri (Lisans) (2)",
+    "Yaş: Sınav tarihinde 30 yaşını doldurmamış olmak",
+    "Yalnız erkek adaylar",
+    "Boy en az 1.67 m; boyun 1 metreden fazla kısmı ile kilo farkı 10 kg'ı geçmemeli",
+    "Kapalı mekân, dar alan ve yükseklik fobisi olmamak",
+    "En az (B) sınıfı sürücü belgesi",
+    "Yalnız bir kadroya başvurulabilir",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "Sınav: 16 Şubat 2027 · Saraykent Belediyesi İtfaiye Birimi, Yozgat · Saat 09.00"
+   ],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
    "sources": [
     {
-     "name": "Kamu İlan Portalı (resmî)",
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/saraykent-belediye-baskanligi-5-itfaiye-eri-alimi-20270201/"
+    },
+    {
+     "name": "Kamu İlan Portalı",
      "url": "https://kamuilan.sbb.gov.tr/"
     }
    ],
-   "id": "kamuilan-saraykent-belediye-baskanligi-5-itfaiye-eri-alacak-20270203",
    "addedAt": "2026-12-23",
    "archived": false
   },
   {
-   "institution": "Pazaryolu Belediye Başkanlığı",
-   "position": "1 memur alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 1,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2027-02-01",
-   "endDate": "2027-02-03",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    }
-   ],
-   "id": "kamuilan-pazaryolu-belediye-baskanligi-1-memur-alacak-20270203",
-   "addedAt": "2026-12-23",
-   "archived": false
-  },
-  {
-   "id": "kamuilan-tekirdag-buyuksehir-belediye-baskanligi-12-memur-alacak-20270205",
+   "id": "tekirdag-buyuksehir-belediye-baskanligi-12-memur-alimi-20270201",
    "institution": "Tekirdağ Büyükşehir Belediye Başkanlığı",
-   "position": "12 memur alacak",
+   "position": "12 mühendis memur alımı",
    "kadro": "Belediye",
    "code": "İlanda belirtilmemiş",
    "count": 12,
    "cities": [
-    "İlanda belirtilmemiş"
+    "Tekirdağ"
    ],
    "startDate": "2027-02-01",
    "endDate": "2027-02-05",
    "endTime": null,
-   "method": "Kariyer Kapısı (e-Devlet)",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "method": "Kariyer Kapısı (e-Devlet), e-Devlet",
+   "selection": "Sözlü sınav",
+   "url": "https://yerelyonetimler.csb.gov.tr/tekirdag-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-480010",
    "reqs": {
     "education": [
      "Lisans"
     ],
+    "kpss": {
+     "type": "P3",
+     "min": 70,
+     "years": [
+      "2026"
+     ],
+     "note": "KPSS P3 · en az 70 puan · 2026 KPSS"
+    },
     "dept": {
      "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
+      "Elektrik mühendisliği lisans mezunu; en az B sınıfı sürücü belgesi"
      ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
+     "note": "Pozisyon: Mühendis (Elektrik)"
+    },
+    "license": {
+     "cls": "B"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
     }
    },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
+   "history": [
+    {
+     "label": "KPSS-2026/1 · 95",
+     "min": 74.47,
+     "median": 80.64,
+     "max": 97.0
+    },
+    {
+     "label": "KPSS-2025/2 · 112",
+     "min": 68.18,
+     "median": 81.27,
+     "max": 97.86
+    },
+    {
+     "label": "KPSS-2025/1 · 108",
+     "min": 76.6,
+     "median": 82.34,
+     "max": 97.86
+    }
+   ],
+   "historyNote": "Geçmiş atama puanları kpss.digital'den; bu ilanın şartı değildir, fikir verir.",
+   "otherConditions": [
+    "Kadrolar: Mühendis (Elektrik) (4); Mühendis (Makine) (4); Mühendis (İnşaat) (4)",
+    "En az (B) sınıfı sürücü belgesi",
+    "Her aday yalnız bir kadroya başvurabilir",
+    "Her unvan için boş kadronun beş katı aday sözlü sınava çağrılır",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "Sınav: 1 Mart 2027 · Süleymanpaşa, Tekirdağ · 1-3 Mart 2027, saat 09.00'dan itibaren"
+   ],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
    "sources": [
     {
-     "name": "Kamu İlan Portalı (resmî)",
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/tekirdag-buyuksehir-belediye-baskanligi-12-memur-alimi-20270201/"
+    },
+    {
+     "name": "Kamu İlan Portalı",
+     "url": "https://kamuilan.sbb.gov.tr/"
+    }
+   ],
+   "addedAt": "2026-12-23",
+   "archived": false
+  },
+  {
+   "id": "dikili-izmir-belediye-baskanligi-3-memur-alimi-20270208",
+   "institution": "Dikili (İzmir) Belediye Başkanlığı",
+   "position": "3 memur alımı: mühendis ve mimar",
+   "kadro": "Belediye",
+   "code": "İlanda belirtilmemiş",
+   "count": 3,
+   "cities": [
+    "İzmir"
+   ],
+   "startDate": "2027-02-08",
+   "endDate": "2027-02-10",
+   "endTime": "17:00",
+   "method": "Şahsen, Posta, E-posta",
+   "selection": "Sözlü sınav",
+   "url": "https://yerelyonetimler.csb.gov.tr/izmir-ili-dikili-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-479998",
+   "reqs": {
+    "education": [
+     "Lisans"
+    ],
+    "kpss": {
+     "type": "P3",
+     "min": 70,
+     "years": [
+      "2026"
+     ],
+     "note": "KPSS P3 · en az 70 puan · 2026 KPSS"
+    },
+    "dept": {
+     "list": [
+      "İnşaat mühendisliği lisans mezunu; en az B sınıfı sürücü belgesi"
+     ],
+     "note": "Pozisyon: Mühendis"
+    },
+    "license": {
+     "cls": "B"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
+    }
+   },
+   "history": [
+    {
+     "label": "KPSS-2026/1 · 95",
+     "min": 74.47,
+     "median": 80.64,
+     "max": 97.0
+    },
+    {
+     "label": "KPSS-2025/2 · 112",
+     "min": 68.18,
+     "median": 81.27,
+     "max": 97.86
+    },
+    {
+     "label": "KPSS-2025/1 · 108",
+     "min": 76.6,
+     "median": 82.34,
+     "max": 97.86
+    }
+   ],
+   "historyNote": "Geçmiş atama puanları kpss.digital'den; bu ilanın şartı değildir, fikir verir.",
+   "otherConditions": [
+    "Kadrolar: Mühendis (2); Mimar (1)",
+    "En az (B) sınıfı sürücü belgesi",
+    "Her unvan için boş kadronun beş katı aday sözlü sınava çağrılır",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "Sınav: 25 Şubat 2027 · Dikili Belediyesi hizmet binası, İzmir · Saat 09.30"
+   ],
+   "documents": [],
+   "dates": [],
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
+   "sources": [
+    {
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/dikili-izmir-belediye-baskanligi-3-memur-alimi-20270208/"
+    },
+    {
+     "name": "Kamu İlan Portalı",
      "url": "https://kamuilan.sbb.gov.tr/"
     }
    ],
@@ -8562,41 +8813,69 @@
    "archived": false
   },
   {
-   "id": "kamuilan-pazar-rize-belediye-baskanligi-1-sozlesmeli-personel-alacak-20270217",
-   "institution": "Pazar (rize) Belediye Başkanlığı",
-   "position": "1 sözleşmeli personel alacak",
-   "kadro": "Belediye",
+   "id": "pazar-rize-belediye-baskanligi-1-sozlesmeli-personel-alimi-20270215",
+   "institution": "Pazar (Rize) Belediye Başkanlığı",
+   "position": "1 sözleşmeli mimar alımı",
+   "kadro": "4/B sözleşmeli",
    "code": "İlanda belirtilmemiş",
    "count": 1,
    "cities": [
-    "İlanda belirtilmemiş"
+    "Rize"
    ],
    "startDate": "2027-02-15",
    "endDate": "2027-02-17",
    "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://kamuilan.sbb.gov.tr/",
+   "method": "E-posta, Şahsen, Posta",
+   "selection": "Yazılı sınav",
+   "url": "https://yerelyonetimler.csb.gov.tr/rize-ili-pazar-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-480000",
    "reqs": {
     "education": [
      "Lisans"
     ],
+    "kpss": {
+     "type": "P3",
+     "min": 80,
+     "years": [
+      "2026"
+     ],
+     "note": "KPSS P3 · en az 80 puan · 2026 KPSS"
+    },
     "dept": {
      "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
+      "Mimarlık lisans mezunu; en az B sınıfı sürücü belgesi"
      ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
+     "note": "Pozisyon: Mimar"
+    },
+    "license": {
+     "cls": "B"
+    },
+    "military": {
+     "accept": [
+      "Yapıldı",
+      "Muaf",
+      "Tecilli"
+     ]
     }
    },
    "history": [],
    "historyNote": "",
-   "otherConditions": [],
+   "otherConditions": [
+    "Kadrolar: Mimar (1)",
+    "En az (B) sınıfı sürücü belgesi",
+    "Tam zamanlı sözleşmeli pozisyon",
+    "Genel şartlar (vatandaşlık, askerlik, adli sicil gibi) burada yazılmadı; tamamı resmî ilandadır.",
+    "Sınav: 26 Şubat 2027 · Pazar Belediyesi toplantı salonu, Rize · Saat 10.00"
+   ],
    "documents": [],
    "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
+   "verifiedFrom": "kpss.digital özeti (Kamu İlan Portalı kaynaklı). Başvurmadan önce resmî metni oku.",
    "sources": [
     {
-     "name": "Kamu İlan Portalı (resmî)",
+     "name": "kpss.digital özeti",
+     "url": "https://kpss.digital/kadro-bulucu/ilan/pazar-rize-belediye-baskanligi-1-sozlesmeli-personel-alimi-20270215/"
+    },
+    {
+     "name": "Kamu İlan Portalı",
      "url": "https://kamuilan.sbb.gov.tr/"
     }
    ],
@@ -9325,6 +9604,42 @@
    }
   },
   {
+   "key": "memuralim-ezine belediyesi 4 daimi isci alimi yapacak engelli isci ve bilgi islem destek uzmani",
+   "title": "Ezine Belediyesi 4 Daimi İşçi Alımı Yapacak: Engelli İşçi ve Bilgi İşlem Destek Uzmanı",
+   "url": "https://memuralim.com.tr/ilanlar/ezine-belediyesi-4-daimi-isci-alimi-yapacak-engelli-isci-ve-bilgi-islem-destek-uzmani/",
+   "source": "memuralim",
+   "date": "2026-12-23",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "memuralim-borcka belediyesi 6 daimi personel alimi yapacak beden iscisi ve buro iscisi",
+   "title": "Borçka Belediyesi 6 Daimi Personel Alımı Yapacak: Beden İşçisi ve Büro İşçisi",
+   "url": "https://memuralim.com.tr/ilanlar/borcka-belediyesi-6-daimi-personel-alimi-yapacak-beden-iscisi-ve-buro-iscisi/",
+   "source": "memuralim",
+   "date": "2026-12-23",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "key": "memuralim-erzin belediyesi 47 gecici isci alimi yapacak beden iscisi ve sofor kadrolari",
+   "title": "Erzin Belediyesi 47 Geçici İşçi Alımı Yapacak: Beden İşçisi ve Şoför Kadroları",
+   "url": "https://memuralim.com.tr/ilanlar/erzin-belediyesi-47-gecici-isci-alimi-yapacak-beden-iscisi-ve-sofor-kadrolari/",
+   "source": "memuralim",
+   "date": "2026-12-23",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
    "title": "Ankara Sosyal Bilimler Üniversitesi Rektörlüğünden",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-1.pdf",
    "source": "Resmî Gazete (Çeşitli İlanlar)",
@@ -10031,42 +10346,6 @@
     "mine": false,
     "lisans": true
    }
-  },
-  {
-   "key": "işinolsa-saglik bakanligi 8 bin 939 isci alimi robotu hazir ilini sec ilanini bul",
-   "title": "Sağlık Bakanlığı 8 Bin 939 İşçi Alımı Robotu Hazır! İlini Seç, İlanını Bul",
-   "url": "https://www.isinolsa.com/saglik-bakanligi-8-bin-939-isci-alimi-robotu-hazir-ilini-sec-ilanini-bul/",
-   "source": "işinolsa",
-   "date": "2026-12-21",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-saglik bakanligi 34 ilde kpss sartsiz 856 klinik destek elemani alimi basladi",
-   "title": "Sağlık Bakanlığı 34 İlde KPSS Şartsız 856 Klinik Destek Elemanı Alımı Başladı!",
-   "url": "https://www.isinolsa.com/saglik-bakanligi-34-ilde-kpss-sartsiz-856-klinik-destek-elemani-alimi-basladi/",
-   "source": "işinolsa",
-   "date": "2026-12-21",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
-  },
-  {
-   "key": "işinolsa-saglik bakanligi 874 guvenlik gorevlisi alimi basladi",
-   "title": "Sağlık Bakanlığı 874 Güvenlik Görevlisi Alımı Başladı!",
-   "url": "https://www.isinolsa.com/saglik-bakanligi-874-guvenlik-gorevlisi-alimi-basladi/",
-   "source": "işinolsa",
-   "date": "2026-12-21",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
   }
  ],
  "sources": [
@@ -10076,9 +10355,9 @@
    "name": "kpss.digital (lisans ilanları)",
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
-   "found": 72,
-   "lastScanLabel": "23.12 19:53",
-   "note": "64 ilanın ayrıntısı okundu, 8 okunamadı"
+   "found": 78,
+   "lastScanLabel": "23.12 22:10",
+   "note": "70 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
    "id": "memurlar",
@@ -10087,7 +10366,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "23.12 19:53",
+   "lastScanLabel": "23.12 22:10",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -10097,7 +10376,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "23.12 19:53",
+   "lastScanLabel": "23.12 22:10",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -10107,7 +10386,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 12,
-   "lastScanLabel": "23.12 19:53",
+   "lastScanLabel": "23.12 22:10",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -10116,8 +10395,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 5,
-   "lastScanLabel": "23.12 19:53",
+   "found": 6,
+   "lastScanLabel": "23.12 22:10",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10127,7 +10406,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "23.12 19:53",
+   "lastScanLabel": "23.12 22:10",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10138,7 +10417,7 @@
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 176,
    "lastScanLabel": "23.12 15:03",
-   "note": "20 ilan eklendi, 87 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 3 ilanın yalnızca başlığı ve tarihi okunabildi."
+   "note": "15 ilan eklendi, 92 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 2 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
    "id": "tr-kariyerkapisi",
@@ -10187,15 +10466,15 @@
    "url": "",
    "kind": "Bilgi",
    "found": 1,
-   "lastScanLabel": "23.12 19:53",
+   "lastScanLabel": "23.12 22:10",
    "note": "memurlar.net liste: HTTP Error 403: Forbidden"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-23T19:53:43+03:00",
-  "lastRunLabel": "23.12.2026 19:53",
+  "lastRun": "2026-12-23T22:10:44+03:00",
+  "lastRunLabel": "23.12.2026 22:10",
   "nextRunLabel": "24.12 08:30 civarı",
-  "summary": "121 ilan takipte · tam uygun 1 · kısmen 13\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nPazar (rize) Belediye Başkanlığı – 4 memur alacak\n✅ Tam uygun · 35 gün sonra açılıyor · KPSS şartı yok\n\n\n🗂 Resmî portallarda 11 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Muğla Ula Belediyesi – Muğla Ula Belediyesi Zabıta Memuru Alım İlanı · 0 gün · aç\n• Doğa ve Milli Parklar Genel Müdürlüğü – Doğa ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı · 4 gün · aç\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 8 gün · aç\n• Bolu Gerede Belediyesi – Bolu Gerede Belediyesi Zabıta Memuru Alım İlanı · 16 gün · aç\n• Karaman Başyayla Belediyesi – Karaman Başyayla Belediyesi Sözleşmeli Personel Alım İlanı · 16 gün · aç\n• Ankara Kalkınma Ajansı – Ankara Kalkınma Ajansı Personel Alım İlanı · 19 gün · aç\n• İstanbul Zeytinburnu Belediyesi – İstanbul Zeytinburnu Belediyesi Zabıta Memuru Alım İlanı · 21 gün · aç\n• Hazine ve Maliye Bakanlığı Hazine ve Maliye – Hazine ve Maliye Bakanlığı Hazine ve Maliye Müfettiş Yardımcılığı Sınav İlanı · 23 gün · aç\n• Karabük Safranbolu Belediyesi – Karabük Safranbolu Belediyesi Sözleşmeli Personel Alım İlanı · 35 gün · aç\n• Pazaryolu Belediye Başkanlığı – 1 memur alacak · 42 gün · aç\n… ve 1 ilan daha uygulamada.\n\n🔴 Son günü yaklaşanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 1 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n4 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "summary": "122 ilan takipte · tam uygun 0 · kısmen 12\n\n🗂 Resmî portallarda 10 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Muğla Ula Belediyesi – Muğla Ula Belediyesi Zabıta Memuru Alım İlanı · 0 gün · aç\n• Doğa ve Milli Parklar Genel Müdürlüğü – Doğa ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı · 4 gün · aç\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 8 gün · aç\n• Bolu Gerede Belediyesi – Bolu Gerede Belediyesi Zabıta Memuru Alım İlanı · 16 gün · aç\n• Karaman Başyayla Belediyesi – Karaman Başyayla Belediyesi Sözleşmeli Personel Alım İlanı · 16 gün · aç\n• Ankara Kalkınma Ajansı – Ankara Kalkınma Ajansı Personel Alım İlanı · 19 gün · aç\n• İstanbul Zeytinburnu Belediyesi – İstanbul Zeytinburnu Belediyesi Zabıta Memuru Alım İlanı · 21 gün · aç\n• Hazine ve Maliye Bakanlığı Hazine ve Maliye – Hazine ve Maliye Bakanlığı Hazine ve Maliye Müfettiş Yardımcılığı Sınav İlanı · 23 gün · aç\n• Karabük Safranbolu Belediyesi – Karabük Safranbolu Belediyesi Sözleşmeli Personel Alım İlanı · 35 gün · aç\n• Mersin Büyükşehir Belediyesi – Mersin Büyükşehir Belediyesi İtfaiye Eri Alım İlanı · 58 gün · aç\n\n🔴 Son günü yaklaşanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · 1 gün kaldı · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n7 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
