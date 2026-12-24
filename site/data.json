@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T15:34:53+03:00",
+ "generatedAt": "2026-12-24T15:41:36+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -9656,6 +9656,18 @@
    }
   },
   {
+   "key": "işinolsa-kpss 2026 2 ile memur alimi tercih sonuclari ne zaman mesleklere gore taban kpss puanlari",
+   "title": "KPSS 2026/2 ile Memur Alımı Tercih Sonuçları Ne Zaman? Mesleklere Göre Taban KPSS Puanları",
+   "url": "https://www.isinolsa.com/kpss-2026-2-ile-memur-alimi-tercih-sonuclari-ne-zaman-mesleklere-gore-taban-kpss-puanlari/",
+   "source": "işinolsa",
+   "date": "2026-12-24",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
    "title": "Adalet Bakanlığından",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-1.pdf",
    "source": "Resmî Gazete (Çeşitli İlanlar)",
@@ -10362,18 +10374,6 @@
     "mine": false,
     "lisans": true
    }
-  },
-  {
-   "key": "işinolsa-2027 kit personel ve isci aliminin usul ve esaslari belli oldu",
-   "title": "2027 KİT Personel ve İşçi Alımının Usul ve Esasları Belli Oldu!",
-   "url": "https://www.isinolsa.com/2027-kit-personel-ve-isci-aliminin-usul-ve-esaslari-belli-oldu/",
-   "source": "işinolsa",
-   "date": "2026-12-22",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
   }
  ],
  "sources": [
@@ -10384,7 +10384,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 75,
-   "lastScanLabel": "24.12 15:34",
+   "lastScanLabel": "24.12 15:41",
    "note": "67 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
@@ -10394,7 +10394,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "24.12 15:34",
+   "lastScanLabel": "24.12 15:41",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -10404,7 +10404,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "24.12 15:34",
+   "lastScanLabel": "24.12 15:41",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -10414,7 +10414,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 17,
-   "lastScanLabel": "24.12 15:34",
+   "lastScanLabel": "24.12 15:41",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -10424,7 +10424,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 4,
-   "lastScanLabel": "24.12 15:34",
+   "lastScanLabel": "24.12 15:41",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10434,7 +10434,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "24.12 15:34",
+   "lastScanLabel": "24.12 15:41",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10494,16 +10494,16 @@
    "url": "",
    "kind": "Bilgi",
    "found": 1,
-   "lastScanLabel": "24.12 15:34",
+   "lastScanLabel": "24.12 15:41",
    "note": "memurlar.net liste: HTTP Error 403: Forbidden"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-24T15:34:53+03:00",
-  "lastRunLabel": "24.12.2026 15:34",
+  "lastRun": "2026-12-24T15:41:36+03:00",
+  "lastRunLabel": "24.12.2026 15:41",
   "nextRunLabel": "25.12 08:30 civarı",
-  "summary": "118 ilan takipte · tam uygun 0 · kısmen 12\n\n🗂 Resmî portallarda 9 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Doğa ve Milli Parklar Genel Müdürlüğü – Doğa ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı · 3 gün · aç\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 7 gün · aç\n• Bolu Gerede Belediyesi – Bolu Gerede Belediyesi Zabıta Memuru Alım İlanı · 15 gün · aç\n• Karaman Başyayla Belediyesi – Karaman Başyayla Belediyesi Sözleşmeli Personel Alım İlanı · 15 gün · aç\n• Ankara Kalkınma Ajansı – Ankara Kalkınma Ajansı Personel Alım İlanı · 18 gün · aç\n• İstanbul Zeytinburnu Belediyesi – İstanbul Zeytinburnu Belediyesi Zabıta Memuru Alım İlanı · 20 gün · aç\n• Hazine ve Maliye Bakanlığı Hazine ve Maliye – Hazine ve Maliye Bakanlığı Hazine ve Maliye Müfettiş Yardımcılığı Sınav İlanı · 22 gün · aç\n• Karabük Safranbolu Belediyesi – Karabük Safranbolu Belediyesi Sözleşmeli Personel Alım İlanı · 34 gün · aç\n• Mersin Büyükşehir Belediyesi – Mersin Büyükşehir Belediyesi İtfaiye Eri Alım İlanı · 57 gün · aç\n\n🔴 Son günü yaklaşanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · bugün son gün · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n3 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "summary": "118 ilan takipte · tam uygun 0 · kısmen 12\n\n🔴 Son günü yaklaşanlar\nÖSYM – KPSS-2026/2 merkezi yerleştirme – Memur kadroları (lisans, P3) – tercih dönemi\n🟡 Kısmen uygun · bugün son gün · P3\n? bölüm okunamadı ? puan şartı kesinleşmedi\n\n\n3 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Telegram özeti gönderildi."
+  "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
 }
