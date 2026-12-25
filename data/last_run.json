@@ -1,5 +1,5 @@
 {
- "time": "2026-12-25T21:52:24+03:00",
+ "time": "2026-12-25T23:54:58+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
@@ -63,8 +63,7 @@
  "tracked": 0,
  "sent": false,
  "errors": [
-  "memurlar.net liste: HTTP Error 403: Forbidden",
-  "Resmî Gazete: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  "memurlar.net liste: HTTP Error 403: Forbidden"
  ],
  "ok": true
 }
