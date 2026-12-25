@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T17:46:20+03:00",
+ "generatedAt": "2026-12-25T19:53:27+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -10224,6 +10224,54 @@
    }
   },
   {
+   "key": "memuralim-sirnak universitesi 16 sozlesmeli personel alimi yapacak basvurular basladi",
+   "title": "Şırnak Üniversitesi 16 Sözleşmeli Personel Alımı Yapacak: Başvurular Başladı",
+   "url": "https://memuralim.com.tr/ilanlar/sirnak-universitesi-16-sozlesmeli-personel-alimi/",
+   "source": "memuralim",
+   "date": "2026-12-25",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "memuralim-icisleri bakanligi 15 dernekler denetci yardimcisi alimi yapacak",
+   "title": "İçişleri Bakanlığı 15 Dernekler Denetçi Yardımcısı Alımı Yapacak",
+   "url": "https://memuralim.com.tr/ilanlar/icisleri-bakanligi-15-dernekler-denetci-yardimcisi-alimi/",
+   "source": "memuralim",
+   "date": "2026-12-25",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "memuralim-dhmi 30 hava trafik kontroloru alimi yapacak basvurular 30 aralik ta basliyor",
+   "title": "DHMİ 30 Hava Trafik Kontrolörü Alımı Yapacak: Başvurular 30 Aralık’ta Başlıyor",
+   "url": "https://memuralim.com.tr/ilanlar/dhmi-30-hava-trafik-kontroloru-alimi-yapacak-basvurular-30-aralikta-basliyor/",
+   "source": "memuralim",
+   "date": "2026-12-25",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "memuralim-dhmi 52 arff memuru alimi yapacak basvurular 30 aralik ta basliyor",
+   "title": "DHMİ 52 ARFF Memuru Alımı Yapacak: Başvurular 30 Aralık’ta Başlıyor",
+   "url": "https://memuralim.com.tr/ilanlar/dhmi-52-arff-memuru-alimi-yapacak-basvurular-30-aralikta-basliyor/",
+   "source": "memuralim",
+   "date": "2026-12-25",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
    "key": "işinolsa-ilk arabasini alacaklara mujde daha ucuz togg geliyor bakan tarih verdi",
    "title": "İlk Arabasını Alacaklara Müjde: Daha Ucuz Togg Geliyor, Bakan Tarih Verdi",
    "url": "https://www.isinolsa.com/ilk-arabasini-alacaklara-mujde-daha-ucuz-togg-geliyor-bakan-tarih-verdi/",
@@ -10750,54 +10798,6 @@
     "mine": false,
     "lisans": false
    }
-  },
-  {
-   "key": "işinolsa-garanti bbva personelinin 2027 maas zammi belli oldu yilda iki zam",
-   "title": "Garanti BBVA Personelinin 2027 Maaş Zammı Belli Oldu! Yılda İki Zam",
-   "url": "https://www.isinolsa.com/garanti-bbva-personelinin-2027-maas-zammi-belli-oldu-yilda-iki-zam/",
-   "source": "işinolsa",
-   "date": "2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "memuralim-ezine belediyesi 4 daimi isci alimi yapacak engelli isci ve bilgi islem destek uzmani",
-   "title": "Ezine Belediyesi 4 Daimi İşçi Alımı Yapacak: Engelli İşçi ve Bilgi İşlem Destek Uzmanı",
-   "url": "https://memuralim.com.tr/ilanlar/ezine-belediyesi-4-daimi-isci-alimi-yapacak-engelli-isci-ve-bilgi-islem-destek-uzmani/",
-   "source": "memuralim",
-   "date": "2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
-  },
-  {
-   "key": "memuralim-borcka belediyesi 6 daimi personel alimi yapacak beden iscisi ve buro iscisi",
-   "title": "Borçka Belediyesi 6 Daimi Personel Alımı Yapacak: Beden İşçisi ve Büro İşçisi",
-   "url": "https://memuralim.com.tr/ilanlar/borcka-belediyesi-6-daimi-personel-alimi-yapacak-beden-iscisi-ve-buro-iscisi/",
-   "source": "memuralim",
-   "date": "2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "memuralim-erzin belediyesi 47 gecici isci alimi yapacak beden iscisi ve sofor kadrolari",
-   "title": "Erzin Belediyesi 47 Geçici İşçi Alımı Yapacak: Beden İşçisi ve Şoför Kadroları",
-   "url": "https://memuralim.com.tr/ilanlar/erzin-belediyesi-47-gecici-isci-alimi-yapacak-beden-iscisi-ve-sofor-kadrolari/",
-   "source": "memuralim",
-   "date": "2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
   }
  ],
  "sources": [
@@ -10808,7 +10808,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 83,
-   "lastScanLabel": "25.12 17:46",
+   "lastScanLabel": "25.12 19:53",
    "note": "75 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
@@ -10818,7 +10818,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "25.12 17:46",
+   "lastScanLabel": "25.12 19:53",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -10828,7 +10828,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "25.12 17:46",
+   "lastScanLabel": "25.12 19:53",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -10838,7 +10838,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "25.12 17:46",
+   "lastScanLabel": "25.12 19:53",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -10847,8 +10847,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 4,
-   "lastScanLabel": "25.12 17:46",
+   "found": 7,
+   "lastScanLabel": "25.12 19:53",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10858,7 +10858,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "25.12 17:46",
+   "lastScanLabel": "25.12 19:53",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10918,13 +10918,13 @@
    "url": "",
    "kind": "Bilgi",
    "found": 2,
-   "lastScanLabel": "25.12 17:46",
+   "lastScanLabel": "25.12 19:53",
    "note": "memurlar.net liste: HTTP Error 403: Forbidden | Resmî Gazete: <urlopen error [Errno -3] Temporary failure in name resolution>"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-25T17:46:20+03:00",
-  "lastRunLabel": "25.12.2026 17:46",
+  "lastRun": "2026-12-25T19:53:27+03:00",
+  "lastRunLabel": "25.12.2026 19:53",
   "nextRunLabel": "26.12 08:30 civarı",
   "summary": "118 ilan takipte · tam uygun 0 · kısmen 10\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n9 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 2 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
