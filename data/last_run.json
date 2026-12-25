@@ -1,11 +1,11 @@
 {
- "time": "2026-12-24T23:54:27+03:00",
+ "time": "2026-12-25T15:14:38+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
- "list_bytes": 136081,
- "listed": 75,
- "parsed": 67,
+ "list_bytes": 135018,
+ "listed": 74,
+ "parsed": 66,
  "parse_failed": 8,
  "memurlar": {
   "listed": 0,
@@ -16,11 +16,11 @@
   "age_days": 0,
   "stats": {
    "kamuilan": {
-    "items": 175,
-    "new": 16,
-    "duplicate": 89,
-    "skipped": 70,
-    "thin": 2
+    "items": 184,
+    "new": 18,
+    "duplicate": 93,
+    "skipped": 73,
+    "thin": 3
    },
    "iskur": {
     "items": 33,
@@ -30,18 +30,18 @@
     "thin": 9
    },
    "ilangov": {
-    "items": 68,
-    "new": 11,
-    "duplicate": 30,
-    "skipped": 27,
+    "items": 75,
+    "new": 12,
+    "duplicate": 31,
+    "skipped": 32,
     "thin": 0
    },
    "kariyerkapisi": {
     "items": 44,
-    "new": 11,
-    "duplicate": 27,
-    "skipped": 6,
-    "thin": 1
+    "new": 8,
+    "duplicate": 29,
+    "skipped": 7,
+    "thin": 0
    },
    "yerel": {
     "items": 12,
@@ -51,20 +51,20 @@
     "thin": 0
    }
   },
-  "remote": "2026-12-24T15:12:55"
+  "remote": "2026-12-25T14:59:12"
  },
  "jobs": 135,
- "active": 118,
+ "active": 116,
  "full": 0,
- "part": 12,
+ "part": 11,
  "new_good": 0,
- "soon": 1,
+ "soon": 0,
  "applied": 0,
  "tracked": 0,
  "sent": false,
  "errors": [
   "memurlar.net liste: HTTP Error 403: Forbidden",
-  "memuralim: <urlopen error timed out>"
+  "Telegram: The read operation timed out"
  ],
  "ok": true
 }
