@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T15:14:38+03:00",
+ "generatedAt": "2026-12-25T15:28:20+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -9605,30 +9605,6 @@
   },
   {
    "title": "İçişleri Bakanlığından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-7.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-25",
-   "key": "rg-icisleri bakanligindan2026-12-25",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "İçişleri Bakanlığından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-8.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-25",
-   "key": "rg-icisleri bakanligindan2026-12-25",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "İçişleri Bakanlığından",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-9.pdf",
    "source": "Resmî Gazete (Çeşitli İlanlar)",
    "date": "2026-12-25",
@@ -10406,6 +10382,30 @@
     "mine": false,
     "lisans": false
    }
+  },
+  {
+   "key": "memuralim-erzin belediyesi 47 gecici isci alimi yapacak beden iscisi ve sofor kadrolari",
+   "title": "Erzin Belediyesi 47 Geçici İşçi Alımı Yapacak: Beden İşçisi ve Şoför Kadroları",
+   "url": "https://memuralim.com.tr/ilanlar/erzin-belediyesi-47-gecici-isci-alimi-yapacak-beden-iscisi-ve-sofor-kadrolari/",
+   "source": "memuralim",
+   "date": "2026-12-23",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "memuralim-saglik bakanligi 8 939 surekli isci alimi 2026 basvurular basladi",
+   "title": "Sağlık Bakanlığı 8.939 Sürekli İşçi Alımı 2026: Başvurular Başladı!",
+   "url": "https://memuralim.com.tr/ilanlar/saglik-bakanligi-8-939-surekli-isci-alimi-2026-basvurular-basladi/",
+   "source": "memuralim",
+   "date": "2026-12-22",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
   }
  ],
  "sources": [
@@ -10416,7 +10416,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 74,
-   "lastScanLabel": "25.12 15:14",
+   "lastScanLabel": "25.12 15:28",
    "note": "66 ilanın ayrıntısı okundu, 8 okunamadı"
   },
   {
@@ -10426,7 +10426,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "25.12 15:14",
+   "lastScanLabel": "25.12 15:28",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -10436,7 +10436,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "25.12 15:14",
+   "lastScanLabel": "25.12 15:28",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -10445,8 +10445,8 @@
    "name": "Resmî Gazete – Çeşitli İlanlar",
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
-   "found": 26,
-   "lastScanLabel": "25.12 15:14",
+   "found": 0,
+   "lastScanLabel": "25.12 15:28",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -10455,8 +10455,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 7,
-   "lastScanLabel": "25.12 15:14",
+   "found": 6,
+   "lastScanLabel": "25.12 15:28",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10466,7 +10466,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "25.12 15:14",
+   "lastScanLabel": "25.12 15:28",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10525,17 +10525,17 @@
    "name": "Tarama hataları",
    "url": "",
    "kind": "Bilgi",
-   "found": 1,
-   "lastScanLabel": "25.12 15:14",
-   "note": "memurlar.net liste: HTTP Error 403: Forbidden"
+   "found": 2,
+   "lastScanLabel": "25.12 15:28",
+   "note": "memurlar.net liste: HTTP Error 403: Forbidden | Resmî Gazete: The read operation timed out"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-25T15:14:38+03:00",
-  "lastRunLabel": "25.12.2026 15:14",
+  "lastRun": "2026-12-25T15:28:20+03:00",
+  "lastRunLabel": "25.12.2026 15:28",
   "nextRunLabel": "26.12 08:30 civarı",
-  "summary": "116 ilan takipte · tam uygun 0 · kısmen 11\n\n🗂 Resmî portallarda 1 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Şırnak Üniversitesi – 16 sözleşmeli personel alacak · 17 gün · aç\n\n4 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "summary": "116 ilan takipte · tam uygun 0 · kısmen 11\n\n🗂 Resmî portallarda 1 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Şırnak Üniversitesi – 16 sözleşmeli personel alacak · 17 gün · aç\n\n4 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 2 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Telegram'a gönderilemedi: Telegram: The read operation timed out"
+  "notify": "Telegram özeti gönderildi."
  }
 }

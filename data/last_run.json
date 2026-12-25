@@ -1,5 +1,5 @@
 {
- "time": "2026-12-25T15:14:38+03:00",
+ "time": "2026-12-25T15:28:20+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
@@ -61,10 +61,10 @@
  "soon": 0,
  "applied": 0,
  "tracked": 0,
- "sent": false,
+ "sent": true,
  "errors": [
   "memurlar.net liste: HTTP Error 403: Forbidden",
-  "Telegram: The read operation timed out"
+  "Resmî Gazete: The read operation timed out"
  ],
  "ok": true
 }
