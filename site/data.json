@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:54:58+03:00",
+ "generatedAt": "2026-12-26T14:44:16+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -1584,7 +1584,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "yurtdisi-turkler-ve-akraba-topluluklar-11-sozlesmeli-alan-uzmani-alimi-20261202",
@@ -1668,7 +1668,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "canakkale-onsekiz-mart-universitesi-2-sozlesmeli-personel-alimi-20261211",
@@ -1741,7 +1741,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "kiyi-emniyeti-genel-mudurlugu-2-surekli-isci-alimi-20261221",
@@ -1837,7 +1837,7 @@
     }
    ],
    "addedAt": "2026-12-22",
-   "archived": false
+   "archived": true
   },
   {
    "id": "akseki-belediye-baskanligi-1-memur-alimi-20261221",
@@ -1927,7 +1927,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "mudurnu-belediye-baskanligi-1-sozlesmeli-personel-alimi-20261214",
@@ -2023,7 +2023,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "turkiye-su-enstitusu-1-alimi-20261126",
@@ -2122,148 +2122,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "T.c.devlet Demiryolları İşletmesi Genel Müdürlüğü",
-   "position": "77 sürekli işçi alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 77,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-25",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    },
-    {
-     "name": "Kariyer Kapısı (resmî)",
-     "url": "https://statik.iskur.gov.tr/docs/kamu_isci_ilanlarina_basvuru_rehberi.pdf"
-    }
-   ],
-   "id": "kamuilan-t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-77-surekli-20261225",
-   "addedAt": "2026-12-21",
-   "archived": false
-  },
-  {
-   "institution": "Marmara Üniversitesi",
-   "position": "3 sözleşmeli personel alacak",
-   "kadro": "4/B sözleşmeli",
-   "code": "İlanda belirtilmemiş",
-   "count": 3,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-11",
-   "endDate": "2026-12-25",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    },
-    {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani"
-    }
-   ],
-   "id": "kamuilan-marmara-universitesi-3-sozlesmeli-personel-alacak-20261225",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "id": "kamuilan-akseki-belediye-baskanligi-1-memur-alacak-20261225",
-   "institution": "Akseki Belediye Başkanlığı",
-   "position": "1 memur alacak",
-   "kadro": "Belediye",
-   "code": "İlanda belirtilmemiş",
-   "count": 1,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-25",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    },
-    {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.ilan.gov.tr/ilan/2283081/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akseki-belediye-baskanligi-memur-alim-ilani"
-    },
-    {
-     "name": "İŞKUR (resmî)",
-     "url": "https://www.iskur.gov.tr/medya/st5kxr5x/antalya-akseki-belediyesi-memur-al%C4%B1m-ilan%C4%B1-25122026.pdf"
-    }
-   ],
-   "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "memurlar-87233",
@@ -2305,7 +2164,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "memurlar-87211",
@@ -2347,7 +2206,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "aile-ve-sosyal-hizmetler-bakanligi-2828-sayili-kanun-kapsaminda-2026-aralik-donemi-kura-il",
@@ -2412,7 +2271,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "doga-koruma-ve-milli-parklar-genel-mudurlugu-8-sozlesmeli-bilisim-personeli-alimi-20261217",
@@ -2718,6 +2577,10 @@
     {
      "name": "ilan.gov.tr (resmî)",
      "url": "https://www.ilan.gov.tr/ilan/2333795/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-8-939-surekli-isci-alacak"
+    },
+    {
+     "name": "Kariyer Kapısı (resmî)",
+     "url": "https://statik.iskur.gov.tr/docs/kamu_isci_ilanlarina_basvuru_rehberi.pdf"
     }
    ],
    "addedAt": "2026-12-22",
@@ -2793,7 +2656,7 @@
     },
     {
      "name": "Kariyer Kapısı (resmî)",
-     "url": "https://personeltemin.msb.gov.tr/Genel/HVLDokuman/DosyaIndir?pDosyaNo=3983&pDokKayitNo=2891"
+     "url": "https://personeltemin.msb.gov.tr/Genel/HVLDokuman/DosyaIndir?pDosyaNo=3990&pDokKayitNo=2900"
     }
    ],
    "addedAt": "2026-12-17",
@@ -6422,7 +6285,7 @@
     },
     {
      "name": "Kariyer Kapısı (resmî)",
-     "url": "https://www.tcdd.gov.tr/duyurular/tc-devlet-demiryollari-isletmesi-genel-mudurlugu-mufettis-yardimciligi-giris-sinavi-duyurusu"
+     "url": "https://static.tcdd.gov.tr/webfiles/userfiles/files/genel/kkk.pdf"
     }
    ],
    "id": "kamuilan-t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-3-mufettis-20270108",
@@ -7186,48 +7049,6 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "id": "ilangov-tcdd-isletmesi-genel-mudurlugu-tcdd-isletmesi-genel-mudurlug-20270114",
-   "institution": "Tcdd İşletmesi Genel Müdürlüğü",
-   "position": "TCDD İşletmesi Genel Müdürlüğü İşçi Alım İlanı",
-   "kadro": "4/D sürekli işçi",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": null,
-   "endDate": "2027-01-14",
-   "endTime": "10:00",
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://www.ilan.gov.tr/ilan/2332292/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd%C2%A0isletmesi%C2%A0genel%C2%A0mudurlugu-isci-alim-ilani",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "ilan.gov.tr ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "sources": [
-    {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.ilan.gov.tr/ilan/2332292/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd%C2%A0isletmesi%C2%A0genel%C2%A0mudurlugu-isci-alim-ilani"
-    }
-   ],
-   "addedAt": "2026-12-21",
    "archived": false
   },
   {
@@ -9840,6 +9661,198 @@
  ],
  "news": [
   {
+   "title": "Adalet Bakanlığından",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-1.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-adalet bakanligindan2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Milli Emlak Genel Müdürlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-2.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-cevre sehircilik ve iklim degisikligi bakanligi milli emlak genel mudurlugunden2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Sağlık Bakanlığı Sağlık Yatırımları Genel Müdürlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-3.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-saglik bakanligi saglik yatirimlari genel mudurlugunden2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Tarım ve Orman Bakanlığı Orman Genel Müdürlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-4.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-tarim ve orman bakanligi orman genel mudurlugunden2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Adalet Bakanlığından",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-5.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-adalet bakanligindan2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yapı İşleri Genel Müdürlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-6.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-cevre sehircilik ve iklim degisikligi bakanligi yapi isleri genel mudurlugunden2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Iğdır Üniversitesi Rektörlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-7.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-igdir universitesi rektorlugunden2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-8.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-milli egitim bakanligi destek hizmetleri genel mudurlugunden2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Koç Üniversitesi Rektörlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-9.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-koc universitesi rektorlugunden2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-10.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-ihsan dogramaci bilkent universitesi rektorlugunden2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Erzurum İli Pazaryolu Belediye Başkanlığından",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-11.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-erzurum ili pazaryolu belediye baskanligindan2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "İzmir İli Dikili Belediye Başkanlığından",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-12.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-izmir ili dikili belediye baskanligindan2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Tekirdağ Büyükşehir Belediye Başkanlığından",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-13.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-tekirdag buyuksehir belediye baskanligindan2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Avrasya Üniversitesi Rektörlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-14.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-avrasya universitesi rektorlugunden2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Konya Teknik Üniversitesi Rektörlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-15.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-konya teknik universitesi rektorlugunden2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Kültür ve Turizm Bakanlığından",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-16.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-26",
+   "key": "rg-kultur ve turizm bakanligindan2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
    "key": "işinolsa-bugun 8 kurumdan 272 personel ve memur alimi ilani geldi 25 aralik 2026",
    "title": "Bugün 8 Kurumdan 272 Personel ve Memur Alımı İlanı Geldi! 25 Aralık 2026",
    "url": "https://www.isinolsa.com/bugun-8-kurumdan-272-personel-ve-memur-alimi-ilani-geldi-25-aralik-2026/",
@@ -10272,6 +10285,30 @@
    }
   },
   {
+   "key": "işinolsa-2027 bekci alimi yapilacak mi kpss yas ve mezuniyet sartlari neler",
+   "title": "2027 Bekçi Alımı Yapılacak mı? KPSS, Yaş ve Mezuniyet Şartları Neler?",
+   "url": "https://www.isinolsa.com/2027-bekci-alimi-yapilacak-mi-kpss-yas-ve-mezuniyet-sartlari-neler/",
+   "source": "işinolsa",
+   "date": "2026-12-25",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "key": "işinolsa-hastanelere ve ozele 10 bin 829 guvenlik ve temizlik gorevlisi alimi yapiliyor ilanlar geldi",
+   "title": "Hastanelere ve Özele 10 Bin 829 Güvenlik ve Temizlik Görevlisi Alımı Yapılıyor! İlanlar Geldi",
+   "url": "https://www.isinolsa.com/iskur-guvenlik-ve-temizlik-personeli-alimi/",
+   "source": "işinolsa",
+   "date": "2026-12-25",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
    "key": "işinolsa-ilk arabasini alacaklara mujde daha ucuz togg geliyor bakan tarih verdi",
    "title": "İlk Arabasını Alacaklara Müjde: Daha Ucuz Togg Geliyor, Bakan Tarih Verdi",
    "url": "https://www.isinolsa.com/ilk-arabasini-alacaklara-mujde-daha-ucuz-togg-geliyor-bakan-tarih-verdi/",
@@ -10582,222 +10619,6 @@
     "mine": false,
     "lisans": true
    }
-  },
-  {
-   "key": "işinolsa-cevre bakanligi ve tkgm 873 memur alimi taban kpss puani kac olacak",
-   "title": "Çevre Bakanlığı ve TKGM 873 Memur Alımı Taban KPSS Puanı Kaç Olacak?",
-   "url": "https://www.isinolsa.com/cevre-bakanligi-ve-tkgm-873-memur-alimi-taban-kpss-puani-kac-olacak/",
-   "source": "işinolsa",
-   "date": "2026-12-24",
-   "flags": {
-    "any": true,
-    "mine": false,
-    "lisans": true
-   }
-  },
-  {
-   "title": "Adalet Bakanlığından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-1.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-adalet bakanligindan2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Nuh Naci Yazgan Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-2.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-nuh naci yazgan universitesi rektorlugunden2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Mersin Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-3.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-mersin universitesi rektorlugunden2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Tabiat Varlıklarını Koruma Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-4.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-cevre sehircilik ve iklim degisikligi bakanligi tabiat varliklarini koruma genel2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-5.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-milli egitim bakanligi destek hizmetleri genel mudurlugunden2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Milli Eğitim Bakanlığı Ortaöğretim Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-6.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-milli egitim bakanligi ortaogretim genel mudurlugunden2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Milli Eğitim Bakanlığı Temel Eğitim Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-7.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-milli egitim bakanligi temel egitim genel mudurlugunden2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Tarım ve Orman Bakanlığı Devlet Su İşleri Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-8.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-tarim ve orman bakanligi devlet su isleri genel mudurlugunden2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Ankara Büyükşehir Belediye Başkanlığı BELKA Ankara Katı Atıkları Ayıklama Enerji Değerlendirme Bilgisayar İnşaat Nakliyat ve Taahhüt Yemek Sanayi ve Ticaret A.Ş. Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-9.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-ankara buyuksehir belediye baskanligi belka ankara kati atiklari ayiklama enerji2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Necmettin Erbakan Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-10.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-necmettin erbakan universitesi rektorlugunden2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Balıkesir Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-11.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-balikesir universitesi rektorlugunden2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Sağlık Bilimleri Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-12.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-23",
-   "key": "rg-saglik bilimleri universitesi rektorlugunden2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-5 kurumda 55 memur ve personel alimi icin bugun son gun",
-   "title": "5 Kurumda 55 Memur ve Personel Alımı İçin Bugün Son Gün",
-   "url": "https://www.isinolsa.com/5-kurumda-55-memur-ve-personel-alimi-icin-bugun-son-gun/",
-   "source": "işinolsa",
-   "date": "2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
-  },
-  {
-   "key": "işinolsa-ptt de 8 bin 662 personele nakil ayi mudurler hangi kadroya atanacak",
-   "title": "PTT’de 8 Bin 662 Personele Nakil Ayı: Müdürler Hangi Kadroya Atanacak?",
-   "url": "https://www.isinolsa.com/pttde-8-bin-662-personele-nakil-ayi-mudurler-hangi-kadroya-atanacak/",
-   "source": "işinolsa",
-   "date": "2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-ashb 2027 yili 7 bin personel alimi alanlari aciklandi lise on lisans ve lisans",
-   "title": "ASHB 2027 Yılı 7 Bin Personel Alımı Alanları Açıklandı! Lise, Ön Lisans ve Lisans",
-   "url": "https://www.isinolsa.com/ashb-2027-yili-7-bin-personel-alimi-alanlari-aciklandi-lise-on-lisans-ve-lisans/",
-   "source": "işinolsa",
-   "date": "2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
-  },
-  {
-   "key": "işinolsa-turkiye ilac ve tibbi cihaz kurumu 15 personel alimi yapiyor",
-   "title": "Türkiye İlaç ve Tıbbi Cihaz Kurumu 15 Personel Alımı Yapıyor",
-   "url": "https://www.isinolsa.com/turkiye-ilac-ve-tibbi-cihaz-kurumu-15-personel-alimi-yapiyor/",
-   "source": "işinolsa",
-   "date": "2026-12-23",
-   "flags": {
-    "any": true,
-    "mine": false,
-    "lisans": true
-   }
-  },
-  {
-   "key": "işinolsa-sifir otomobil alacaklar dikkat bayilerde zararina satis aciklamasi",
-   "title": "Sıfır Otomobil Alacaklar Dikkat! Bayilerde Zararına Satış Açıklaması",
-   "url": "https://www.isinolsa.com/sifir-otomobil-alacaklar-dikkat-bayilerde-zararina-satis-aciklamasi/",
-   "source": "işinolsa",
-   "date": "2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
   }
  ],
  "sources": [
@@ -10807,9 +10628,9 @@
    "name": "kpss.digital (lisans ilanları)",
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
-   "found": 83,
-   "lastScanLabel": "25.12 23:54",
-   "note": "75 ilanın ayrıntısı okundu, 8 okunamadı"
+   "found": 75,
+   "lastScanLabel": "26.12 14:44",
+   "note": "68 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
    "id": "memurlar",
@@ -10818,7 +10639,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "25.12 23:54",
+   "lastScanLabel": "26.12 14:44",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -10828,7 +10649,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "25.12 23:54",
+   "lastScanLabel": "26.12 14:44",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -10837,8 +10658,8 @@
    "name": "Resmî Gazete – Çeşitli İlanlar",
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
-   "found": 26,
-   "lastScanLabel": "25.12 23:54",
+   "found": 16,
+   "lastScanLabel": "26.12 14:44",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -10848,7 +10669,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 3,
-   "lastScanLabel": "25.12 23:54",
+   "lastScanLabel": "26.12 14:44",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10858,7 +10679,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "25.12 23:54",
+   "lastScanLabel": "26.12 14:44",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10867,9 +10688,9 @@
    "name": "Kamu İlan Portalı",
    "url": "https://kamuilan.sbb.gov.tr/",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
-   "found": 184,
-   "lastScanLabel": "25.12 14:59",
-   "note": "12 ilan eklendi, 99 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 2 ilanın yalnızca başlığı ve tarihi okunabildi."
+   "found": 166,
+   "lastScanLabel": "26.12 14:30",
+   "note": "9 ilan eklendi, 86 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 1 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
    "id": "tr-kariyerkapisi",
@@ -10877,9 +10698,9 @@
    "name": "Kariyer Kapısı",
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
-   "found": 44,
-   "lastScanLabel": "25.12 14:59",
-   "note": "8 ilan eklendi, 29 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
+   "found": 40,
+   "lastScanLabel": "26.12 14:30",
+   "note": "8 ilan eklendi, 25 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   },
   {
    "id": "tr-iskur",
@@ -10887,9 +10708,9 @@
    "name": "İŞKUR kamu memur ilanları",
    "url": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
-   "found": 33,
-   "lastScanLabel": "25.12 14:59",
-   "note": "9 ilan eklendi, 24 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 9 ilanın yalnızca başlığı ve tarihi okunabildi."
+   "found": 28,
+   "lastScanLabel": "26.12 14:30",
+   "note": "9 ilan eklendi, 19 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 9 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
    "id": "tr-ilangov",
@@ -10897,9 +10718,9 @@
    "name": "ilan.gov.tr – Kamu Personel Alım ve Sınavları",
    "url": "https://www.ilan.gov.tr/ilan/tum-ilanlar/personel-alimi?ats=5",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
-   "found": 75,
-   "lastScanLabel": "25.12 14:59",
-   "note": "11 ilan eklendi, 32 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
+   "found": 68,
+   "lastScanLabel": "26.12 14:30",
+   "note": "10 ilan eklendi, 27 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   },
   {
    "id": "tr-yerel",
@@ -10908,7 +10729,7 @@
    "url": "https://yerelyonetimler.csb.gov.tr/duyurular",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 12,
-   "lastScanLabel": "25.12 14:59",
+   "lastScanLabel": "26.12 14:30",
    "note": "0 ilan eklendi, 0 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   },
   {
@@ -10918,16 +10739,16 @@
    "url": "",
    "kind": "Bilgi",
    "found": 1,
-   "lastScanLabel": "25.12 23:54",
+   "lastScanLabel": "26.12 14:44",
    "note": "memurlar.net liste: HTTP Error 403: Forbidden"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-25T23:54:58+03:00",
-  "lastRunLabel": "25.12.2026 23:54",
-  "nextRunLabel": "26.12 08:30 civarı",
-  "summary": "118 ilan takipte · tam uygun 0 · kısmen 10\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n9 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "lastRun": "2026-12-26T14:44:16+03:00",
+  "lastRunLabel": "26.12.2026 14:44",
+  "nextRunLabel": "27.12 08:30 civarı",
+  "summary": "105 ilan takipte · tam uygun 0 · kısmen 10\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Bugünün Telegram özeti daha önce gönderildi."
+  "notify": "Telegram özeti gönderildi."
  }
 }
