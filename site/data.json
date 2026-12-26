@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T14:44:16+03:00",
+ "generatedAt": "2026-12-26T14:49:44+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -9662,7 +9662,7 @@
  "news": [
   {
    "title": "Adalet Bakanlığından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-1.pdf",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-5.pdf",
    "source": "Resmî Gazete (Çeşitli İlanlar)",
    "date": "2026-12-26",
    "key": "rg-adalet bakanligindan2026-12-26",
@@ -9702,18 +9702,6 @@
    "source": "Resmî Gazete (Çeşitli İlanlar)",
    "date": "2026-12-26",
    "key": "rg-tarim ve orman bakanligi orman genel mudurlugunden2026-12-26",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Adalet Bakanlığından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-5.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-26",
-   "key": "rg-adalet bakanligindan2026-12-26",
    "flags": {
     "any": false,
     "mine": false,
@@ -10619,6 +10607,18 @@
     "mine": false,
     "lisans": true
    }
+  },
+  {
+   "key": "memuralim-ezine belediyesi 4 daimi isci alimi yapacak engelli isci ve bilgi islem destek uzmani",
+   "title": "Ezine Belediyesi 4 Daimi İşçi Alımı Yapacak: Engelli İşçi ve Bilgi İşlem Destek Uzmanı",
+   "url": "https://memuralim.com.tr/ilanlar/ezine-belediyesi-4-daimi-isci-alimi-yapacak-engelli-isci-ve-bilgi-islem-destek-uzmani/",
+   "source": "memuralim",
+   "date": "2026-12-23",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
   }
  ],
  "sources": [
@@ -10629,7 +10629,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 75,
-   "lastScanLabel": "26.12 14:44",
+   "lastScanLabel": "26.12 14:49",
    "note": "68 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -10639,7 +10639,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "26.12 14:44",
+   "lastScanLabel": "26.12 14:49",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -10649,7 +10649,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "26.12 14:44",
+   "lastScanLabel": "26.12 14:49",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -10659,7 +10659,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 16,
-   "lastScanLabel": "26.12 14:44",
+   "lastScanLabel": "26.12 14:49",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -10669,7 +10669,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 3,
-   "lastScanLabel": "26.12 14:44",
+   "lastScanLabel": "26.12 14:49",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10679,7 +10679,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "26.12 14:44",
+   "lastScanLabel": "26.12 14:49",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10739,16 +10739,16 @@
    "url": "",
    "kind": "Bilgi",
    "found": 1,
-   "lastScanLabel": "26.12 14:44",
+   "lastScanLabel": "26.12 14:49",
    "note": "memurlar.net liste: HTTP Error 403: Forbidden"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-26T14:44:16+03:00",
-  "lastRunLabel": "26.12.2026 14:44",
+  "lastRun": "2026-12-26T14:49:44+03:00",
+  "lastRunLabel": "26.12.2026 14:49",
   "nextRunLabel": "27.12 08:30 civarı",
   "summary": "105 ilan takipte · tam uygun 0 · kısmen 10\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Telegram özeti gönderildi."
+  "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
 }
