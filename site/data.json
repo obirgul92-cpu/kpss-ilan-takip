@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:56:13+03:00",
+ "generatedAt": "2026-12-26T20:45:38+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -9841,6 +9841,18 @@
    }
   },
   {
+   "key": "memuralim-tarsus imar 100 daimi isci alimi yapacak basvurular 26 aralik ta basliyor",
+   "title": "Tarsus İmar 100 Daimi İşçi Alımı Yapacak: Başvurular 26 Aralık’ta Başlıyor",
+   "url": "https://memuralim.com.tr/ilanlar/tarsus-imar-100-daimi-isci-alimi/",
+   "source": "memuralim",
+   "date": "2026-12-26",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
    "key": "işinolsa-bugun 8 kurumdan 272 personel ve memur alimi ilani geldi 25 aralik 2026",
    "title": "Bugün 8 Kurumdan 272 Personel ve Memur Alımı İlanı Geldi! 25 Aralık 2026",
    "url": "https://www.isinolsa.com/bugun-8-kurumdan-272-personel-ve-memur-alimi-ilani-geldi-25-aralik-2026/",
@@ -10297,6 +10309,30 @@
    }
   },
   {
+   "key": "işinolsa-saraykent belediyesi 5 itfaiye eri alacak kpss 55 ve 60 boy kilo tablosu ve maas bilgisi",
+   "title": "Saraykent Belediyesi 5 İtfaiye Eri Alacak! KPSS 55 ve 60, Boy Kilo Tablosu ve Maaş Bilgisi",
+   "url": "https://www.isinolsa.com/saraykent-belediyesi-5-itfaiye-eri-alacak-kpss-55-ve-60-boy-kilo-tablosu-ve-maas-bilgisi/",
+   "source": "işinolsa",
+   "date": "2026-12-25",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-tekirdag buyuksehir belediyesi 12 muhendis memur alacak kpss taban puani 70",
+   "title": "Tekirdağ Büyükşehir Belediyesi 12 Mühendis Memur Alacak! KPSS Taban Puanı 70",
+   "url": "https://www.isinolsa.com/tekirdag-buyuksehir-belediyesi-12-muhendis-memur-alacak-kpss-taban-puani-70/",
+   "source": "işinolsa",
+   "date": "2026-12-25",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
    "key": "işinolsa-ilk arabasini alacaklara mujde daha ucuz togg geliyor bakan tarih verdi",
    "title": "İlk Arabasını Alacaklara Müjde: Daha Ucuz Togg Geliyor, Bakan Tarih Verdi",
    "url": "https://www.isinolsa.com/ilk-arabasini-alacaklara-mujde-daha-ucuz-togg-geliyor-bakan-tarih-verdi/",
@@ -10583,42 +10619,6 @@
     "mine": false,
     "lisans": false
    }
-  },
-  {
-   "key": "işinolsa-kpss 2026 2 ile 26 universiteye 1178 memur aliminda son gun",
-   "title": "KPSS 2026/2 ile 26 Üniversiteye 1178 Memur Alımında Son Gün!",
-   "url": "https://www.isinolsa.com/kpss-2026-2-ile-26-universiteye-1178-memur-aliminda-son-gun/",
-   "source": "işinolsa",
-   "date": "2026-12-24",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
-  },
-  {
-   "key": "işinolsa-teias ve tcdd 512 memur aliminda son gun",
-   "title": "TEİAŞ ve TCDD 512 Memur Alımında Son Gün!",
-   "url": "https://www.isinolsa.com/teias-ve-tcdd-512-memur-aliminda-son-gun/",
-   "source": "işinolsa",
-   "date": "2026-12-24",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
-  },
-  {
-   "key": "memuralim-ezine belediyesi 4 daimi isci alimi yapacak engelli isci ve bilgi islem destek uzmani",
-   "title": "Ezine Belediyesi 4 Daimi İşçi Alımı Yapacak: Engelli İşçi ve Bilgi İşlem Destek Uzmanı",
-   "url": "https://memuralim.com.tr/ilanlar/ezine-belediyesi-4-daimi-isci-alimi-yapacak-engelli-isci-ve-bilgi-islem-destek-uzmani/",
-   "source": "memuralim",
-   "date": "2026-12-23",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
   }
  ],
  "sources": [
@@ -10629,7 +10629,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 75,
-   "lastScanLabel": "26.12 18:56",
+   "lastScanLabel": "26.12 20:45",
    "note": "68 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -10639,7 +10639,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "26.12 18:56",
+   "lastScanLabel": "26.12 20:45",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -10649,7 +10649,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "26.12 18:56",
+   "lastScanLabel": "26.12 20:45",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -10659,7 +10659,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 16,
-   "lastScanLabel": "26.12 18:56",
+   "lastScanLabel": "26.12 20:45",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -10668,8 +10668,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 3,
-   "lastScanLabel": "26.12 18:56",
+   "found": 4,
+   "lastScanLabel": "26.12 20:45",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10679,7 +10679,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "26.12 18:56",
+   "lastScanLabel": "26.12 20:45",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -10739,13 +10739,13 @@
    "url": "",
    "kind": "Bilgi",
    "found": 1,
-   "lastScanLabel": "26.12 18:56",
+   "lastScanLabel": "26.12 20:45",
    "note": "memurlar.net liste: HTTP Error 403: Forbidden"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-26T18:56:13+03:00",
-  "lastRunLabel": "26.12.2026 18:56",
+  "lastRun": "2026-12-26T20:45:38+03:00",
+  "lastRunLabel": "26.12.2026 20:45",
   "nextRunLabel": "27.12 08:30 civarı",
   "summary": "105 ilan takipte · tam uygun 0 · kısmen 10\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
