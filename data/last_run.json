@@ -1,5 +1,5 @@
 {
- "time": "2026-12-27T21:08:48+03:00",
+ "time": "2026-12-27T23:08:25+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
@@ -63,7 +63,8 @@
  "tracked": 0,
  "sent": false,
  "errors": [
-  "memurlar.net liste: HTTP Error 403: Forbidden"
+  "memurlar.net liste: HTTP Error 403: Forbidden",
+  "memuralim: <urlopen error [Errno -3] Temporary failure in name resolution>"
  ],
  "ok": true
 }
