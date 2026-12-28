@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T00:55:57+03:00",
+ "generatedAt": "2026-12-29T01:46:43+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -9336,6 +9336,30 @@
    }
   },
   {
+   "key": "işinolsa-2026 dusuk kpss puani ile 50 55 60 65 70 memur personel alimi lise on lisans ve lisans",
+   "title": "2026 Düşük KPSS Puanı İle ( 50-55-60-65-70 ) Memur Personel Alımı! Lise, Ön Lisans ve Lisans",
+   "url": "https://www.isinolsa.com/dusuk-kpss-puani-ile-memur-personel-alimi/",
+   "source": "işinolsa",
+   "date": "2026-12-28",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-milli saraylar 70 kpss puani ile 10 memur alimi yapacak 3 farkli alanda",
+   "title": "Milli Saraylar 70 KPSS Puanı ile 10 Memur Alımı Yapacak! 3 Farklı Alanda",
+   "url": "https://www.isinolsa.com/milli-saraylar-70-kpss-puani-ile-10-memur-alimi-yapacak-3-farkli-alanda/",
+   "source": "işinolsa",
+   "date": "2026-12-28",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
    "title": "Adalet Bakanlığından",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4-1.pdf",
    "source": "Resmî Gazete (Çeşitli İlanlar)",
@@ -9814,30 +9838,6 @@
     "mine": false,
     "lisans": false
    }
-  },
-  {
-   "key": "işinolsa-saglik bakanligi isci alimina basvuranlar dikkat iskur basvurunuzu kontrol edin",
-   "title": "Sağlık Bakanlığı İşçi Alımına Başvuranlar Dikkat! İŞKUR Başvurunuzu Kontrol Edin",
-   "url": "https://www.isinolsa.com/saglik-bakanligi-isci-alimina-basvuranlar-dikkat-iskur-basvurunuzu-kontrol-edin/",
-   "source": "işinolsa",
-   "date": "2026-12-25",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-icisleri bakanligi 10 stajyer kontrolor alimi yapacak",
-   "title": "İçişleri Bakanlığı 10 Stajyer Kontrolör Alımı Yapacak",
-   "url": "https://www.isinolsa.com/icisleri-bakanligi-10-stajyer-kontrolor-alimi-yapacak/",
-   "source": "işinolsa",
-   "date": "2026-12-25",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": true
-   }
   }
  ],
  "sources": [
@@ -9848,7 +9848,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 66,
-   "lastScanLabel": "29.12 00:55",
+   "lastScanLabel": "29.12 01:46",
    "note": "59 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -9858,7 +9858,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "29.12 00:55",
+   "lastScanLabel": "29.12 01:46",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -9868,7 +9868,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "29.12 00:55",
+   "lastScanLabel": "29.12 01:46",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -9878,7 +9878,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 23,
-   "lastScanLabel": "29.12 00:55",
+   "lastScanLabel": "29.12 01:46",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -9887,8 +9887,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 5,
-   "lastScanLabel": "29.12 00:55",
+   "found": 6,
+   "lastScanLabel": "29.12 01:46",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9898,7 +9898,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "29.12 00:55",
+   "lastScanLabel": "29.12 01:46",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9958,16 +9958,16 @@
    "url": "",
    "kind": "Bilgi",
    "found": 1,
-   "lastScanLabel": "29.12 00:55",
+   "lastScanLabel": "29.12 01:46",
    "note": "memurlar.net liste: HTTP Error 403: Forbidden"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-29T00:55:57+03:00",
-  "lastRunLabel": "29.12.2026 00:55",
+  "lastRun": "2026-12-29T01:46:43+03:00",
+  "lastRunLabel": "29.12.2026 01:46",
   "nextRunLabel": "30.12 08:30 civarı",
   "summary": "79 ilan takipte · tam uygun 1 · kısmen 2\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n7 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Telegram özeti gönderildi."
+  "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
 }
