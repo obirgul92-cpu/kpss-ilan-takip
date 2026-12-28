@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T20:46:38+03:00",
+ "generatedAt": "2026-12-28T23:23:36+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -9479,7 +9479,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 74,
-   "lastScanLabel": "28.12 20:46",
+   "lastScanLabel": "28.12 23:23",
    "note": "67 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -9489,7 +9489,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "28.12 20:46",
+   "lastScanLabel": "28.12 23:23",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -9499,7 +9499,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "28.12 20:46",
+   "lastScanLabel": "28.12 23:23",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -9509,7 +9509,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 8,
-   "lastScanLabel": "28.12 20:46",
+   "lastScanLabel": "28.12 23:23",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -9519,7 +9519,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 5,
-   "lastScanLabel": "28.12 20:46",
+   "lastScanLabel": "28.12 23:23",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9529,7 +9529,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "28.12 20:46",
+   "lastScanLabel": "28.12 23:23",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9589,13 +9589,13 @@
    "url": "",
    "kind": "Bilgi",
    "found": 1,
-   "lastScanLabel": "28.12 20:46",
+   "lastScanLabel": "28.12 23:23",
    "note": "memurlar.net liste: HTTP Error 403: Forbidden"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-28T20:46:38+03:00",
-  "lastRunLabel": "28.12.2026 20:46",
+  "lastRun": "2026-12-28T23:23:36+03:00",
+  "lastRunLabel": "28.12.2026 23:23",
   "nextRunLabel": "29.12 08:30 civarı",
   "summary": "83 ilan takipte · tam uygun 1 · kısmen 2\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n5 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
