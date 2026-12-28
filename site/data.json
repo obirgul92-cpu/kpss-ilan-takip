@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T17:36:11+03:00",
+ "generatedAt": "2026-12-28T17:41:23+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -8667,6 +8667,18 @@
    }
   },
   {
+   "key": "işinolsa-turkseker isci aliminda sgk meslek kodu sarti 203 kontenjan icin deneyim isteniyor",
+   "title": "TÜRKŞEKER İşçi Alımında SGK Meslek Kodu Şartı! 203 Kontenjan İçin Deneyim İsteniyor",
+   "url": "https://www.isinolsa.com/turkseker-isci-aliminda-sgk-meslek-kodu-sarti-203-kontenjan-icin-deneyim-isteniyor/",
+   "source": "işinolsa",
+   "date": "2026-12-28",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
    "title": "Adalet Bakanlığından",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4-1.pdf",
    "source": "Resmî Gazete (Çeşitli İlanlar)",
@@ -9457,18 +9469,6 @@
     "mine": false,
     "lisans": false
    }
-  },
-  {
-   "title": "Türkiye Cumhuriyet Merkez Bankasından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-26.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-25",
-   "key": "rg-turkiye cumhuriyet merkez bankasindan2026-12-25",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
   }
  ],
  "sources": [
@@ -9479,7 +9479,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 74,
-   "lastScanLabel": "28.12 17:36",
+   "lastScanLabel": "28.12 17:41",
    "note": "67 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -9489,7 +9489,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "28.12 17:36",
+   "lastScanLabel": "28.12 17:41",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -9498,8 +9498,8 @@
    "name": "ÖSYM KPSS duyuruları",
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
-   "found": 2,
-   "lastScanLabel": "28.12 17:36",
+   "found": 0,
+   "lastScanLabel": "28.12 17:41",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -9509,7 +9509,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 8,
-   "lastScanLabel": "28.12 17:36",
+   "lastScanLabel": "28.12 17:41",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -9518,8 +9518,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 4,
-   "lastScanLabel": "28.12 17:36",
+   "found": 5,
+   "lastScanLabel": "28.12 17:41",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9529,7 +9529,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "28.12 17:36",
+   "lastScanLabel": "28.12 17:41",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9589,16 +9589,16 @@
    "url": "",
    "kind": "Bilgi",
    "found": 1,
-   "lastScanLabel": "28.12 17:36",
+   "lastScanLabel": "28.12 17:41",
    "note": "memurlar.net liste: HTTP Error 403: Forbidden"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-28T17:36:11+03:00",
-  "lastRunLabel": "28.12.2026 17:36",
+  "lastRun": "2026-12-28T17:41:23+03:00",
+  "lastRunLabel": "28.12.2026 17:41",
   "nextRunLabel": "29.12 08:30 civarı",
-  "summary": "83 ilan takipte · tam uygun 1 · kısmen 2\n\n🏛 ÖSYM duyurusu\n• KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Sonuçları Açıklandı\n• KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler\n\n📰 Haberlerde: bölüm şartı olmayan ya da bölümünü anan ilanlar\n• KPSS 2026/2 Merkezi Atamada En Düşük Puan 68 Oldu: Kadroda Yüksek Lisans Şartı Vardı (işinolsa)\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nUşak Üniversitesi – 15 sözleşmeli personel alacak\n✅ Tam uygun · 14 gün kaldı · P3/P94/P93 ≥ 70 · bölüm şartı yok\n\n\n5 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "summary": "83 ilan takipte · tam uygun 1 · kısmen 2\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n5 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Telegram özeti gönderildi."
+  "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
 }
