@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T16:48:31+03:00",
+ "generatedAt": "2026-12-29T18:46:53+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -9266,6 +9266,18 @@
    }
   },
   {
+   "key": "işinolsa-saglik bakanligi 12 bin 966 hemsire alimi kpss sartlari ve atama puanlari",
+   "title": "Sağlık Bakanlığı 12 Bin 966 Hemşire Alımı! KPSS Şartları ve Atama Puanları",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-12-bin-966-hemsire-alimi-kpss-sartlari-ve-atama-puanlari/",
+   "source": "işinolsa",
+   "date": "2026-12-29",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
    "key": "işinolsa-kpss 2026 2 merkezi atamada en dusuk puan 68 oldu kadroda yuksek lisans sarti vardi",
    "title": "KPSS 2026/2 Merkezi Atamada En Düşük Puan 68 Oldu: Kadroda Yüksek Lisans Şartı Vardı",
    "url": "https://www.isinolsa.com/kpss-2026-2-merkezi-atamada-en-dusuk-puan-68-oldu-kadroda-yuksek-lisans-sarti-vardi/",
@@ -9840,18 +9852,6 @@
     "mine": false,
     "lisans": false
    }
-  },
-  {
-   "key": "memuralim-tarsus imar 100 daimi isci alimi yapacak basvurular 26 aralik ta basliyor",
-   "title": "Tarsus İmar 100 Daimi İşçi Alımı Yapacak: Başvurular 26 Aralık’ta Başlıyor",
-   "url": "https://memuralim.com.tr/ilanlar/tarsus-imar-100-daimi-isci-alimi/",
-   "source": "memuralim",
-   "date": "2026-12-26",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
   }
  ],
  "sources": [
@@ -9862,7 +9862,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 66,
-   "lastScanLabel": "29.12 16:48",
+   "lastScanLabel": "29.12 18:46",
    "note": "59 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -9872,7 +9872,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "29.12 16:48",
+   "lastScanLabel": "29.12 18:46",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -9881,8 +9881,8 @@
    "name": "ÖSYM KPSS duyuruları",
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
-   "found": 2,
-   "lastScanLabel": "29.12 16:48",
+   "found": 0,
+   "lastScanLabel": "29.12 18:46",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -9892,7 +9892,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 23,
-   "lastScanLabel": "29.12 16:48",
+   "lastScanLabel": "29.12 18:46",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -9902,7 +9902,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 6,
-   "lastScanLabel": "29.12 16:48",
+   "lastScanLabel": "29.12 18:46",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9912,7 +9912,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "29.12 16:48",
+   "lastScanLabel": "29.12 18:46",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9967,10 +9967,10 @@
   }
  ],
  "scan": {
-  "lastRun": "2026-12-29T16:48:31+03:00",
-  "lastRunLabel": "29.12.2026 16:48",
+  "lastRun": "2026-12-29T18:46:53+03:00",
+  "lastRunLabel": "29.12.2026 18:46",
   "nextRunLabel": "30.12 08:30 civarı",
-  "summary": "79 ilan takipte · tam uygun 1 · kısmen 2\n\n🏛 ÖSYM duyurusu\n• KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması\n• KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar\n\n7 yeni ilan şartlarına uymadığı için elendi.",
+  "summary": "79 ilan takipte · tam uygun 1 · kısmen 2\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n7 yeni ilan şartlarına uymadığı için elendi.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
