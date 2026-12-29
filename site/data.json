@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T03:18:47+03:00",
+ "generatedAt": "2026-12-29T16:48:31+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -8876,6 +8876,20 @@
    "title": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşların Kadro ve Pozisyonlarına Yerleştirme Sonuçlarına İlişkin Sayısal Bilgiler",
    "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler",
    "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-29-aralik-2026-kpss-2026-3-saglik-bakanliginin-sozlesmeli-pe",
+   "date": "2026-12-29",
+   "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+   "note": "ÖSYM duyurusu"
+  },
+  {
+   "id": "osym-29-aralik-2026-kpss-2026-3-saglik-bakanliginin-sozlesmeli-po",
+   "date": "2026-12-29",
+   "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+   "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+   "note": "ÖSYM duyurusu"
   }
  ],
  "news": [
@@ -9153,6 +9167,102 @@
     "any": false,
     "mine": false,
     "lisans": false
+   }
+  },
+  {
+   "key": "işinolsa-saglik bakanligi 29 bin 61 personel alimi taban kpss puanlari kac olacak",
+   "title": "Sağlık Bakanlığı 29 Bin 61 Personel Alımı Taban KPSS Puanları Kaç Olacak?",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-taban-kpss-puanlari-kac-olacak/",
+   "source": "işinolsa",
+   "date": "2026-12-29",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-saglik bakanligi 982 buro personeli alimi 2026 mezuniyet sarti ve taban kpss puani",
+   "title": "Sağlık Bakanlığı 982 Büro Personeli Alımı 2026: Mezuniyet Şartı ve Taban KPSS Puanı",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-buro-personeli-alimlari/",
+   "source": "işinolsa",
+   "date": "2026-12-29",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-saglik bakanligi 29 bin 61 personel alimi tercih robotu yayinda kpss 2026 3",
+   "title": "Sağlık Bakanlığı 29 Bin 61 Personel Alımı Tercih Robotu Yayında! KPSS 2026/3",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-tercih-robotu-yayinda-kpss-2026-3/",
+   "source": "işinolsa",
+   "date": "2026-12-29",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-saglik bakanligi 29 bin 61 personel alimi ilani yayimlandi kpss 2026 3 tercih kilavuzu",
+   "title": "Sağlık Bakanlığı 29 Bin 61 Personel Alımı İlanı Yayımlandı! KPSS 2026/3 Tercih Kılavuzu",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-ilani-yayimlandi-kpss-2026-3-tercih-kilavuzu/",
+   "source": "işinolsa",
+   "date": "2026-12-29",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-jandarma 9 bin uzman erbas alimi mulakat yerleri aciklandi parkur nasil gecilecek",
+   "title": "Jandarma 9 Bin Uzman Erbaş Alımı Mülakat Yerleri Açıklandı! Parkur Nasıl Geçilecek?",
+   "url": "https://www.isinolsa.com/jandarma-9-bin-uzman-erbas-alimi-mulakat-yerleri-aciklandi-parkur-nasil-gecilecek/",
+   "source": "işinolsa",
+   "date": "2026-12-29",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "key": "işinolsa-memur lojmanlarina yuzde 28 e yakin zam 2027 kira bedelleri belli oldu",
+   "title": "Memur Lojmanlarına Yüzde 28’e Yakın Zam! 2027 Kira Bedelleri Belli Oldu",
+   "url": "https://www.isinolsa.com/memur-lojmanlarina-yuzde-28e-yakin-zam-2027-kira-bedelleri-belli-oldu/",
+   "source": "işinolsa",
+   "date": "2026-12-29",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "key": "memuralim-antalya kepez 30 daimi isci alimi yapacak 20 cop iscisi ve 10 sofor alinacak",
+   "title": "Antalya Kepez 30 Daimi İşçi Alımı Yapacak: 20 Çöp İşçisi ve 10 Şoför Alınacak",
+   "url": "https://memuralim.com.tr/ilanlar/antalya-kepez-belediyesi-30-daimi-isci-alimi/",
+   "source": "memuralim",
+   "date": "2026-12-29",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "key": "memuralim-hazine ve maliye bakanligi 74 uzman yardimcisi alimi yapacak basvurular ocak ayinda",
+   "title": "Hazine ve Maliye Bakanlığı 74 Uzman Yardımcısı Alımı Yapacak: Başvurular Ocak Ayında",
+   "url": "https://memuralim.com.tr/ilanlar/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alimi-yapacak-basvurular-ocak-ayinda/",
+   "source": "memuralim",
+   "date": "2026-12-29",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
    }
   },
   {
@@ -9742,102 +9852,6 @@
     "mine": false,
     "lisans": false
    }
-  },
-  {
-   "key": "işinolsa-saglik bakanliginda kpss siz isci olanlarin tayin hakki var mi 2 yil ve es durumu sarti",
-   "title": "Sağlık Bakanlığında KPSS’siz İşçi Olanların Tayin Hakkı Var mı? 2 Yıl ve Eş Durumu Şartı",
-   "url": "https://www.isinolsa.com/saglik-bakanliginda-kpsssiz-isci-olanlarin-tayin-hakki-var-mi-2-yil-ve-es-durumu-sarti/",
-   "source": "işinolsa",
-   "date": "2026-12-26",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-ikinci el otomatik alacaklar icin tamiri kolay 5 sanziman ve kullanildigi modeller",
-   "title": "İkinci El Otomatik Alacaklar İçin Tamiri Kolay 5 Şanzıman ve Kullanıldığı Modeller",
-   "url": "https://www.isinolsa.com/ikinci-el-otomatik-alacaklar-icin-tamiri-kolay-5-sanziman-ve-kullanildigi-modeller/",
-   "source": "işinolsa",
-   "date": "2026-12-26",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-3600 ek gosterge ve kadro teklifleri mecliste hangi asamada kimleri kapsiyor",
-   "title": "3600 Ek Gösterge ve Kadro Teklifleri Mecliste Hangi Aşamada? Kimleri Kapsıyor?",
-   "url": "https://www.isinolsa.com/3600-ek-gosterge-ve-kadro-teklifleri-mecliste-hangi-asamada-kimleri-kapsiyor/",
-   "source": "işinolsa",
-   "date": "2026-12-26",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-kamu iscisinin bordrosunda net 65 bin 279 tl yeni girenler ayni maasi alacak mi",
-   "title": "Kamu İşçisinin Bordrosunda Net 65 Bin 279 TL: Yeni Girenler Aynı Maaşı Alacak mı?",
-   "url": "https://www.isinolsa.com/kamu-iscisinin-bordrosunda-net-65-bin-279-tl-yeni-girenler-ayni-maasi-alacak-mi/",
-   "source": "işinolsa",
-   "date": "2026-12-26",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-bugun 8 kurumdan 272 personel ve memur alimi ilani geldi 25 aralik 2026",
-   "title": "Bugün 8 Kurumdan 272 Personel ve Memur Alımı İlanı Geldi! 25 Aralık 2026",
-   "url": "https://www.isinolsa.com/bugun-8-kurumdan-272-personel-ve-memur-alimi-ilani-geldi-25-aralik-2026/",
-   "source": "işinolsa",
-   "date": "2026-12-25",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-tcdd 77 isci alimi kura tarihi ve saati aciklandi basvurularda son gun",
-   "title": "TCDD 77 İşçi Alımı Kura Tarihi ve Saati Açıklandı! Başvurularda Son Gün",
-   "url": "https://www.isinolsa.com/tcdd-77-isci-alimi-kura-tarihi-ve-saati-aciklandi-basvurularda-son-gun/",
-   "source": "işinolsa",
-   "date": "2026-12-25",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-turkseker 2 ilde kpss sartsiz 6 daimi isci alimi yapiyor basvurular basladi",
-   "title": "Türkşeker 2 İlde KPSS Şartsız 6 Daimi İşçi Alımı Yapıyor! Başvurular Başladı",
-   "url": "https://www.isinolsa.com/turkseker-2-ilde-kpss-sartsiz-6-daimi-isci-alimi-yapiyor-basvurular-basladi/",
-   "source": "işinolsa",
-   "date": "2026-12-25",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "key": "işinolsa-mersin yenisehir belediyesi kpss sartsiz 70 kamu iscisi aliyor en az ilkokul mezunu",
-   "title": "Mersin Yenişehir Belediyesi KPSS Şartsız 70 Kamu İşçisi Alıyor! En Az İlkokul Mezunu",
-   "url": "https://www.isinolsa.com/mersin-yenisehir-belediyesi-kpss-sartsiz-70-kamu-iscisi-aliyor-en-az-ilkokul-mezunu/",
-   "source": "işinolsa",
-   "date": "2026-12-25",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
   }
  ],
  "sources": [
@@ -9848,7 +9862,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 66,
-   "lastScanLabel": "29.12 03:18",
+   "lastScanLabel": "29.12 16:48",
    "note": "59 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -9858,7 +9872,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "29.12 03:18",
+   "lastScanLabel": "29.12 16:48",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -9867,8 +9881,8 @@
    "name": "ÖSYM KPSS duyuruları",
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
-   "found": 0,
-   "lastScanLabel": "29.12 03:18",
+   "found": 2,
+   "lastScanLabel": "29.12 16:48",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -9878,7 +9892,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 23,
-   "lastScanLabel": "29.12 03:18",
+   "lastScanLabel": "29.12 16:48",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -9887,8 +9901,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 5,
-   "lastScanLabel": "29.12 03:18",
+   "found": 6,
+   "lastScanLabel": "29.12 16:48",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9898,7 +9912,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "29.12 03:18",
+   "lastScanLabel": "29.12 16:48",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -9950,23 +9964,13 @@
    "found": 12,
    "lastScanLabel": "29.12 00:03",
    "note": "0 ilan eklendi, 0 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
-  },
-  {
-   "id": "errors",
-   "order": 20,
-   "name": "Tarama hataları",
-   "url": "",
-   "kind": "Bilgi",
-   "found": 1,
-   "lastScanLabel": "29.12 03:18",
-   "note": "memurlar.net liste: HTTP Error 403: Forbidden"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-29T03:18:47+03:00",
-  "lastRunLabel": "29.12.2026 03:18",
+  "lastRun": "2026-12-29T16:48:31+03:00",
+  "lastRunLabel": "29.12.2026 16:48",
   "nextRunLabel": "30.12 08:30 civarı",
-  "summary": "79 ilan takipte · tam uygun 1 · kısmen 2\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n7 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "summary": "79 ilan takipte · tam uygun 1 · kısmen 2\n\n🏛 ÖSYM duyurusu\n• KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması\n• KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar\n\n7 yeni ilan şartlarına uymadığı için elendi.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
