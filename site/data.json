@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T18:07:38+03:00",
+ "generatedAt": "2026-12-30T20:20:14+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -9707,7 +9707,7 @@
     ],
     "dept": {
      "list": [
-      "Yönetim Bilişim Sistemleri"
+      "yönetim bilişim sistemleri"
      ],
      "note": "Bölümün ilan metninde geçiyor; hangi kadro için olduğunu resmî metinden kontrol et."
     },
@@ -11635,7 +11635,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 63,
-   "lastScanLabel": "30.12 18:07",
+   "lastScanLabel": "30.12 20:20",
    "note": "56 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -11645,7 +11645,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "30.12 18:07",
+   "lastScanLabel": "30.12 20:20",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -11655,7 +11655,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "30.12 18:07",
+   "lastScanLabel": "30.12 20:20",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -11665,7 +11665,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 56,
-   "lastScanLabel": "30.12 18:07",
+   "lastScanLabel": "30.12 20:20",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -11674,8 +11674,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 6,
-   "lastScanLabel": "30.12 18:07",
+   "found": 7,
+   "lastScanLabel": "30.12 20:20",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -11685,7 +11685,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "30.12 18:07",
+   "lastScanLabel": "30.12 20:20",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -11737,23 +11737,13 @@
    "found": 13,
    "lastScanLabel": "30.12 15:37",
    "note": "0 ilan eklendi, 0 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
-  },
-  {
-   "id": "errors",
-   "order": 20,
-   "name": "Tarama hataları",
-   "url": "",
-   "kind": "Bilgi",
-   "found": 1,
-   "lastScanLabel": "30.12 18:07",
-   "note": "Eşitleme kaydı (Gist) okunamadı: HTTP Error 403: rate limit exceeded"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-30T18:07:38+03:00",
-  "lastRunLabel": "30.12.2026 18:07",
+  "lastRun": "2026-12-30T20:20:14+03:00",
+  "lastRunLabel": "30.12.2026 20:20",
   "nextRunLabel": "31.12 08:30 civarı",
-  "summary": "112 ilan takipte · tam uygun 2 · kısmen 20\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nArdahan Üniversitesi – 22 alacak\n🟡 Kısmen uygun · 14 gün kaldı · KPSS şartı yok\n? bölüm belirsiz\n\nMilli Savunma Bakanlığı – Millî savunma bakanlığı, genelkurmay başkanlığı ve kuvvet komutanlıklarına uzman yardımcısı temini\n✅ Tam uygun · 33 gün kaldı · P12/P4/P1/P3/P7/P16/P22 ≥ 60 · bölüm şartı yok\n\n\n🗂 Resmî portallarda 17 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 1 gün · aç\n• Devlet Tiyatroları Genel Müdürlüğü – 3 sözleşmeli personel alacak · 5 gün · aç\n• Balıkesir Üniversitesi – 2 sözleşmeli personel alacak · 7 gün · aç\n• Gerede Belediye Başkanlığı – 1 memur alacak · 9 gün · aç\n• Başyayla Belediye Başkanlığı – 1 sözleşmeli personel alacak · 9 gün · aç\n• Karaman Başyayla Belediyesi – Karaman Başyayla Belediyesi Sözleşmeli Personel Alım İlanı · 9 gün · aç\n• Kapadokya Alan Başkanlığı – 15 sürekli işçi alacak · 12 gün · aç\n• Ankara Kalkınma Ajansı – Ankara Kalkınma Ajansı Personel Alım İlanı · 12 gün · aç\n• Recep Tayyip Erdoğan Üniversitesi – 1 sözleşmeli personel alacak · 13 gün · aç\n• Malatya Turgut Özal Üniversitesi – 3 sözleşmeli personel alacak · 14 gün · aç\n… ve 7 ilan daha uygulamada.\n\n18 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "summary": "112 ilan takipte · tam uygun 2 · kısmen 20\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nArdahan Üniversitesi – 22 alacak\n🟡 Kısmen uygun · 14 gün kaldı · KPSS şartı yok\n? bölüm belirsiz\n\nMilli Savunma Bakanlığı – Millî savunma bakanlığı, genelkurmay başkanlığı ve kuvvet komutanlıklarına uzman yardımcısı temini\n✅ Tam uygun · 33 gün kaldı · P12/P4/P1/P3/P7/P16/P22 ≥ 60 · bölüm şartı yok\n\n\n🗂 Resmî portallarda 17 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 1 gün · aç\n• Devlet Tiyatroları Genel Müdürlüğü – 3 sözleşmeli personel alacak · 5 gün · aç\n• Balıkesir Üniversitesi – 2 sözleşmeli personel alacak · 7 gün · aç\n• Gerede Belediye Başkanlığı – 1 memur alacak · 9 gün · aç\n• Başyayla Belediye Başkanlığı – 1 sözleşmeli personel alacak · 9 gün · aç\n• Karaman Başyayla Belediyesi – Karaman Başyayla Belediyesi Sözleşmeli Personel Alım İlanı · 9 gün · aç\n• Kapadokya Alan Başkanlığı – 15 sürekli işçi alacak · 12 gün · aç\n• Ankara Kalkınma Ajansı – Ankara Kalkınma Ajansı Personel Alım İlanı · 12 gün · aç\n• Recep Tayyip Erdoğan Üniversitesi – 1 sözleşmeli personel alacak · 13 gün · aç\n• Malatya Turgut Özal Üniversitesi – 3 sözleşmeli personel alacak · 14 gün · aç\n… ve 7 ilan daha uygulamada.\n\n18 yeni ilan şartlarına uymadığı için elendi.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
