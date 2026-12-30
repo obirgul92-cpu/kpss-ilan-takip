@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:45:44+03:00",
+ "generatedAt": "2026-12-31T00:41:12+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -3402,7 +3402,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "hacettepe-universitesi-3-sozlesmeli-bilisim-personeli-alimi-20261215",
@@ -3482,7 +3482,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "saglik-bakanligi-35-mufettis-yardimcisi-alimi-20261221",
@@ -11579,47 +11579,47 @@
    }
   },
   {
+   "key": "işinolsa-tika 5 uzman yardimcisi alimi 2027",
+   "title": "TİKA 5 Uzman Yardımcısı Alımı 2027",
+   "url": "https://www.isinolsa.com/tika-5-uzman-yardimcisi-alimi-2027/",
+   "source": "işinolsa",
+   "date": "2026-12-30",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-milli parklar dkmp 9 uzman yardimcisi alacak",
+   "title": "Milli Parklar ( DKMP ) 9 Uzman Yardımcısı Alacak",
+   "url": "https://www.isinolsa.com/milli-parklar-dkmp-9-uzman-yardimcisi-alacak/",
+   "source": "işinolsa",
+   "date": "2026-12-30",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": true
+   }
+  },
+  {
+   "key": "işinolsa-tcdd tasimacilik 222 isci alimi yapacak",
+   "title": "TCDD Taşımacılık 222 İşçi Alımı Yapacak!",
+   "url": "https://www.isinolsa.com/tcdd-tasimacilik-222-isci-alimi-yapacak/",
+   "source": "işinolsa",
+   "date": "2026-12-30",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
    "title": "Cumhurbaşkanlığı Milli Saraylar İdaresi Başkanlığından",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-1.pdf",
    "source": "Resmî Gazete (Çeşitli İlanlar)",
    "date": "2026-12-29",
    "key": "rg-cumhurbaskanligi milli saraylar idaresi baskanligindan2026-12-29",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-2.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-29",
-   "key": "rg-adalet bakanligi hukuk isleri genel mudurlugunden2026-12-29",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Hazine ve Maliye Bakanlığından",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-3.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-29",
-   "key": "rg-hazine ve maliye bakanligindan2026-12-29",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Tarım ve Orman Bakanlığı Devlet Su İşleri Genel Müdürlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-4.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-29",
-   "key": "rg-tarim ve orman bakanligi devlet su isleri genel mudurlugunden2026-12-29",
    "flags": {
     "any": false,
     "mine": false,
@@ -11634,9 +11634,9 @@
    "name": "kpss.digital (lisans ilanları)",
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
-   "found": 63,
-   "lastScanLabel": "30.12 22:45",
-   "note": "56 ilanın ayrıntısı okundu, 7 okunamadı"
+   "found": 61,
+   "lastScanLabel": "31.12 00:41",
+   "note": "54 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
    "id": "memurlar",
@@ -11645,7 +11645,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "30.12 22:45",
+   "lastScanLabel": "31.12 00:41",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -11655,7 +11655,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "30.12 22:45",
+   "lastScanLabel": "31.12 00:41",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -11664,8 +11664,8 @@
    "name": "Resmî Gazete – Çeşitli İlanlar",
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
-   "found": 56,
-   "lastScanLabel": "30.12 22:45",
+   "found": 0,
+   "lastScanLabel": "31.12 00:41",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -11674,8 +11674,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 5,
-   "lastScanLabel": "30.12 22:45",
+   "found": 6,
+   "lastScanLabel": "31.12 00:41",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -11685,7 +11685,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "30.12 22:45",
+   "lastScanLabel": "31.12 00:41",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -11696,7 +11696,7 @@
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 260,
    "lastScanLabel": "30.12 15:37",
-   "note": "35 ilan eklendi, 76 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 14 ilanın yalnızca başlığı ve tarihi okunabildi."
+   "note": "35 ilan eklendi, 72 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 14 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
    "id": "tr-kariyerkapisi",
@@ -11706,7 +11706,7 @@
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 38,
    "lastScanLabel": "30.12 15:37",
-   "note": "6 ilan eklendi, 26 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
+   "note": "6 ilan eklendi, 24 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   },
   {
    "id": "tr-iskur",
@@ -11716,7 +11716,7 @@
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 23,
    "lastScanLabel": "30.12 15:37",
-   "note": "5 ilan eklendi, 18 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 5 ilanın yalnızca başlığı ve tarihi okunabildi."
+   "note": "5 ilan eklendi, 17 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 5 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
    "id": "tr-ilangov",
@@ -11726,7 +11726,7 @@
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 73,
    "lastScanLabel": "30.12 15:37",
-   "note": "9 ilan eklendi, 33 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
+   "note": "9 ilan eklendi, 31 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   },
   {
    "id": "tr-yerel",
@@ -11737,24 +11737,14 @@
    "found": 13,
    "lastScanLabel": "30.12 15:37",
    "note": "0 ilan eklendi, 0 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
-  },
-  {
-   "id": "errors",
-   "order": 20,
-   "name": "Tarama hataları",
-   "url": "",
-   "kind": "Bilgi",
-   "found": 1,
-   "lastScanLabel": "30.12 22:45",
-   "note": "memurlar.net liste: HTTP Error 403: Forbidden"
   }
  ],
  "scan": {
-  "lastRun": "2026-12-30T22:45:44+03:00",
-  "lastRunLabel": "30.12.2026 22:45",
-  "nextRunLabel": "31.12 08:30 civarı",
-  "summary": "112 ilan takipte · tam uygun 2 · kısmen 20\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nArdahan Üniversitesi – 22 alacak\n🟡 Kısmen uygun · 14 gün kaldı · KPSS şartı yok\n? bölüm belirsiz\n\nMilli Savunma Bakanlığı – Millî savunma bakanlığı, genelkurmay başkanlığı ve kuvvet komutanlıklarına uzman yardımcısı temini\n✅ Tam uygun · 33 gün kaldı · P12/P4/P1/P3/P7/P16/P22 ≥ 60 · bölüm şartı yok\n\n\n🗂 Resmî portallarda 17 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 1 gün · aç\n• Devlet Tiyatroları Genel Müdürlüğü – 3 sözleşmeli personel alacak · 5 gün · aç\n• Balıkesir Üniversitesi – 2 sözleşmeli personel alacak · 7 gün · aç\n• Gerede Belediye Başkanlığı – 1 memur alacak · 9 gün · aç\n• Başyayla Belediye Başkanlığı – 1 sözleşmeli personel alacak · 9 gün · aç\n• Karaman Başyayla Belediyesi – Karaman Başyayla Belediyesi Sözleşmeli Personel Alım İlanı · 9 gün · aç\n• Kapadokya Alan Başkanlığı – 15 sürekli işçi alacak · 12 gün · aç\n• Ankara Kalkınma Ajansı – Ankara Kalkınma Ajansı Personel Alım İlanı · 12 gün · aç\n• Recep Tayyip Erdoğan Üniversitesi – 1 sözleşmeli personel alacak · 13 gün · aç\n• Malatya Turgut Özal Üniversitesi – 3 sözleşmeli personel alacak · 14 gün · aç\n… ve 7 ilan daha uygulamada.\n\n18 yeni ilan şartlarına uymadığı için elendi.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "lastRun": "2026-12-31T00:41:12+03:00",
+  "lastRunLabel": "31.12.2026 00:41",
+  "nextRunLabel": "01.01 08:30 civarı",
+  "summary": "110 ilan takipte · tam uygun 2 · kısmen 20\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nArdahan Üniversitesi – 22 alacak\n🟡 Kısmen uygun · 13 gün kaldı · KPSS şartı yok\n? bölüm belirsiz\n\nMilli Savunma Bakanlığı – Millî savunma bakanlığı, genelkurmay başkanlığı ve kuvvet komutanlıklarına uzman yardımcısı temini\n✅ Tam uygun · 32 gün kaldı · P12/P4/P1/P3/P7/P16/P22 ≥ 60 · bölüm şartı yok\n\n\n🗂 Resmî portallarda 17 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Sağlık Bakanlığı – Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı · 0 gün · aç\n• Devlet Tiyatroları Genel Müdürlüğü – 3 sözleşmeli personel alacak · 4 gün · aç\n• Balıkesir Üniversitesi – 2 sözleşmeli personel alacak · 6 gün · aç\n• Gerede Belediye Başkanlığı – 1 memur alacak · 8 gün · aç\n• Başyayla Belediye Başkanlığı – 1 sözleşmeli personel alacak · 8 gün · aç\n• Karaman Başyayla Belediyesi – Karaman Başyayla Belediyesi Sözleşmeli Personel Alım İlanı · 8 gün · aç\n• Kapadokya Alan Başkanlığı – 15 sürekli işçi alacak · 11 gün · aç\n• Ankara Kalkınma Ajansı – Ankara Kalkınma Ajansı Personel Alım İlanı · 11 gün · aç\n• Recep Tayyip Erdoğan Üniversitesi – 1 sözleşmeli personel alacak · 12 gün · aç\n• Malatya Turgut Özal Üniversitesi – 3 sözleşmeli personel alacak · 13 gün · aç\n… ve 7 ilan daha uygulamada.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Bugünün Telegram özeti daha önce gönderildi."
+  "notify": "Telegram özeti gönderildi."
  }
 }
