@@ -1,5 +1,5 @@
 {
- "time": "2026-12-30T20:20:14+03:00",
+ "time": "2026-12-30T22:45:44+03:00",
  "token_set": true,
  "profile_source": "gist",
  "gist_state_items": 1,
@@ -62,6 +62,8 @@
  "applied": 0,
  "tracked": 0,
  "sent": false,
- "errors": [],
+ "errors": [
+  "memurlar.net liste: HTTP Error 403: Forbidden"
+ ],
  "ok": true
 }
