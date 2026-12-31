@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:26:46+03:00",
+ "generatedAt": "2027-01-01T00:34:42+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -12252,7 +12252,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 43,
-   "lastScanLabel": "01.01 00:26",
+   "lastScanLabel": "01.01 00:34",
    "note": "36 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -12262,7 +12262,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "01.01 00:26",
+   "lastScanLabel": "01.01 00:34",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -12272,7 +12272,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "01.01 00:26",
+   "lastScanLabel": "01.01 00:34",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -12282,7 +12282,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "01.01 00:26",
+   "lastScanLabel": "01.01 00:34",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -12292,7 +12292,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 7,
-   "lastScanLabel": "01.01 00:26",
+   "lastScanLabel": "01.01 00:34",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12302,7 +12302,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "01.01 00:26",
+   "lastScanLabel": "01.01 00:34",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12357,11 +12357,11 @@
   }
  ],
  "scan": {
-  "lastRun": "2027-01-01T00:26:46+03:00",
-  "lastRunLabel": "01.01.2027 00:26",
+  "lastRun": "2027-01-01T00:34:42+03:00",
+  "lastRunLabel": "01.01.2027 00:34",
   "nextRunLabel": "02.01 08:30 civarı",
-  "summary": "107 ilan takipte · tam uygun 3 · kısmen 32\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nAydın Adnan Menderes Üniversitesi – 57 alacak\n✅ Tam uygun · 14 gün kaldı · KPSS şartı yok\n\n\n🗂 Resmî portallarda 14 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Hakkari Üniversitesi – 1 sözleşmeli personel alacak · 10 gün · aç\n• Doğa Koruma ve Milli Parklar Genel Müdürlüğü – 9 doğa koruma ve milli parklar uzman yardımcısı alacak · 12 gün · aç\n• Trabzon Üniversitesi – 2 sözleşmeli personel alacak · 13 gün · aç\n• Kahramanmaraş Sütçü İmam Üniversitesi – 21 alacak · 13 gün · aç\n• Emniyet Genel Müdürlüğü – 5 mütercim alacak · 16 gün · aç\n• Emniyet Genel Müdürlüğü – 5 psikolog alacak · 16 gün · aç\n• Emniyet Genel Müdürlüğü – 20 elektrik teknisyeni alacak · 16 gün · aç\n• Adıyaman Belediyesi – Adıyaman Belediyesi Memur Alım İlanı · 26 gün · aç\n• Çandır (yozgat) Belediye Başkanlığı – 1 sözleşmeli personel alacak · 34 gün · aç\n• Akdağmadeni Belediye Başkanlığı – 2 memur alacak · 40 gün · aç\n… ve 4 ilan daha uygulamada.",
+  "summary": "107 ilan takipte · tam uygun 3 · kısmen 32\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Telegram özeti gönderildi."
+  "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
 }
