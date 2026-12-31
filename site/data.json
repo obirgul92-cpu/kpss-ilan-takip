@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T16:10:20+03:00",
+ "generatedAt": "2026-12-31T16:20:35+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -11643,7 +11643,7 @@
   },
   {
    "title": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-4.pdf",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-22.pdf",
    "source": "Resmî Gazete (Çeşitli İlanlar)",
    "date": "2026-12-31",
    "key": "rg-bandirma onyedi eylul universitesi rektorlugunden2026-12-31",
@@ -11851,18 +11851,6 @@
    "source": "Resmî Gazete (Çeşitli İlanlar)",
    "date": "2026-12-31",
    "key": "rg-bingol universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-22.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-bandirma onyedi eylul universitesi rektorlugunden2026-12-31",
    "flags": {
     "any": false,
     "mine": false,
@@ -12468,6 +12456,18 @@
     "mine": false,
     "lisans": false
    }
+  },
+  {
+   "title": "Mimar Sinan Güzel Sanatlar Üniversitesi Rektörlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-73.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2026-12-31",
+   "key": "rg-mimar sinan guzel sanatlar universitesi rektorlugunden2026-12-31",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
   }
  ],
  "sources": [
@@ -12478,7 +12478,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 61,
-   "lastScanLabel": "31.12 16:10",
+   "lastScanLabel": "31.12 16:20",
    "note": "54 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -12488,7 +12488,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "31.12 16:10",
+   "lastScanLabel": "31.12 16:20",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -12498,7 +12498,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "31.12 16:10",
+   "lastScanLabel": "31.12 16:20",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -12508,7 +12508,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 105,
-   "lastScanLabel": "31.12 16:10",
+   "lastScanLabel": "31.12 16:20",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -12517,8 +12517,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 8,
-   "lastScanLabel": "31.12 16:10",
+   "found": 7,
+   "lastScanLabel": "31.12 16:20",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12528,7 +12528,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "31.12 16:10",
+   "lastScanLabel": "31.12 16:20",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12583,8 +12583,8 @@
   }
  ],
  "scan": {
-  "lastRun": "2026-12-31T16:10:20+03:00",
-  "lastRunLabel": "31.12.2026 16:10",
+  "lastRun": "2026-12-31T16:20:35+03:00",
+  "lastRunLabel": "31.12.2026 16:20",
   "nextRunLabel": "01.01 08:30 civarı",
   "summary": "130 ilan takipte · tam uygun 3 · kısmen 34\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nAydın Adnan Menderes Üniversitesi – 57 alacak\n✅ Tam uygun · 15 gün kaldı · KPSS şartı yok\n\n\n🗂 Resmî portallarda 18 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Hakkari Üniversitesi – 1 sözleşmeli personel alacak · 11 gün · aç\n• Doğa Koruma ve Milli Parklar Genel Müdürlüğü – 9 doğa koruma ve milli parklar uzman yardımcısı alacak · 13 gün · aç\n• Trabzon Üniversitesi – 2 sözleşmeli personel alacak · 14 gün · aç\n• Kahramanmaraş Sütçü İmam Üniversitesi – 21 alacak · 14 gün · aç\n• Bolu Abant İzzet Baysal Üniversitesi – 35 alacak · 14 gün · aç\n• Emniyet Genel Müdürlüğü – 5 mütercim alacak · 17 gün · aç\n• Emniyet Genel Müdürlüğü – 5 psikolog alacak · 17 gün · aç\n• Emniyet Genel Müdürlüğü – 20 elektrik teknisyeni alacak · 17 gün · aç\n• Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi – 5 alacak · 18 gün · aç\n• Adıyaman Belediyesi – Adıyaman Belediyesi Memur Alım İlanı · 27 gün · aç\n… ve 8 ilan daha uygulamada.\n\n18 yeni ilan şartlarına uymadığı için elendi.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
