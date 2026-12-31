@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T23:00:06+03:00",
+ "generatedAt": "2027-01-01T00:26:46+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -3555,7 +3555,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "saglik-bakanligi-35-mufettis-yardimcisi-alimi-teftis-kurulu-baskanligi-20261221",
@@ -3623,7 +3623,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "cevre-sehircilik-ve-iklim-degisikligi-bakanligi-30-cevre-ve-sehircilik-uzmani-yardimcisi-a",
@@ -3702,7 +3702,7 @@
     }
    ],
    "addedAt": "2026-12-25",
-   "archived": false
+   "archived": true
   },
   {
    "id": "devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alimi-20261221",
@@ -3797,7 +3797,7 @@
     }
    ],
    "addedAt": "2026-12-22",
-   "archived": false
+   "archived": true
   },
   {
    "id": "tarim-ve-orman-bakanligi-24-tarim-ve-orman-uzman-yardimcisi-alimi-20261214",
@@ -3884,7 +3884,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "nukleer-duzenleme-kurumu-7-veri-hazirlama-ve-kontrol-isletmeni-alimi-20261221",
@@ -3980,7 +3980,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "isper-a-s-ibb-istiraki-bilisim-teknolojileri-alaninda-egitmen-alimi-20260408",
@@ -4050,7 +4050,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "isper-a-s-ibb-istiraki-dil-egitimleri-alaninda-egitmen-alimi-20260508",
@@ -4115,7 +4115,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "isper-a-s-ibb-istiraki-el-sanatlari-teknolojisi-alaninda-egitmen-alimi-20260609",
@@ -4180,7 +4180,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "isper-a-s-ibb-istiraki-insaat-teknolojisi-ve-harita-kadastro-alaninda-egitmen-alimi-202607",
@@ -4246,7 +4246,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "isper-a-s-ibb-istiraki-makine-ve-tasarim-teknolojileri-alaninda-egitmen-alimi-20260721",
@@ -4312,7 +4312,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "isper-a-s-ibb-istiraki-moda-tasarimi-ve-tekstil-teknolojisi-alaninda-egitmen-alimi-2026050",
@@ -4377,7 +4377,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "isper-a-s-ibb-istiraki-muzik-alaninda-egitmen-alimi-20260609",
@@ -4442,7 +4442,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "isper-a-s-ibb-istiraki-otobus-soforu-alimi-20260515",
@@ -4511,7 +4511,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "isper-a-s-ibb-istiraki-saglik-hasta-ve-yasli-hizmetleri-alaninda-egitmen-alimi-20260521",
@@ -4577,7 +4577,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "isper-a-s-ibb-istiraki-ziraat-alaninda-egitmen-alimi-20260522",
@@ -4643,7 +4643,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "istanbul-sehir-hatlari-a-s-ibb-istiraki-kaptan-alimi-20260323",
@@ -4708,7 +4708,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
+   "archived": true
   },
   {
    "id": "metro-istanbul-a-s-ibb-istiraki-tren-surucusu-alimi-20260803",
@@ -4779,233 +4779,7 @@
     }
    ],
    "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "institution": "Sağlık Bakanlığı",
-   "position": "35 müfettiş yardımcısı alacak",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": 35,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-31",
-   "endTime": null,
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kamu İlan Portalı listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "sources": [
-    {
-     "name": "Kamu İlan Portalı (resmî)",
-     "url": "https://kamuilan.sbb.gov.tr/"
-    }
-   ],
-   "id": "kamuilan-saglik-bakanligi-35-mufettis-yardimcisi-alacak-20261231",
-   "addedAt": "2026-12-17",
-   "archived": false
-  },
-  {
-   "id": "ilangov-gaziantep-islam-bilim-ve-teknoloji-universitesi-rektorlugu-g-20261231",
-   "institution": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğü",
-   "position": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
-   "kadro": "Üniversite",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": null,
-   "endDate": "2026-12-31",
-   "endTime": null,
-   "method": "Kariyer Kapısı (e-Devlet)",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-39.pdf",
-   "reqs": {
-    "education": [
-     "Lisans",
-     "Önlisans",
-     "Lise"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    },
-    "kpss": {
-     "type": "P3/P93/P94",
-     "min": 60,
-     "years": [
-      "2026"
-     ],
-     "note": "Metinden okundu; kadroya göre farklı olabilir."
-    },
-    "age": {
-     "max": 35
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "ilan.gov.tr ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "sources": [
-    {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-39.pdf"
-    }
-   ],
-   "addedAt": "2026-12-31",
-   "archived": false
-  },
-  {
-   "id": "ilangov-izmir-demokrasi-universitesi-rektorlugu-izmir-demokrasi-univ-20261231",
-   "institution": "İzmir Demokrasi Üniversitesi Rektörlüğü",
-   "position": "İzmir Demokrasi Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
-   "kadro": "Üniversite",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": null,
-   "endDate": "2026-12-31",
-   "endTime": null,
-   "method": "Kariyer Kapısı (e-Devlet)",
-   "selection": "İlanda belirtilmemiş",
-   "url": "https://www.ilan.gov.tr/ilan/2345338/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-izmir-demokrasi-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
-   "reqs": {
-    "education": [
-     "Lisans",
-     "Önlisans",
-     "Lise"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    },
-    "age": {
-     "max": 40
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "ilan.gov.tr ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "sources": [
-    {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.ilan.gov.tr/ilan/2345338/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-izmir-demokrasi-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani"
-    }
-   ],
-   "addedAt": "2026-12-31",
-   "archived": false
-  },
-  {
-   "institution": "Sağlık Bakanlığı",
-   "position": "Teftiş kurulu başkanlığı müfettiş yardımcılığı giriş sınavı ilanı",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "İlanda belirtilmemiş"
-   ],
-   "startDate": null,
-   "endDate": "2026-12-31",
-   "endTime": null,
-   "method": "Kariyer Kapısı (e-Devlet)",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "list": [
-      "İlan metnindeki bölümler (bölümün geçmiyor)"
-     ],
-     "note": "İlan metninde bölümün ya da 'herhangi bir lisans' ifadesi geçmiyor."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "Kariyer Kapısı ilan metninden kurallarla okundu; şartları resmî metinden kontrol et.",
-   "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/sb-011226-tablo1.pdf",
-   "sources": [
-    {
-     "name": "Kariyer Kapısı (resmî)",
-     "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/sb-011226-tablo1.pdf"
-    }
-   ],
-   "id": "kariyerkapisi-saglik-bakanligi-teftis-kurulu-baskanligi-mufettis-yardimcil-20261231",
-   "addedAt": "2026-12-29",
-   "archived": false
-  },
-  {
-   "institution": "Sağlık Bakanlığı",
-   "position": "Sağlık Bakanlığı Müfettiş Yardımcılığı Sınav İlanı",
-   "kadro": "Memur (kurum sınavı)",
-   "code": "İlanda belirtilmemiş",
-   "count": null,
-   "cities": [
-    "Ankara"
-   ],
-   "startDate": null,
-   "endDate": "2026-12-31",
-   "endTime": "23:55",
-   "method": "İlanda belirtilmemiş",
-   "selection": "İlanda belirtilmemiş",
-   "reqs": {
-    "education": [
-     "Lisans"
-    ],
-    "dept": {
-     "unknown": true,
-     "note": "Şartlar okunamadı; bölüm ve puan şartını resmî ilandan kontrol et."
-    }
-   },
-   "history": [],
-   "historyNote": "",
-   "otherConditions": [],
-   "documents": [],
-   "dates": [],
-   "verifiedFrom": "İŞKUR listesinden alındı; ayrıntılı şartlar için resmî ilanı aç.",
-   "thin": true,
-   "url": "https://www.iskur.gov.tr/medya/q05mpr4a/sa%C4%9Fl%C4%B1k-bakanl%C4%B1%C4%9F%C4%B1-muefetti%C5%9F-yard%C4%B1mc%C4%B1l%C4%B1%C4%9F%C4%B1-s%C4%B1nav-ilan%C4%B1-31122026.pdf",
-   "sources": [
-    {
-     "name": "İŞKUR (resmî)",
-     "url": "https://www.iskur.gov.tr/medya/q05mpr4a/sa%C4%9Fl%C4%B1k-bakanl%C4%B1%C4%9F%C4%B1-muefetti%C5%9F-yard%C4%B1mc%C4%B1l%C4%B1%C4%9F%C4%B1-s%C4%B1nav-ilan%C4%B1-31122026.pdf"
-    }
-   ],
-   "id": "iskur-saglik-bakanligi-saglik-bakanligi-mufettis-yardimciligi-sina-20261231",
-   "addedAt": "2026-12-30",
-   "archived": false
+   "archived": true
   },
   {
    "id": "saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alimi-20261217",
@@ -6205,7 +5979,7 @@
     },
     {
      "name": "Kariyer Kapısı (resmî)",
-     "url": "https://static.tcdd.gov.tr/webfiles/userfiles/files/genel/kkk.pdf"
+     "url": "https://www.tcdd.gov.tr/duyurular/tc-devlet-demiryollari-isletmesi-genel-mudurlugu-mufettis-yardimciligi-giris-sinavi-duyurusu"
     }
    ],
    "id": "kamuilan-t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-3-mufettis-20270108",
@@ -9455,10 +9229,6 @@
      "url": "https://kamuilan.sbb.gov.tr/"
     },
     {
-     "name": "ilan.gov.tr (resmî)",
-     "url": "https://www.ilan.gov.tr/ilan/2342071/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-milli-saraylar-idaresi-baskanligi-uzman-yardimcisi-alim-ilani"
-    },
-    {
      "name": "Kariyer Kapısı (resmî)",
      "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb835d8a-b938-443a-a2ef-8e264ccfe735"
     }
@@ -10358,6 +10128,10 @@
     {
      "name": "ilan.gov.tr (resmî)",
      "url": "https://www.ilan.gov.tr/ilan/2343877/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-guney-ege-kalkinma-ajansi-personel-alim-ilani"
+    },
+    {
+     "name": "Kariyer Kapısı (resmî)",
+     "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/tablo1-geka-311226.pdf"
     }
    ],
    "addedAt": "2026-12-30",
@@ -12477,9 +12251,9 @@
    "name": "kpss.digital (lisans ilanları)",
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
-   "found": 61,
-   "lastScanLabel": "31.12 23:00",
-   "note": "54 ilanın ayrıntısı okundu, 7 okunamadı"
+   "found": 43,
+   "lastScanLabel": "01.01 00:26",
+   "note": "36 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
    "id": "memurlar",
@@ -12488,7 +12262,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "31.12 23:00",
+   "lastScanLabel": "01.01 00:26",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -12498,7 +12272,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "31.12 23:00",
+   "lastScanLabel": "01.01 00:26",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -12507,8 +12281,8 @@
    "name": "Resmî Gazete – Çeşitli İlanlar",
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
-   "found": 105,
-   "lastScanLabel": "31.12 23:00",
+   "found": 0,
+   "lastScanLabel": "01.01 00:26",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -12517,8 +12291,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 8,
-   "lastScanLabel": "31.12 23:00",
+   "found": 7,
+   "lastScanLabel": "01.01 00:26",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12528,7 +12302,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "31.12 23:00",
+   "lastScanLabel": "01.01 00:26",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12537,9 +12311,9 @@
    "name": "Kamu İlan Portalı",
    "url": "https://kamuilan.sbb.gov.tr/",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
-   "found": 442,
-   "lastScanLabel": "31.12 15:55",
-   "note": "60 ilan eklendi, 89 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 30 ilanın yalnızca başlığı ve tarihi okunabildi."
+   "found": 431,
+   "lastScanLabel": "01.01 00:05",
+   "note": "58 ilan eklendi, 79 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 29 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
    "id": "tr-kariyerkapisi",
@@ -12547,9 +12321,9 @@
    "name": "Kariyer Kapısı",
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
-   "found": 51,
-   "lastScanLabel": "31.12 15:55",
-   "note": "11 ilan eklendi, 30 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
+   "found": 47,
+   "lastScanLabel": "01.01 00:05",
+   "note": "10 ilan eklendi, 27 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   },
   {
    "id": "tr-iskur",
@@ -12557,9 +12331,9 @@
    "name": "İŞKUR kamu memur ilanları",
    "url": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
-   "found": 22,
-   "lastScanLabel": "31.12 15:55",
-   "note": "4 ilan eklendi, 18 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 4 ilanın yalnızca başlığı ve tarihi okunabildi."
+   "found": 19,
+   "lastScanLabel": "01.01 00:05",
+   "note": "3 ilan eklendi, 16 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 3 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
    "id": "tr-ilangov",
@@ -12567,9 +12341,9 @@
    "name": "ilan.gov.tr – Kamu Personel Alım ve Sınavları",
    "url": "https://www.ilan.gov.tr/ilan/tum-ilanlar/personel-alimi?ats=5",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
-   "found": 22,
-   "lastScanLabel": "31.12 15:55",
-   "note": "3 ilan eklendi, 10 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
+   "found": 19,
+   "lastScanLabel": "01.01 00:05",
+   "note": "1 ilan eklendi, 9 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   },
   {
    "id": "tr-yerel",
@@ -12578,16 +12352,16 @@
    "url": "https://yerelyonetimler.csb.gov.tr/duyurular",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 12,
-   "lastScanLabel": "31.12 15:55",
+   "lastScanLabel": "01.01 00:05",
    "note": "0 ilan eklendi, 0 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   }
  ],
  "scan": {
-  "lastRun": "2026-12-31T23:00:06+03:00",
-  "lastRunLabel": "31.12.2026 23:00",
-  "nextRunLabel": "01.01 08:30 civarı",
-  "summary": "130 ilan takipte · tam uygun 3 · kısmen 34\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nAydın Adnan Menderes Üniversitesi – 57 alacak\n✅ Tam uygun · 15 gün kaldı · KPSS şartı yok\n\n\n🗂 Resmî portallarda 18 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Hakkari Üniversitesi – 1 sözleşmeli personel alacak · 11 gün · aç\n• Doğa Koruma ve Milli Parklar Genel Müdürlüğü – 9 doğa koruma ve milli parklar uzman yardımcısı alacak · 13 gün · aç\n• Trabzon Üniversitesi – 2 sözleşmeli personel alacak · 14 gün · aç\n• Kahramanmaraş Sütçü İmam Üniversitesi – 21 alacak · 14 gün · aç\n• Bolu Abant İzzet Baysal Üniversitesi – 35 alacak · 14 gün · aç\n• Emniyet Genel Müdürlüğü – 5 mütercim alacak · 17 gün · aç\n• Emniyet Genel Müdürlüğü – 5 psikolog alacak · 17 gün · aç\n• Emniyet Genel Müdürlüğü – 20 elektrik teknisyeni alacak · 17 gün · aç\n• Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi – 5 alacak · 18 gün · aç\n• Adıyaman Belediyesi – Adıyaman Belediyesi Memur Alım İlanı · 27 gün · aç\n… ve 8 ilan daha uygulamada.\n\n18 yeni ilan şartlarına uymadığı için elendi.",
+  "lastRun": "2027-01-01T00:26:46+03:00",
+  "lastRunLabel": "01.01.2027 00:26",
+  "nextRunLabel": "02.01 08:30 civarı",
+  "summary": "107 ilan takipte · tam uygun 3 · kısmen 32\n\n🆕 Yeni uygun / kısmen uygun ilanlar\nAydın Adnan Menderes Üniversitesi – 57 alacak\n✅ Tam uygun · 14 gün kaldı · KPSS şartı yok\n\n\n🗂 Resmî portallarda 14 yeni ilan (Kamu İlan, İŞKUR, Kariyer Kapısı…; şartları okunamadı, uygulamada 'Bölüm belirsiz' altında)\n• Hakkari Üniversitesi – 1 sözleşmeli personel alacak · 10 gün · aç\n• Doğa Koruma ve Milli Parklar Genel Müdürlüğü – 9 doğa koruma ve milli parklar uzman yardımcısı alacak · 12 gün · aç\n• Trabzon Üniversitesi – 2 sözleşmeli personel alacak · 13 gün · aç\n• Kahramanmaraş Sütçü İmam Üniversitesi – 21 alacak · 13 gün · aç\n• Emniyet Genel Müdürlüğü – 5 mütercim alacak · 16 gün · aç\n• Emniyet Genel Müdürlüğü – 5 psikolog alacak · 16 gün · aç\n• Emniyet Genel Müdürlüğü – 20 elektrik teknisyeni alacak · 16 gün · aç\n• Adıyaman Belediyesi – Adıyaman Belediyesi Memur Alım İlanı · 26 gün · aç\n• Çandır (yozgat) Belediye Başkanlığı – 1 sözleşmeli personel alacak · 34 gün · aç\n• Akdağmadeni Belediye Başkanlığı – 2 memur alacak · 40 gün · aç\n… ve 4 ilan daha uygulamada.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Bugünün Telegram özeti daha önce gönderildi."
+  "notify": "Telegram özeti gönderildi."
  }
 }
