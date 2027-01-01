@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T16:52:06+03:00",
+ "generatedAt": "2027-01-01T18:49:00+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -7786,7 +7786,7 @@
     ],
     "dept": {
      "list": [
-      "Yönetim Bilişim Sistemleri"
+      "yönetim bilişim sistemleri"
      ],
      "note": "Bölümün ilan metninde geçiyor; hangi kadro için olduğunu resmî metinden kontrol et."
     }
@@ -10098,7 +10098,7 @@
     ],
     "dept": {
      "list": [
-      "Yönetim Bilişim Sistemleri"
+      "yönetim bilişim sistemleri"
      ],
      "note": "Bölümün ilan metninde geçiyor; hangi kadro için olduğunu resmî metinden kontrol et."
     },
@@ -11284,6 +11284,18 @@
  ],
  "news": [
   {
+   "key": "işinolsa-memurlara yilda 73 bin tl tatil ikramiyesi teklifi 4 a ve 4 b personeli kapsiyor",
+   "title": "Memurlara Yılda 73 Bin TL Tatil İkramiyesi Teklifi! 4/A ve 4/B Personeli Kapsıyor",
+   "url": "https://www.isinolsa.com/memurlara-yilda-73-bin-tl-tatil-ikramiyesi-teklifi-4-a-ve-4-b-personeli-kapsiyor/",
+   "source": "işinolsa",
+   "date": "2027-01-01",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
    "key": "işinolsa-msb 50 bin personel alacak kpss siz basvurular ne zaman baslayacak",
    "title": "MSB 50 Bin Personel Alacak: KPSS’siz Başvurular Ne Zaman Başlayacak?",
    "url": "https://www.isinolsa.com/msb-50-bin-personel-alacak-kpsssiz-basvurular-ne-zaman-baslayacak/",
@@ -12230,18 +12242,6 @@
     "mine": false,
     "lisans": false
    }
-  },
-  {
-   "title": "Mimar Sinan Güzel Sanatlar Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-73.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-mimar sinan guzel sanatlar universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
   }
  ],
  "sources": [
@@ -12252,7 +12252,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 43,
-   "lastScanLabel": "01.01 16:52",
+   "lastScanLabel": "01.01 18:49",
    "note": "36 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -12262,7 +12262,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "01.01 16:52",
+   "lastScanLabel": "01.01 18:49",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -12272,7 +12272,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "01.01 16:52",
+   "lastScanLabel": "01.01 18:49",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -12282,7 +12282,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "01.01 16:52",
+   "lastScanLabel": "01.01 18:49",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -12291,8 +12291,8 @@
    "name": "işinolsa.com (haber)",
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
-   "found": 7,
-   "lastScanLabel": "01.01 16:52",
+   "found": 6,
+   "lastScanLabel": "01.01 18:49",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12302,7 +12302,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "01.01 16:52",
+   "lastScanLabel": "01.01 18:49",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12354,23 +12354,13 @@
    "found": 12,
    "lastScanLabel": "01.01 00:05",
    "note": "0 ilan eklendi, 0 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
-  },
-  {
-   "id": "errors",
-   "order": 20,
-   "name": "Tarama hataları",
-   "url": "",
-   "kind": "Bilgi",
-   "found": 1,
-   "lastScanLabel": "01.01 16:52",
-   "note": "Eşitleme kaydı (Gist) okunamadı: HTTP Error 403: rate limit exceeded"
   }
  ],
  "scan": {
-  "lastRun": "2027-01-01T16:52:06+03:00",
-  "lastRunLabel": "01.01.2027 16:52",
+  "lastRun": "2027-01-01T18:49:00+03:00",
+  "lastRunLabel": "01.01.2027 18:49",
   "nextRunLabel": "02.01 08:30 civarı",
-  "summary": "107 ilan takipte · tam uygun 3 · kısmen 32\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.\n\n⚠️ Taramada 1 kaynak hatası oldu (ayrıntı uygulamada Kaynaklar ekranında).",
+  "summary": "107 ilan takipte · tam uygun 3 · kısmen 32\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
   "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
