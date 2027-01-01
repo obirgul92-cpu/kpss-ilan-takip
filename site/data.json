@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:08:49+03:00",
+ "generatedAt": "2027-01-02T00:50:58+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -11284,6 +11284,114 @@
  ],
  "news": [
   {
+   "title": "Mardin Artuklu Üniversitesi Rektörlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-1.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2027-01-02",
+   "key": "rg-mardin artuklu universitesi rektorlugunden2027-01-02",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Hacettepe Üniversitesi Rektörlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-2.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2027-01-02",
+   "key": "rg-hacettepe universitesi rektorlugunden2027-01-02",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yerel Yönetimler Genel Müdürlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-3.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2027-01-02",
+   "key": "rg-cevre sehircilik ve iklim degisikligi bakanligi yerel yonetimler genel mudurlugu2027-01-02",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "İçişleri Bakanlığı İller İdaresi Genel Müdürlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-4.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2027-01-02",
+   "key": "rg-icisleri bakanligi iller idaresi genel mudurlugunden2027-01-02",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-5.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2027-01-02",
+   "key": "rg-kultur ve turizm bakanligi vakiflar genel mudurlugunden2027-01-02",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-6.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2027-01-02",
+   "key": "rg-saglik bakanligi halk sagligi genel mudurlugunden2027-01-02",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Tabiat Varlıklarını Koruma Genel Müdürlüğünden",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-7.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2027-01-02",
+   "key": "rg-cevre sehircilik ve iklim degisikligi bakanligi tabiat varliklarini koruma genel2027-01-02",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Kültür ve Turizm Bakanlığından",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-8.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2027-01-02",
+   "key": "rg-kultur ve turizm bakanligindan2027-01-02",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "title": "Türkiye Cumhuriyet Merkez Bankasından",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-9.pdf",
+   "source": "Resmî Gazete (Çeşitli İlanlar)",
+   "date": "2027-01-02",
+   "key": "rg-turkiye cumhuriyet merkez bankasindan2027-01-02",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
    "key": "işinolsa-memurlara yilda 73 bin tl tatil ikramiyesi teklifi 4 a ve 4 b personeli kapsiyor",
    "title": "Memurlara Yılda 73 Bin TL Tatil İkramiyesi Teklifi! 4/A ve 4/B Personeli Kapsıyor",
    "url": "https://www.isinolsa.com/memurlara-yilda-73-bin-tl-tatil-ikramiyesi-teklifi-4-a-ve-4-b-personeli-kapsiyor/",
@@ -12134,114 +12242,6 @@
     "mine": false,
     "lisans": false
    }
-  },
-  {
-   "title": "Kafkas Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-63.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-kafkas universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Kastamonu Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-64.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-kastamonu universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Karamanoğlu Mehmetbey Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-65.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-karamanoglu mehmetbey universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Karadeniz Teknik Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-66.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-karadeniz teknik universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Kayseri Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-67.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-kayseri universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Kütahya Dumlupınar Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-68.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-kutahya dumlupinar universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Kocaeli Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-69.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-kocaeli universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Lokman Hekim Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-70.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-lokman hekim universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Mardin Artuklu Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-71.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-mardin artuklu universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
   }
  ],
  "sources": [
@@ -12252,7 +12252,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 43,
-   "lastScanLabel": "01.01 23:08",
+   "lastScanLabel": "02.01 00:50",
    "note": "36 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -12262,7 +12262,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "01.01 23:08",
+   "lastScanLabel": "02.01 00:50",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -12272,7 +12272,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "01.01 23:08",
+   "lastScanLabel": "02.01 00:50",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -12281,8 +12281,8 @@
    "name": "Resmî Gazete – Çeşitli İlanlar",
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
-   "found": 0,
-   "lastScanLabel": "01.01 23:08",
+   "found": 9,
+   "lastScanLabel": "02.01 00:50",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -12292,7 +12292,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 6,
-   "lastScanLabel": "01.01 23:08",
+   "lastScanLabel": "02.01 00:50",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12302,7 +12302,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "01.01 23:08",
+   "lastScanLabel": "02.01 00:50",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12357,11 +12357,11 @@
   }
  ],
  "scan": {
-  "lastRun": "2027-01-01T23:08:49+03:00",
-  "lastRunLabel": "01.01.2027 23:08",
-  "nextRunLabel": "02.01 08:30 civarı",
+  "lastRun": "2027-01-02T00:50:58+03:00",
+  "lastRunLabel": "02.01.2027 00:50",
+  "nextRunLabel": "03.01 08:30 civarı",
   "summary": "107 ilan takipte · tam uygun 3 · kısmen 32\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Bugünün Telegram özeti daha önce gönderildi."
+  "notify": "Telegram özeti gönderildi."
  }
 }
