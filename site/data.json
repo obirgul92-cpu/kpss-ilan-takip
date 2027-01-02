@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:50:58+03:00",
+ "generatedAt": "2027-01-02T15:15:51+03:00",
  "jobs": [
   {
    "id": "sosyal-guvenlik-kurumu-baskanligi-50-mufettis-yardimcisi-alimi-20261207",
@@ -11392,6 +11392,30 @@
    }
   },
   {
+   "key": "memuralim-zeytinburnu belediyesi 30 zabita memuru alimi yapacak basvurular 11 ocak ta basliyor",
+   "title": "Zeytinburnu Belediyesi 30 Zabıta Memuru Alımı Yapacak! Başvurular 11 Ocak’ta Başlıyor",
+   "url": "https://memuralim.com.tr/ilanlar/zeytinburnu-belediyesi-30-zabita-memuru-alimi/",
+   "source": "memuralim",
+   "date": "2027-01-02",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
+   "key": "memuralim-mersin buyuksehir belediyesi 40 itfaiye eri alimi yapacak basvurular subat 2027 de",
+   "title": "Mersin Büyükşehir Belediyesi 40 İtfaiye Eri Alımı Yapacak! Başvurular Şubat 2027’de",
+   "url": "https://memuralim.com.tr/ilanlar/mersin-buyuksehir-belediyesi-40-itfaiye-eri-alimi/",
+   "source": "memuralim",
+   "date": "2027-01-02",
+   "flags": {
+    "any": false,
+    "mine": false,
+    "lisans": false
+   }
+  },
+  {
    "key": "işinolsa-memurlara yilda 73 bin tl tatil ikramiyesi teklifi 4 a ve 4 b personeli kapsiyor",
    "title": "Memurlara Yılda 73 Bin TL Tatil İkramiyesi Teklifi! 4/A ve 4/B Personeli Kapsıyor",
    "url": "https://www.isinolsa.com/memurlara-yilda-73-bin-tl-tatil-ikramiyesi-teklifi-4-a-ve-4-b-personeli-kapsiyor/",
@@ -12218,30 +12242,6 @@
     "mine": false,
     "lisans": false
    }
-  },
-  {
-   "title": "Kırklareli Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-61.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-kirklareli universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
-  },
-  {
-   "title": "Kilis 7 Aralık Üniversitesi Rektörlüğünden",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-62.pdf",
-   "source": "Resmî Gazete (Çeşitli İlanlar)",
-   "date": "2026-12-31",
-   "key": "rg-kilis 7 aralik universitesi rektorlugunden2026-12-31",
-   "flags": {
-    "any": false,
-    "mine": false,
-    "lisans": false
-   }
   }
  ],
  "sources": [
@@ -12252,7 +12252,7 @@
    "url": "https://kpss.digital/kadro-bulucu/lisans-mezunu/",
    "kind": "Derleme (Kamu İlan Portalı kaynaklı)",
    "found": 43,
-   "lastScanLabel": "02.01 00:50",
+   "lastScanLabel": "02.01 15:15",
    "note": "36 ilanın ayrıntısı okundu, 7 okunamadı"
   },
   {
@@ -12262,7 +12262,7 @@
    "url": "https://ilan.memurlar.net/",
    "kind": "Resmî metin kopyası",
    "found": 0,
-   "lastScanLabel": "02.01 00:50",
+   "lastScanLabel": "02.01 15:15",
    "note": "0 yeni ilan eklendi, 0 tanesi kpss.digital'deki ilanla aynıydı (bağlantısı eklendi)."
   },
   {
@@ -12272,7 +12272,7 @@
    "url": "https://www.osym.gov.tr/SinavGrubu/Index/3",
    "kind": "Resmî",
    "found": 0,
-   "lastScanLabel": "02.01 00:50",
+   "lastScanLabel": "02.01 15:15",
    "note": "Tercih, kılavuz ve yerleştirme duyuruları; yenisi çıkınca Telegram'a yazılır."
   },
   {
@@ -12282,7 +12282,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "kind": "Resmî",
    "found": 9,
-   "lastScanLabel": "02.01 00:50",
+   "lastScanLabel": "02.01 15:15",
    "note": "Günün ilan başlıkları (metinler PDF; personel ilanlarının metni memurlar.net üzerinden okunur)."
   },
   {
@@ -12292,7 +12292,7 @@
    "url": "https://www.isinolsa.com/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 6,
-   "lastScanLabel": "02.01 00:50",
+   "lastScanLabel": "02.01 15:15",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12302,7 +12302,7 @@
    "url": "https://memuralim.com.tr/",
    "kind": "Haber (yalnızca ilk duyuru)",
    "found": 10,
-   "lastScanLabel": "02.01 00:50",
+   "lastScanLabel": "02.01 15:15",
    "note": "Bölüm şartı olmayan ya da bölümünü anan haberler Telegram'a bildirilir."
   },
   {
@@ -12311,8 +12311,8 @@
    "name": "Kamu İlan Portalı",
    "url": "https://kamuilan.sbb.gov.tr/",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
-   "found": 431,
-   "lastScanLabel": "01.01 00:05",
+   "found": 434,
+   "lastScanLabel": "02.01 14:59",
    "note": "58 ilan eklendi, 79 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 29 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
@@ -12322,7 +12322,7 @@
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 47,
-   "lastScanLabel": "01.01 00:05",
+   "lastScanLabel": "02.01 14:59",
    "note": "10 ilan eklendi, 27 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   },
   {
@@ -12332,7 +12332,7 @@
    "url": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 19,
-   "lastScanLabel": "01.01 00:05",
+   "lastScanLabel": "02.01 14:59",
    "note": "3 ilan eklendi, 16 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi); 3 ilanın yalnızca başlığı ve tarihi okunabildi."
   },
   {
@@ -12342,7 +12342,7 @@
    "url": "https://www.ilan.gov.tr/ilan/tum-ilanlar/personel-alimi?ats=5",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 19,
-   "lastScanLabel": "01.01 00:05",
+   "lastScanLabel": "02.01 14:59",
    "note": "1 ilan eklendi, 9 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   },
   {
@@ -12352,16 +12352,16 @@
    "url": "https://yerelyonetimler.csb.gov.tr/duyurular",
    "kind": "Resmî (bilgisayarından, Türkiye'den)",
    "found": 12,
-   "lastScanLabel": "01.01 00:05",
+   "lastScanLabel": "02.01 14:59",
    "note": "0 ilan eklendi, 0 tanesi başka kaynaktaki ilanla aynıydı (resmî bağlantısı eklendi)."
   }
  ],
  "scan": {
-  "lastRun": "2027-01-02T00:50:58+03:00",
-  "lastRunLabel": "02.01.2027 00:50",
+  "lastRun": "2027-01-02T15:15:51+03:00",
+  "lastRunLabel": "02.01.2027 15:15",
   "nextRunLabel": "03.01 08:30 civarı",
   "summary": "107 ilan takipte · tam uygun 3 · kısmen 32\n\nBugün yeni uygun ilan ya da son günü yaklaşan ilan yok.",
   "method": "Her sabah GitHub Actions ile otomatik çalışır (Claude kullanmaz). Profilin ve işaretlerin GitHub'daki gizli eşitleme kaydından okunur: kpss.digital, memurlar.net ve bilgisayarından gelen resmî portal (Kamu İlan, Kariyer Kapısı, İŞKUR, ilan.gov.tr, Yerel Yönetimler) ilanları ile ÖSYM duyuruları okunur, şartlar profilinle karşılaştırılır, özet Telegram'a gönderilir ve bu sayfanın verisi güncellenir.",
-  "notify": "Telegram özeti gönderildi."
+  "notify": "Bugünün Telegram özeti daha önce gönderildi."
  }
 }
